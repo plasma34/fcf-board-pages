@@ -22,15 +22,25 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 .t.small thead th{font-size:11px}
 .t.small.tight th,.t.small.tight td{padding:6px 5px}
 
-.fb-shell{display:flex;align-items:flex-start;background:linear-gradient(to right,#F6F8FC 187px,#E3E8F1 187px,#E3E8F1 188px,transparent 188px)}
-.fb-nav{flex:0 0 188px;box-sizing:border-box;position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:22px 14px 32px 20px;border-right:0;background:transparent;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+.fb-shell{display:flex;align-items:flex-start;background:linear-gradient(to right,#F6F8FC 211px,#E3E8F1 211px,#E3E8F1 212px,transparent 212px)}
+.fb-nav{flex:0 0 212px;box-sizing:border-box;position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:22px 14px 32px 20px;border-right:0;background:transparent;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
 .fb-brand{font-size:21px;font-weight:900;letter-spacing:-0.04em;line-height:1.1;color:#0C2461;text-decoration:none;display:block}
 .fb-tag{font-size:11px;line-height:1.5;color:#8A94A8;margin:6px 0 14px}
-.fb-sec{font-size:11px;font-weight:700;color:#8A94A8;margin:9px 0 2px;letter-spacing:0.02em}
-.fb-grp{font-size:12px;font-weight:900;color:#0C2461;margin:14px 0 0;padding-top:9px;border-top:1px solid #D9DFEA;letter-spacing:0.02em}
-.fb-item{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:2.5px 8px;margin:0 -8px;border-radius:6px;font-size:13px;font-weight:500;color:#1B2540;text-decoration:none;white-space:nowrap}
+.fb-sec{font-size:11px;font-weight:700;color:#8A94A8;margin:10px 0 2px;letter-spacing:0.02em}
+.fb-item{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:2.5px 8px;margin:0 -8px;border-radius:6px;font-size:12.5px;line-height:1.45;font-weight:500;color:#1B2540;text-decoration:none;white-space:nowrap}
+.fb-nm{display:flex;align-items:center;gap:5px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.fb-fl{flex:0 0 14px;width:14px;height:10px;border-radius:1.5px;box-shadow:0 0 0 0.5px rgba(27,37,64,0.28);background-size:100% 100%;background-repeat:no-repeat}
+.fb-fl.kr{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23fff'/%3E%3Cg transform='rotate%2833.69 15 10%29'%3E%3Cpath d='M10 10a5 5 0 0 1 10 0z' fill='%23CD2E3A'/%3E%3Cpath d='M10 10a5 5 0 0 0 10 0z' fill='%230047A0'/%3E%3Ccircle cx='12.5' cy='10' r='2.5' fill='%23CD2E3A'/%3E%3Ccircle cx='17.5' cy='10' r='2.5' fill='%230047A0'/%3E%3C/g%3E%3Cpath stroke='%23111' stroke-width='1' d='M4.4 6.3l3.3-2.2M5.2 7.5l3.3-2.2M6 8.7l3.3-2.2M22.3 15.9l3.3-2.2M21.5 14.7l3.3-2.2M20.7 13.5l3.3-2.2M22.3 4.1l3.3 2.2M21.5 5.3l3.3 2.2M20.7 6.5l3.3 2.2M4.4 13.7l3.3 2.2M5.2 12.5l3.3 2.2M6 11.3l3.3 2.2'/%3E%3C/svg%3E")}
+.fb-fl.us{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23B22234'/%3E%3Cpath stroke='%23fff' stroke-width='1.54' d='M0 2.31h30M0 5.38h30M0 8.46h30M0 11.54h30M0 14.62h30M0 17.69h30'/%3E%3Crect width='12.5' height='10.77' fill='%233C3B6E'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='2.6' cy='2.6' r='.85'/%3E%3Ccircle cx='6.25' cy='2.6' r='.85'/%3E%3Ccircle cx='9.9' cy='2.6' r='.85'/%3E%3Ccircle cx='4.4' cy='5.4' r='.85'/%3E%3Ccircle cx='8.1' cy='5.4' r='.85'/%3E%3Ccircle cx='2.6' cy='8.2' r='.85'/%3E%3Ccircle cx='6.25' cy='8.2' r='.85'/%3E%3Ccircle cx='9.9' cy='8.2' r='.85'/%3E%3C/g%3E%3C/svg%3E")}
+.fb-sg{flex:0 0 10px;width:10px;height:14px}
+.fb-sg.up{color:#DC2626}
+.fb-sg.dn{color:#1D4ED8}
+.fb-item.on .fb-sg.up{color:#FCA5A5}
+.fb-item.on .fb-sg.dn{color:#93C5FD}
+.fb-lg{margin-top:14px;padding-top:9px;border-top:1px solid #D9DFEA;font-size:10.5px;line-height:1.7;color:#8A94A8}
+.fb-lg div{display:flex;align-items:center;gap:5px}
 .fb-item:hover{background:#EBF0FA;color:#0C2461}
-.fb-item span{font-size:11px;font-weight:400;color:#8A94A8;font-variant-numeric:tabular-nums}
+.fb-item span{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:400;color:#8A94A8;font-variant-numeric:tabular-nums}
 .fb-item.on{background:#0C2461;color:#FFFFFF}
 .fb-item.on span{color:#C9D4EE}
 .fb-main{flex:1 1 auto;min-width:0}
@@ -52,7 +62,7 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 .fb-brand{font-size:16px;margin-right:6px}
 .fb-tag{display:none}
 .fb-sec{display:inline;margin:0 0 0 6px}
-.fb-grp{display:inline;margin:0 0 0 10px;padding:0;border:0}
+.fb-lg{display:none}
 .fb-item{margin:0;padding:4px 10px;border:1px solid #D9DFEA;border-radius:999px;background:#FFFFFF}
 .fb-as{display:none}
 .fb-as-m{display:block}
@@ -68,65 +78,62 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <nav class="fb-nav" aria-label="종목 목록">
 <a class="fb-brand" href="/fcf" target="_top">FCF Board</a>
 <div class="fb-tag">리서치로 산출한 FCF와 기업가치 비교</div>
-<div class="fb-grp">국내</div>
 <div class="fb-sec">반도체</div>
-<a class="fb-item" href="/fcf?code=000660" target="_top">SK하이닉스<span>0.60배</span></a>
-<a class="fb-item" href="/fcf?code=005930" target="_top">삼성전자<span>0.62배</span></a>
-<a class="fb-item" href="/fcf?code=036930" target="_top">주성엔지니어링<span>29.00배</span></a>
-<a class="fb-item" href="/fcf?code=030530" target="_top">원익홀딩스<span>5.52배</span></a>
-<a class="fb-item" href="/fcf?code=042700" target="_top">한미반도체<span>9.41배</span></a>
+<a class="fb-item" href="/fcf?code=000660" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>SK하이닉스</b><span>0.60배</span></a>
+<a class="fb-item" href="/fcf?code=005930" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성전자</b><span>0.62배</span></a>
+<a class="fb-item" href="/fcf?code=036930" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>주성엔지니어링</b><span>29.00배</span></a>
+<a class="fb-item" href="/fcf?code=030530" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>원익홀딩스</b><span>5.52배</span></a>
+<a class="fb-item" href="/fcf?code=042700" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>한미반도체</b><span>9.41배</span></a>
+<a class="fb-item" href="/fcf?code=NVDA00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>엔비디아</b><span>1.38배</span></a>
+<a class="fb-item" href="/fcf?code=MU0000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>마이크론</b><span>0.91배</span></a>
+<a class="fb-item" href="/fcf?code=AMD000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>AMD</b><span>5.15배</span></a>
+<a class="fb-item" href="/fcf?code=AVGO00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>브로드컴</b><span>3.01배</span></a>
+<a class="fb-item on" href="/fcf?code=SNDK00" target="_top" aria-current="page"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>샌디스크</b><span>0.48배</span></a>
+<a class="fb-item" href="/fcf?code=INTC00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>인텔</b><span>7.75배</span></a>
+<a class="fb-item" href="/fcf?code=MRVL00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>마벨</b><span>3.86배</span></a>
 <div class="fb-sec">자동차</div>
-<a class="fb-item" href="/fcf?code=005380" target="_top">현대차<span>23.49배</span></a>
-<a class="fb-item" href="/fcf?code=012330" target="_top">현대모비스<span>0.53배</span></a>
-<a class="fb-item" href="/fcf?code=000270" target="_top">기아<span>—</span></a>
+<a class="fb-item" href="/fcf?code=005380" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>현대차</b><span>23.49배</span></a>
+<a class="fb-item" href="/fcf?code=012330" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>현대모비스</b><span>0.53배</span></a>
+<a class="fb-item" href="/fcf?code=000270" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>기아</b><span>—</span></a>
+<a class="fb-item" href="/fcf?code=TSLA00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>테슬라</b><span>—</span></a>
 <div class="fb-sec">2차전지</div>
-<a class="fb-item" href="/fcf?code=%22373220%22" target="_top">LG에너지솔루션<span>7.59배</span></a>
-<a class="fb-item" href="/fcf?code=006400" target="_top">삼성SDI<span>7.98배</span></a>
+<a class="fb-item" href="/fcf?code=%22373220%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>LG에너지솔루션</b><span>7.59배</span></a>
+<a class="fb-item" href="/fcf?code=006400" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성SDI</b><span>7.98배</span></a>
 <div class="fb-sec">전력기기</div>
-<a class="fb-item" href="/fcf?code=%22298040%22" target="_top">효성중공업<span>5.29배</span></a>
-<a class="fb-item" href="/fcf?code=%22267260%22" target="_top">HD현대일렉트릭<span>5.56배</span></a>
-<a class="fb-item" href="/fcf?code=010120" target="_top">LS ELECTRIC<span>9.07배</span></a>
+<a class="fb-item" href="/fcf?code=%22298040%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>효성중공업</b><span>5.29배</span></a>
+<a class="fb-item" href="/fcf?code=%22267260%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>HD현대일렉트릭</b><span>5.56배</span></a>
+<a class="fb-item" href="/fcf?code=010120" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>LS ELECTRIC</b><span>9.07배</span></a>
 <div class="fb-sec">전기전자</div>
-<a class="fb-item" href="/fcf?code=009150" target="_top">삼성전기<span>11.74배</span></a>
-<a class="fb-item" href="/fcf?code=066570" target="_top">LG전자<span>4.11배</span></a>
-<div class="fb-sec">IT서비스·보안</div>
-<a class="fb-item" href="/fcf?code=053800" target="_top">안랩<span>15.28배</span></a>
-<a class="fb-item" href="/fcf?code=%22263860%22" target="_top">지니언스<span>6.00배</span></a>
-<a class="fb-item" href="/fcf?code=064400" target="_top">LG CNS<span>3.03배</span></a>
-<a class="fb-item" href="/fcf?code=018260" target="_top">삼성SDS<span>4.19배</span></a>
-<a class="fb-item" href="/fcf?code=%22356680%22" target="_top">엑스게이트<span>49.20배</span></a>
-<div class="fb-sec">방산·원전·플랜트</div>
-<a class="fb-item" href="/fcf?code=028050" target="_top">삼성E&amp;A<span>1.24배</span></a>
-<a class="fb-item" href="/fcf?code=034020" target="_top">두산에너빌리티<span>20.72배</span></a>
-<a class="fb-item" href="/fcf?code=012450" target="_top">한화에어로스페이스<span>—</span></a>
-<div class="fb-sec">인터넷·로봇</div>
-<a class="fb-item" href="/fcf?code=%22277810%22" target="_top">레인보우로보틱스<span>—</span></a>
-<a class="fb-item" href="/fcf?code=035420" target="_top">NAVER<span>0.39배</span></a>
-<div class="fb-grp">미국</div>
-<div class="fb-sec">반도체</div>
-<a class="fb-item" href="/fcf?code=NVDA00" target="_top">엔비디아<span>1.38배</span></a>
-<a class="fb-item" href="/fcf?code=MU0000" target="_top">마이크론<span>0.91배</span></a>
-<a class="fb-item" href="/fcf?code=AMD000" target="_top">AMD<span>5.15배</span></a>
-<a class="fb-item" href="/fcf?code=AVGO00" target="_top">브로드컴<span>3.01배</span></a>
-<a class="fb-item on" href="/fcf?code=SNDK00" target="_top" aria-current="page">샌디스크<span>0.48배</span></a>
-<a class="fb-item" href="/fcf?code=INTC00" target="_top">인텔<span>7.75배</span></a>
-<a class="fb-item" href="/fcf?code=MRVL00" target="_top">마벨<span>3.86배</span></a>
-<div class="fb-sec">AI·소프트웨어</div>
-<a class="fb-item" href="/fcf?code=ANT000" target="_top">앤트로픽<span>20.03배</span></a>
-<a class="fb-item" href="/fcf?code=PANW00" target="_top">팔로알토네트웍스<span>34.64배</span></a>
-<a class="fb-item" href="/fcf?code=PLTR00" target="_top">팔란티어<span>13.15배</span></a>
-<a class="fb-item" href="/fcf?code=ORCL00" target="_top">오라클<span>—</span></a>
-<a class="fb-item" href="/fcf?code=CSCO00" target="_top">시스코<span>4.95배</span></a>
-<div class="fb-sec">우주·전기차·제약</div>
-<a class="fb-item" href="/fcf?code=SPCX00" target="_top">스페이스X<span>27.09배</span></a>
-<a class="fb-item" href="/fcf?code=TSLA00" target="_top">테슬라<span>—</span></a>
-<a class="fb-item" href="/fcf?code=LLY000" target="_top">일라이릴리<span>9.45배</span></a>
-<div class="fb-sec">빅테크</div>
-<a class="fb-item" href="/fcf?code=AAPL00" target="_top">애플<span>6.12배</span></a>
-<a class="fb-item" href="/fcf?code=MSFT00" target="_top">마이크로소프트<span>7.34배</span></a>
-<a class="fb-item" href="/fcf?code=AMZN00" target="_top">아마존<span>—</span></a>
-<a class="fb-item" href="/fcf?code=META00" target="_top">메타<span>11.39배</span></a>
-<a class="fb-item" href="/fcf?code=GOOGL0" target="_top">알파벳<span>20.28배</span></a>
+<a class="fb-item" href="/fcf?code=009150" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성전기</b><span>11.74배</span></a>
+<a class="fb-item" href="/fcf?code=066570" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>LG전자</b><span>4.11배</span></a>
+<a class="fb-item" href="/fcf?code=AAPL00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>애플</b><span>6.12배</span></a>
+<div class="fb-sec">IT·소프트웨어·보안</div>
+<a class="fb-item" href="/fcf?code=053800" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>안랩</b><span>15.28배</span></a>
+<a class="fb-item" href="/fcf?code=%22263860%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>지니언스</b><span>6.00배</span></a>
+<a class="fb-item" href="/fcf?code=064400" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>LG CNS</b><span>3.03배</span></a>
+<a class="fb-item" href="/fcf?code=018260" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성SDS</b><span>4.19배</span></a>
+<a class="fb-item" href="/fcf?code=%22356680%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>엑스게이트</b><span>49.20배</span></a>
+<a class="fb-item" href="/fcf?code=MSFT00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>마이크로소프트</b><span>7.34배</span></a>
+<a class="fb-item" href="/fcf?code=PANW00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>팔로알토네트웍스</b><span>34.64배</span></a>
+<a class="fb-item" href="/fcf?code=PLTR00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>팔란티어</b><span>13.15배</span></a>
+<a class="fb-item" href="/fcf?code=ORCL00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>오라클</b><span>—</span></a>
+<a class="fb-item" href="/fcf?code=CSCO00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>시스코</b><span>4.95배</span></a>
+<div class="fb-sec">방산·우주·원전·플랜트</div>
+<a class="fb-item" href="/fcf?code=028050" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성E&amp;A</b><span>1.24배</span></a>
+<a class="fb-item" href="/fcf?code=034020" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>두산에너빌리티</b><span>20.72배</span></a>
+<a class="fb-item" href="/fcf?code=012450" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>한화에어로스페이스</b><span>—</span></a>
+<a class="fb-item" href="/fcf?code=SPCX00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>스페이스X</b><span>27.09배</span></a>
+<div class="fb-sec">로봇</div>
+<a class="fb-item" href="/fcf?code=%22277810%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>레인보우로보틱스</b><span>—</span></a>
+<div class="fb-sec">인터넷·AI</div>
+<a class="fb-item" href="/fcf?code=035420" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>NAVER</b><span>0.39배</span></a>
+<a class="fb-item" href="/fcf?code=ANT000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>앤트로픽</b><span>20.03배</span></a>
+<a class="fb-item" href="/fcf?code=AMZN00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>아마존</b><span>—</span></a>
+<a class="fb-item" href="/fcf?code=META00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>메타</b><span>11.39배</span></a>
+<a class="fb-item" href="/fcf?code=GOOGL0" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>알파벳</b><span>20.28배</span></a>
+<div class="fb-sec">제약·바이오</div>
+<a class="fb-item" href="/fcf?code=LLY000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>일라이릴리</b><span>9.45배</span></a>
+<div class="fb-lg"><div><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 3·6·12개월 평균보다 낮음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>FCF 배수가 평균 아래</div><div><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 3·6·12개월 평균보다 높음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>FCF 배수가 평균 위</div><div>평균 = 3·6·12개월 기록 평균</div></div>
 </nav>
 <div class="fb-main">
 <div style="max-width: 1760px; margin: 0; box-sizing: border-box; padding: 18px clamp(14px, 2vw, 28px) 40px; display: flex; flex-direction: column; gap: 22px; font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #1B2540; line-height: 1.6">
@@ -135,7 +142,7 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding-bottom: 12px; border-bottom: 3px solid #0C2461">
 <h1 style="margin: 0; font-size: 40px; font-weight: 900; letter-spacing: -0.05em; line-height: 1.1; color: #0C2461">샌디스크</h1>
-<span style="font-size: 16px; color: rgb(75, 88, 118)">미국 · 반도체 · SNDK</span>
+<span style="font-size: 16px; color: rgb(75, 88, 118)">반도체 · 미국 · SNDK</span>
 <span style="padding: 3px 10px; border: 1px solid rgb(197, 207, 227); border-radius: 999px; font-size: 12px; font-weight: 700; color: rgb(12, 36, 97)">모델 20261224 · 회계사 확정 전</span>
 <div style="display: flex; flex-direction: column; gap: 0; text-align: right; margin-left: auto; font-variant-numeric: tabular-nums">
 <div style="font-size: 13px; font-weight: 500; color: #4B5876">모델 확정일 <span style="font-size: 16px; font-weight: 900; color: #0C2461">2026.12.24</span></div>
