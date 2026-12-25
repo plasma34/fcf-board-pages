@@ -173,10 +173,10 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <th scope="col" style="width: 10%; text-align: right">= EV</th>
 <th scope="col" style="width: 10%; text-align: right">÷ 5년 FCF</th>
 <th scope="col" style="width: 10%; text-align: right">= FCF 배수</th>
-<th scope="col" style="width: 10%; text-align: right">내재 IRR</th>
+<th scope="col" style="width: 10%; text-align: right">5년 IRR</th>
 </tr></thead>
 <tbody><tr>
-<td style="text-align: right">156,100</td><td style="text-align: right">148.8</td><td style="text-align: right">23.2</td><td style="text-align: right">1.5</td><td style="text-align: right">0.8</td><td style="text-align: right">-0.1</td><td style="text-align: right; font-weight: 700; color: #0C2461">23.8</td><td style="text-align: right">2.6</td><td style="text-align: right; font-weight: 700; color: #0C2461">9.070배</td><td style="text-align: right">4.5%</td>
+<td style="text-align: right">156,100</td><td style="text-align: right">148.8</td><td style="text-align: right">23.2</td><td style="text-align: right">1.5</td><td style="text-align: right">0.8</td><td style="text-align: right">-0.1</td><td style="text-align: right; font-weight: 700; color: #0C2461">23.8</td><td style="text-align: right">2.6</td><td style="text-align: right; font-weight: 700; color: #0C2461">9.070배</td><td style="text-align: right">회수 12%</td>
 </tr></tbody>
 </table>
 </div>
@@ -344,79 +344,76 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <rect x="136" y="30" width="236" height="44" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(144,36)"><line x1="0" y1="6" x2="22" y2="6" stroke="#1D4ED8" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#1D4ED8">FCF 배수 = EV ÷ FCF 5년 합계</text></g><g transform="translate(144,54)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0C2461" stroke-width="2" stroke-dasharray="8 4"></line><text x="30" y="10" font-size="12" font-weight="400" fill="#0C2461">3개월 평균</text></g>
 <text class="fb-avg" x="56.0" y="152.1" font-size="10.5" fill="#9AA5BE">8.749</text>
 </svg></div><div class="fb-bf" style="margin-top: 4px; font-size: 11px; line-height: 1.5; color: #8A94A8">2026.09.30~2026.12.23 구간(59건)은 과거 종가로 채운 값이고 5년 FCF 추정은 지금 모델 그대로입니다. 소급 · 회계사 미검토</div>
-<h3 style="margin: 6px 0 0; font-size: 15px; font-weight: 800; letter-spacing: -0.03em; color: #0C2461">내재 IRR과 요구수익률</h3>
-<div style="font-size: 11.5px; line-height: 1.55; color: #8A94A8"><b style="color: #6B7589">내재 IRR</b> 지금 EV로 사면 추정 FCF가 약속하는 연 수익률. 내재 IRR이 높을수록 지금 가격이 우리 추정 FCF를 덜 반영하고 있다는 뜻입니다. 시장이 추정보다 낮은 현금흐름을 예상하거나, 더 큰 위험을 요구하는 경우입니다. 요구수익률(WACC) 18.5% = 무위험이자율 3.73% + 베타 1.93 × 시장위험프리미엄 8.17%를 차입금 비중으로 가중.</div>
-<div class="fb-d"><svg viewBox="0 0 820 180" role="img" aria-label="내재 IRR과 요구수익률" style="width: 100%; height: auto">
-<line x1="52" y1="146.0" x2="794" y2="146.0" stroke="#EEF1F6"></line><text x="44" y="150.0" font-size="12" fill="#4B5876" text-anchor="end">2%</text>
-<line x1="52" y1="117.0" x2="794" y2="117.0" stroke="#EEF1F6"></line><text x="44" y="121.0" font-size="12" fill="#4B5876" text-anchor="end">6%</text>
-<line x1="52" y1="88.0" x2="794" y2="88.0" stroke="#EEF1F6"></line><text x="44" y="92.0" font-size="12" fill="#4B5876" text-anchor="end">11%</text>
+<h3 style="margin: 6px 0 0; font-size: 15px; font-weight: 800; letter-spacing: -0.03em; color: #0C2461">5년 IRR과 요구수익률 <span class="fb-irr5" style="margin-left: 8px; font-size: 13px; font-weight: 700; color: #0F766E">5년 안 회수 불가 · 2030년까지 FCF로 EV의 12% 회수</span></h3>
+<div style="font-size: 11.5px; line-height: 1.55; color: #8A94A8"><b style="color: #6B7589">5년 IRR</b> 지금 EV를 내고 2030년까지의 추정 FCF만 받을 때의 연 수익률입니다(2031년 이후 현금흐름은 넣지 않습니다). 요구수익률보다 높으면 지금 가격이 5년 추정 FCF의 현재가치에도 못 미친다는 뜻이고, 낮으면 그 차이를 2031년 이후 현금흐름이 채워야 합니다. 2030년까지 FCF가 EV보다 작으면 수익률이 음수라 숫자 대신 회수율(FCF ÷ EV)을 적습니다. 요구수익률(WACC) 18.5% = 무위험이자율 3.73% + 베타 1.93 × 시장위험프리미엄 8.17%를 차입금 비중으로 가중.</div>
+<div class="fb-d"><svg viewBox="0 0 820 180" role="img" aria-label="5년 회수율(2030년까지 FCF ÷ EV)" style="width: 100%; height: auto">
+<line x1="52" y1="146.0" x2="794" y2="146.0" stroke="#EEF1F6"></line><text x="44" y="150.0" font-size="12" fill="#4B5876" text-anchor="end">8%</text>
+<line x1="52" y1="117.0" x2="794" y2="117.0" stroke="#EEF1F6"></line><text x="44" y="121.0" font-size="12" fill="#4B5876" text-anchor="end">10%</text>
+<line x1="52" y1="88.0" x2="794" y2="88.0" stroke="#EEF1F6"></line><text x="44" y="92.0" font-size="12" fill="#4B5876" text-anchor="end">13%</text>
 <line x1="52" y1="59.0" x2="794" y2="59.0" stroke="#EEF1F6"></line><text x="44" y="63.0" font-size="12" fill="#4B5876" text-anchor="end">15%</text>
-<line x1="52" y1="30.0" x2="794" y2="30.0" stroke="#EEF1F6"></line><text x="44" y="34.0" font-size="12" fill="#4B5876" text-anchor="end">20%</text>
-<polygon points="52.0,135.1 64.6,135.2 77.2,135.6 89.7,136.3 102.3,135.2 114.9,134.1 127.5,132.7 140.0,132.2 152.6,131.9 165.2,128.7 177.8,129.2 190.3,130.1 202.9,128.6 215.5,130.4 228.1,129.6 240.6,128.9 253.2,128.2 265.8,129.1 278.4,130.1 290.9,129.2 303.5,127.6 316.1,129.5 328.7,128.0 341.3,127.8 353.8,123.5 366.4,120.1 379.0,118.6 391.6,121.3 404.1,121.6 416.7,122.2 429.3,121.9 441.9,120.7 454.4,119.2 467.0,119.9 479.6,121.3 492.2,118.0 504.7,118.2 517.3,121.6 529.9,119.4 542.5,119.2 555.1,121.5 567.6,124.0 580.2,126.1 592.8,128.0 605.4,131.2 617.9,128.7 630.5,128.3 643.1,128.3 655.7,128.3 668.2,128.3 680.8,126.4 693.4,126.6 706.0,126.9 718.5,127.2 731.1,128.0 743.7,128.6 756.3,128.9 768.8,128.4 781.4,128.7 794.0,128.8 794.0,39.7 52.0,39.7" fill="#D2EEE8"></polygon>
-<line x1="52" y1="39.7" x2="794" y2="39.7" stroke="#9AA5BE" stroke-width="2" stroke-dasharray="6 4"></line>
-<polyline points="52.0,135.1 64.6,135.2 77.2,135.6 89.7,136.3 102.3,135.2 114.9,134.1 127.5,132.7 140.0,132.2 152.6,131.9 165.2,128.7 177.8,129.2 190.3,130.1 202.9,128.6 215.5,130.4 228.1,129.6 240.6,128.9 253.2,128.2 265.8,129.1 278.4,130.1 290.9,129.2 303.5,127.6 316.1,129.5 328.7,128.0 341.3,127.8 353.8,123.5 366.4,120.1 379.0,118.6 391.6,121.3 404.1,121.6 416.7,122.2 429.3,121.9 441.9,120.7 454.4,119.2 467.0,119.9 479.6,121.3 492.2,118.0 504.7,118.2 517.3,121.6 529.9,119.4 542.5,119.2 555.1,121.5 567.6,124.0 580.2,126.1 592.8,128.0 605.4,131.2 617.9,128.7 630.5,128.3 643.1,128.3 655.7,128.3 668.2,128.3 680.8,126.4 693.4,126.6 706.0,126.9 718.5,127.2 731.1,128.0 743.7,128.6 756.3,128.9 768.8,128.4 781.4,128.7 794.0,128.8" fill="none" stroke="#0F766E" stroke-width="3" stroke-linejoin="round"></polyline>
-<circle cx="52.0" cy="135.1" r="3" fill="#0F766E"></circle><text x="52.0" y="125.1" font-size="12" fill="#0F766E" text-anchor="start">3.5%</text>
-<circle cx="64.6" cy="135.2" r="3" fill="#0F766E"></circle>
-<circle cx="77.2" cy="135.6" r="3" fill="#0F766E"></circle>
+<line x1="52" y1="30.0" x2="794" y2="30.0" stroke="#EEF1F6"></line><text x="44" y="34.0" font-size="12" fill="#4B5876" text-anchor="end">18%</text>
+<polyline points="52.0,130.2 64.6,130.7 77.2,132.5 89.7,136.3 102.3,130.5 114.9,125.1 127.5,117.9 140.0,115.0 152.6,113.7 165.2,96.9 177.8,99.4 190.3,104.3 202.9,96.4 215.5,105.5 228.1,101.7 240.6,97.9 253.2,94.3 265.8,99.0 278.4,104.3 290.9,99.2 303.5,91.3 316.1,101.1 328.7,93.1 341.3,92.3 353.8,69.5 366.4,50.9 379.0,43.1 391.6,57.6 404.1,58.9 416.7,62.5 429.3,60.9 441.9,54.1 454.4,46.3 467.0,50.1 479.6,57.3 492.2,39.7 504.7,40.5 517.3,59.1 529.9,47.4 542.5,45.9 555.1,58.6 567.6,71.7 580.2,82.9 592.8,93.2 605.4,110.0 617.9,96.9 630.5,94.4 643.1,94.8 655.7,94.4 668.2,94.9 680.8,84.6 693.4,85.6 706.0,87.3 718.5,88.9 731.1,92.9 743.7,96.2 756.3,97.8 768.8,95.4 781.4,96.9 794.0,97.2" fill="none" stroke="#0F766E" stroke-width="3" stroke-linejoin="round"></polyline>
+<circle cx="52.0" cy="130.2" r="3" fill="#0F766E"></circle><text x="52.0" y="120.2" font-size="12" fill="#0F766E" text-anchor="start">9.3%</text>
+<circle cx="64.6" cy="130.7" r="3" fill="#0F766E"></circle>
+<circle cx="77.2" cy="132.5" r="3" fill="#0F766E"></circle>
 <circle cx="89.7" cy="136.3" r="3" fill="#0F766E"></circle>
-<circle cx="102.3" cy="135.2" r="3" fill="#0F766E"></circle>
-<circle cx="114.9" cy="134.1" r="3" fill="#0F766E"></circle>
-<circle cx="127.5" cy="132.7" r="3" fill="#0F766E"></circle>
-<circle cx="140.0" cy="132.2" r="3" fill="#0F766E"></circle>
-<circle cx="152.6" cy="131.9" r="3" fill="#0F766E"></circle><text x="152.6" y="121.9" font-size="12" fill="#0F766E" text-anchor="middle">4.0%</text>
-<circle cx="165.2" cy="128.7" r="3" fill="#0F766E"></circle>
-<circle cx="177.8" cy="129.2" r="3" fill="#0F766E"></circle>
-<circle cx="190.3" cy="130.1" r="3" fill="#0F766E"></circle>
-<circle cx="202.9" cy="128.6" r="3" fill="#0F766E"></circle>
-<circle cx="215.5" cy="130.4" r="3" fill="#0F766E"></circle>
-<circle cx="228.1" cy="129.6" r="3" fill="#0F766E"></circle>
-<circle cx="240.6" cy="128.9" r="3" fill="#0F766E"></circle>
-<circle cx="253.2" cy="128.2" r="3" fill="#0F766E"></circle><text x="253.2" y="118.2" font-size="12" fill="#0F766E" text-anchor="middle">4.5%</text>
-<circle cx="265.8" cy="129.1" r="3" fill="#0F766E"></circle>
-<circle cx="278.4" cy="130.1" r="3" fill="#0F766E"></circle>
-<circle cx="290.9" cy="129.2" r="3" fill="#0F766E"></circle>
-<circle cx="303.5" cy="127.6" r="3" fill="#0F766E"></circle>
-<circle cx="316.1" cy="129.5" r="3" fill="#0F766E"></circle>
-<circle cx="328.7" cy="128.0" r="3" fill="#0F766E"></circle>
-<circle cx="341.3" cy="127.8" r="3" fill="#0F766E"></circle>
-<circle cx="353.8" cy="123.5" r="3" fill="#0F766E"></circle><text x="353.8" y="113.5" font-size="12" fill="#0F766E" text-anchor="middle">5.3%</text>
-<circle cx="366.4" cy="120.1" r="3" fill="#0F766E"></circle>
-<circle cx="379.0" cy="118.6" r="3" fill="#0F766E"></circle>
-<circle cx="391.6" cy="121.3" r="3" fill="#0F766E"></circle>
-<circle cx="404.1" cy="121.6" r="3" fill="#0F766E"></circle>
-<circle cx="416.7" cy="122.2" r="3" fill="#0F766E"></circle>
-<circle cx="429.3" cy="121.9" r="3" fill="#0F766E"></circle>
-<circle cx="441.9" cy="120.7" r="3" fill="#0F766E"></circle>
-<circle cx="454.4" cy="119.2" r="3" fill="#0F766E"></circle><text x="454.4" y="109.2" font-size="12" fill="#0F766E" text-anchor="middle">6.0%</text>
-<circle cx="467.0" cy="119.9" r="3" fill="#0F766E"></circle>
-<circle cx="479.6" cy="121.3" r="3" fill="#0F766E"></circle>
-<circle cx="492.2" cy="118.0" r="3" fill="#0F766E"></circle>
-<circle cx="504.7" cy="118.2" r="3" fill="#0F766E"></circle>
-<circle cx="517.3" cy="121.6" r="3" fill="#0F766E"></circle>
-<circle cx="529.9" cy="119.4" r="3" fill="#0F766E"></circle>
-<circle cx="542.5" cy="119.2" r="3" fill="#0F766E"></circle>
-<circle cx="555.1" cy="121.5" r="3" fill="#0F766E"></circle><text x="555.1" y="111.5" font-size="12" fill="#0F766E" text-anchor="middle">5.6%</text>
-<circle cx="567.6" cy="124.0" r="3" fill="#0F766E"></circle>
-<circle cx="580.2" cy="126.1" r="3" fill="#0F766E"></circle>
-<circle cx="592.8" cy="128.0" r="3" fill="#0F766E"></circle>
-<circle cx="605.4" cy="131.2" r="3" fill="#0F766E"></circle>
-<circle cx="617.9" cy="128.7" r="3" fill="#0F766E"></circle>
-<circle cx="630.5" cy="128.3" r="3" fill="#0F766E"></circle>
-<circle cx="643.1" cy="128.3" r="3" fill="#0F766E"></circle>
-<circle cx="655.7" cy="128.3" r="3" fill="#0F766E"></circle><text x="655.7" y="118.3" font-size="12" fill="#0F766E" text-anchor="middle">4.5%</text>
-<circle cx="668.2" cy="128.3" r="3" fill="#0F766E"></circle>
-<circle cx="680.8" cy="126.4" r="3" fill="#0F766E"></circle>
-<circle cx="693.4" cy="126.6" r="3" fill="#0F766E"></circle>
-<circle cx="706.0" cy="126.9" r="3" fill="#0F766E"></circle>
-<circle cx="718.5" cy="127.2" r="3" fill="#0F766E"></circle>
-<circle cx="731.1" cy="128.0" r="3" fill="#0F766E"></circle>
-<circle cx="743.7" cy="128.6" r="3" fill="#0F766E"></circle>
-<circle cx="756.3" cy="128.9" r="3" fill="#0F766E"></circle>
-<circle cx="768.8" cy="128.4" r="3" fill="#0F766E"></circle>
-<circle cx="781.4" cy="128.7" r="3" fill="#0F766E"></circle>
-<circle cx="794.0" cy="128.8" r="3" fill="#0F766E"></circle><text x="794.0" y="118.8" font-size="12" fill="#0F766E" text-anchor="end">4.5%</text>
-<line x1="780.0" y1="128.8" x2="780.0" y2="39.7" stroke="#0F766E" stroke-width="1.5"></line>
-<rect x="546" y="30" width="208" height="62" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(554,36)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0F766E" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#0F766E">내재 IRR 4.5%</text></g><g transform="translate(554,54)"><line x1="0" y1="6" x2="22" y2="6" stroke="#9AA5BE" stroke-width="2" stroke-dasharray="6 4"></line><text x="30" y="10" font-size="12" font-weight="400" fill="#4B5876">요구수익률 18.5%</text></g><g transform="translate(554,72)"><rect x="0" y="1" width="22" height="10" fill="#D2EEE8"></rect><text x="30" y="10" font-size="12" font-weight="400" fill="#0F766E">차이 -14.0%p</text></g>
+<circle cx="102.3" cy="130.5" r="3" fill="#0F766E"></circle>
+<circle cx="114.9" cy="125.1" r="3" fill="#0F766E"></circle>
+<circle cx="127.5" cy="117.9" r="3" fill="#0F766E"></circle>
+<circle cx="140.0" cy="115.0" r="3" fill="#0F766E"></circle>
+<circle cx="152.6" cy="113.7" r="3" fill="#0F766E"></circle><text x="152.6" y="103.7" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="165.2" cy="96.9" r="3" fill="#0F766E"></circle>
+<circle cx="177.8" cy="99.4" r="3" fill="#0F766E"></circle>
+<circle cx="190.3" cy="104.3" r="3" fill="#0F766E"></circle>
+<circle cx="202.9" cy="96.4" r="3" fill="#0F766E"></circle>
+<circle cx="215.5" cy="105.5" r="3" fill="#0F766E"></circle>
+<circle cx="228.1" cy="101.7" r="3" fill="#0F766E"></circle>
+<circle cx="240.6" cy="97.9" r="3" fill="#0F766E"></circle>
+<circle cx="253.2" cy="94.3" r="3" fill="#0F766E"></circle><text x="253.2" y="84.3" font-size="12" fill="#0F766E" text-anchor="middle">12%</text>
+<circle cx="265.8" cy="99.0" r="3" fill="#0F766E"></circle>
+<circle cx="278.4" cy="104.3" r="3" fill="#0F766E"></circle>
+<circle cx="290.9" cy="99.2" r="3" fill="#0F766E"></circle>
+<circle cx="303.5" cy="91.3" r="3" fill="#0F766E"></circle>
+<circle cx="316.1" cy="101.1" r="3" fill="#0F766E"></circle>
+<circle cx="328.7" cy="93.1" r="3" fill="#0F766E"></circle>
+<circle cx="341.3" cy="92.3" r="3" fill="#0F766E"></circle>
+<circle cx="353.8" cy="69.5" r="3" fill="#0F766E"></circle><text x="353.8" y="59.5" font-size="12" fill="#0F766E" text-anchor="middle">14%</text>
+<circle cx="366.4" cy="50.9" r="3" fill="#0F766E"></circle>
+<circle cx="379.0" cy="43.1" r="3" fill="#0F766E"></circle>
+<circle cx="391.6" cy="57.6" r="3" fill="#0F766E"></circle>
+<circle cx="404.1" cy="58.9" r="3" fill="#0F766E"></circle>
+<circle cx="416.7" cy="62.5" r="3" fill="#0F766E"></circle>
+<circle cx="429.3" cy="60.9" r="3" fill="#0F766E"></circle>
+<circle cx="441.9" cy="54.1" r="3" fill="#0F766E"></circle>
+<circle cx="454.4" cy="46.3" r="3" fill="#0F766E"></circle><text x="454.4" y="36.3" font-size="12" fill="#0F766E" text-anchor="middle">16%</text>
+<circle cx="467.0" cy="50.1" r="3" fill="#0F766E"></circle>
+<circle cx="479.6" cy="57.3" r="3" fill="#0F766E"></circle>
+<circle cx="492.2" cy="39.7" r="3" fill="#0F766E"></circle>
+<circle cx="504.7" cy="40.5" r="3" fill="#0F766E"></circle>
+<circle cx="517.3" cy="59.1" r="3" fill="#0F766E"></circle>
+<circle cx="529.9" cy="47.4" r="3" fill="#0F766E"></circle>
+<circle cx="542.5" cy="45.9" r="3" fill="#0F766E"></circle>
+<circle cx="555.1" cy="58.6" r="3" fill="#0F766E"></circle><text x="555.1" y="48.6" font-size="12" fill="#0F766E" text-anchor="middle">15%</text>
+<circle cx="567.6" cy="71.7" r="3" fill="#0F766E"></circle>
+<circle cx="580.2" cy="82.9" r="3" fill="#0F766E"></circle>
+<circle cx="592.8" cy="93.2" r="3" fill="#0F766E"></circle>
+<circle cx="605.4" cy="110.0" r="3" fill="#0F766E"></circle>
+<circle cx="617.9" cy="96.9" r="3" fill="#0F766E"></circle>
+<circle cx="630.5" cy="94.4" r="3" fill="#0F766E"></circle>
+<circle cx="643.1" cy="94.8" r="3" fill="#0F766E"></circle>
+<circle cx="655.7" cy="94.4" r="3" fill="#0F766E"></circle><text x="655.7" y="84.4" font-size="12" fill="#0F766E" text-anchor="middle">12%</text>
+<circle cx="668.2" cy="94.9" r="3" fill="#0F766E"></circle>
+<circle cx="680.8" cy="84.6" r="3" fill="#0F766E"></circle>
+<circle cx="693.4" cy="85.6" r="3" fill="#0F766E"></circle>
+<circle cx="706.0" cy="87.3" r="3" fill="#0F766E"></circle>
+<circle cx="718.5" cy="88.9" r="3" fill="#0F766E"></circle>
+<circle cx="731.1" cy="92.9" r="3" fill="#0F766E"></circle>
+<circle cx="743.7" cy="96.2" r="3" fill="#0F766E"></circle>
+<circle cx="756.3" cy="97.8" r="3" fill="#0F766E"></circle>
+<circle cx="768.8" cy="95.4" r="3" fill="#0F766E"></circle>
+<circle cx="781.4" cy="96.9" r="3" fill="#0F766E"></circle>
+<circle cx="794.0" cy="97.2" r="3" fill="#0F766E"></circle><text x="794.0" y="87.2" font-size="12" fill="#0F766E" text-anchor="end">12%</text>
+<rect x="60" y="30" width="272" height="44" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(68,36)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0F766E" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#0F766E">5년 회수율 12% = 2030년까지 FCF ÷ EV</text></g><g transform="translate(68,54)"><text x="30" y="10" font-size="12" font-weight="400" fill="#4B5876">100%가 되어야 5년 안에 EV를 회수</text></g>
 <text x="52.0" y="172" font-size="12" fill="#4B5876" text-anchor="start">09.30 </text>
 <text x="152.6" y="172" font-size="12" fill="#4B5876" text-anchor="middle">10.14 </text>
 <text x="253.2" y="172" font-size="12" fill="#4B5876" text-anchor="middle">10.26 </text>
@@ -425,77 +422,74 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <text x="555.1" y="172" font-size="12" fill="#4B5876" text-anchor="middle">11.27 </text>
 <text x="655.7" y="172" font-size="12" fill="#4B5876" text-anchor="middle">12.09 </text>
 <text x="794.0" y="172" font-size="12" fill="#4B5876" text-anchor="end">12.24 </text>
-</svg></div><div class="fb-m"><svg viewBox="0 0 420 230" role="img" aria-label="내재 IRR과 요구수익률" style="width: 100%; height: auto">
-<line x1="52" y1="196.0" x2="394" y2="196.0" stroke="#EEF1F6"></line><text x="44" y="200.0" font-size="12" fill="#4B5876" text-anchor="end">2%</text>
-<line x1="52" y1="154.5" x2="394" y2="154.5" stroke="#EEF1F6"></line><text x="44" y="158.5" font-size="12" fill="#4B5876" text-anchor="end">6%</text>
-<line x1="52" y1="113.0" x2="394" y2="113.0" stroke="#EEF1F6"></line><text x="44" y="117.0" font-size="12" fill="#4B5876" text-anchor="end">11%</text>
+</svg></div><div class="fb-m"><svg viewBox="0 0 420 230" role="img" aria-label="5년 회수율(2030년까지 FCF ÷ EV)" style="width: 100%; height: auto">
+<line x1="52" y1="196.0" x2="394" y2="196.0" stroke="#EEF1F6"></line><text x="44" y="200.0" font-size="12" fill="#4B5876" text-anchor="end">8%</text>
+<line x1="52" y1="154.5" x2="394" y2="154.5" stroke="#EEF1F6"></line><text x="44" y="158.5" font-size="12" fill="#4B5876" text-anchor="end">10%</text>
+<line x1="52" y1="113.0" x2="394" y2="113.0" stroke="#EEF1F6"></line><text x="44" y="117.0" font-size="12" fill="#4B5876" text-anchor="end">13%</text>
 <line x1="52" y1="71.5" x2="394" y2="71.5" stroke="#EEF1F6"></line><text x="44" y="75.5" font-size="12" fill="#4B5876" text-anchor="end">15%</text>
-<line x1="52" y1="30.0" x2="394" y2="30.0" stroke="#EEF1F6"></line><text x="44" y="34.0" font-size="12" fill="#4B5876" text-anchor="end">20%</text>
-<polygon points="52.0,180.5 57.8,180.6 63.6,181.1 69.4,182.2 75.2,180.5 81.0,179.0 86.8,177.0 92.6,176.2 98.4,175.9 104.2,171.3 110.0,172.0 115.8,173.3 121.6,171.1 127.4,173.6 133.2,172.6 138.9,171.6 144.7,170.6 150.5,171.8 156.3,173.3 162.1,171.9 167.9,169.7 173.7,172.4 179.5,170.2 185.3,170.0 191.1,163.9 196.9,158.9 202.7,156.8 208.5,160.7 214.3,161.0 220.1,162.0 225.9,161.6 231.7,159.7 237.5,157.7 243.3,158.7 249.1,160.6 254.9,155.9 260.7,156.2 266.5,161.1 272.3,158.0 278.1,157.6 283.9,161.0 289.7,164.5 295.5,167.5 301.3,170.3 307.1,174.9 312.8,171.3 318.6,170.6 324.4,170.7 330.2,170.6 336.0,170.7 341.8,167.9 347.6,168.2 353.4,168.7 359.2,169.1 365.0,170.2 370.8,171.1 376.6,171.5 382.4,170.8 388.2,171.3 394.0,171.4 394.0,43.8 52.0,43.8" fill="#D2EEE8"></polygon>
-<line x1="52" y1="43.8" x2="394" y2="43.8" stroke="#9AA5BE" stroke-width="2" stroke-dasharray="6 4"></line>
-<polyline points="52.0,180.5 57.8,180.6 63.6,181.1 69.4,182.2 75.2,180.5 81.0,179.0 86.8,177.0 92.6,176.2 98.4,175.9 104.2,171.3 110.0,172.0 115.8,173.3 121.6,171.1 127.4,173.6 133.2,172.6 138.9,171.6 144.7,170.6 150.5,171.8 156.3,173.3 162.1,171.9 167.9,169.7 173.7,172.4 179.5,170.2 185.3,170.0 191.1,163.9 196.9,158.9 202.7,156.8 208.5,160.7 214.3,161.0 220.1,162.0 225.9,161.6 231.7,159.7 237.5,157.7 243.3,158.7 249.1,160.6 254.9,155.9 260.7,156.2 266.5,161.1 272.3,158.0 278.1,157.6 283.9,161.0 289.7,164.5 295.5,167.5 301.3,170.3 307.1,174.9 312.8,171.3 318.6,170.6 324.4,170.7 330.2,170.6 336.0,170.7 341.8,167.9 347.6,168.2 353.4,168.7 359.2,169.1 365.0,170.2 370.8,171.1 376.6,171.5 382.4,170.8 388.2,171.3 394.0,171.4" fill="none" stroke="#0F766E" stroke-width="3" stroke-linejoin="round"></polyline>
-<circle cx="52.0" cy="180.5" r="3" fill="#0F766E"></circle><text x="52.0" y="170.5" font-size="12" fill="#0F766E" text-anchor="start">3.5%</text>
-<circle cx="57.8" cy="180.6" r="3" fill="#0F766E"></circle>
-<circle cx="63.6" cy="181.1" r="3" fill="#0F766E"></circle>
+<line x1="52" y1="30.0" x2="394" y2="30.0" stroke="#EEF1F6"></line><text x="44" y="34.0" font-size="12" fill="#4B5876" text-anchor="end">18%</text>
+<polyline points="52.0,173.4 57.8,174.2 63.6,176.7 69.4,182.2 75.2,173.8 81.0,166.1 86.8,155.8 92.6,151.7 98.4,149.7 104.2,125.7 110.0,129.3 115.8,136.4 121.6,125.1 127.4,138.1 133.2,132.7 138.9,127.2 144.7,122.1 150.5,128.7 156.3,136.4 162.1,129.1 167.9,117.7 173.7,131.7 179.5,120.2 185.3,119.2 191.1,86.5 196.9,59.9 202.7,48.7 208.5,69.5 214.3,71.4 220.1,76.6 225.9,74.2 231.7,64.5 237.5,53.3 243.3,58.8 249.1,69.1 254.9,43.8 260.7,45.1 266.5,71.6 272.3,54.9 278.1,52.8 283.9,71.0 289.7,89.7 295.5,105.6 301.3,120.5 307.1,144.4 312.8,125.7 318.6,122.2 324.4,122.7 330.2,122.2 336.0,122.9 341.8,108.1 347.6,109.6 353.4,112.0 359.2,114.3 365.0,120.0 370.8,124.7 376.6,127.0 382.4,123.5 388.2,125.7 394.0,126.2" fill="none" stroke="#0F766E" stroke-width="3" stroke-linejoin="round"></polyline>
+<circle cx="52.0" cy="173.4" r="3" fill="#0F766E"></circle><text x="52.0" y="163.4" font-size="12" fill="#0F766E" text-anchor="start">9.3%</text>
+<circle cx="57.8" cy="174.2" r="3" fill="#0F766E"></circle>
+<circle cx="63.6" cy="176.7" r="3" fill="#0F766E"></circle>
 <circle cx="69.4" cy="182.2" r="3" fill="#0F766E"></circle>
-<circle cx="75.2" cy="180.5" r="3" fill="#0F766E"></circle>
-<circle cx="81.0" cy="179.0" r="3" fill="#0F766E"></circle>
-<circle cx="86.8" cy="177.0" r="3" fill="#0F766E"></circle>
-<circle cx="92.6" cy="176.2" r="3" fill="#0F766E"></circle>
-<circle cx="98.4" cy="175.9" r="3" fill="#0F766E"></circle><text x="98.4" y="165.9" font-size="12" fill="#0F766E" text-anchor="middle">4.0%</text>
-<circle cx="104.2" cy="171.3" r="3" fill="#0F766E"></circle>
-<circle cx="110.0" cy="172.0" r="3" fill="#0F766E"></circle>
-<circle cx="115.8" cy="173.3" r="3" fill="#0F766E"></circle>
-<circle cx="121.6" cy="171.1" r="3" fill="#0F766E"></circle>
-<circle cx="127.4" cy="173.6" r="3" fill="#0F766E"></circle>
-<circle cx="133.2" cy="172.6" r="3" fill="#0F766E"></circle>
-<circle cx="138.9" cy="171.6" r="3" fill="#0F766E"></circle>
-<circle cx="144.7" cy="170.6" r="3" fill="#0F766E"></circle><text x="144.7" y="160.6" font-size="12" fill="#0F766E" text-anchor="middle">4.5%</text>
-<circle cx="150.5" cy="171.8" r="3" fill="#0F766E"></circle>
-<circle cx="156.3" cy="173.3" r="3" fill="#0F766E"></circle>
-<circle cx="162.1" cy="171.9" r="3" fill="#0F766E"></circle>
-<circle cx="167.9" cy="169.7" r="3" fill="#0F766E"></circle>
-<circle cx="173.7" cy="172.4" r="3" fill="#0F766E"></circle>
-<circle cx="179.5" cy="170.2" r="3" fill="#0F766E"></circle>
-<circle cx="185.3" cy="170.0" r="3" fill="#0F766E"></circle>
-<circle cx="191.1" cy="163.9" r="3" fill="#0F766E"></circle><text x="191.1" y="153.9" font-size="12" fill="#0F766E" text-anchor="middle">5.3%</text>
-<circle cx="196.9" cy="158.9" r="3" fill="#0F766E"></circle>
-<circle cx="202.7" cy="156.8" r="3" fill="#0F766E"></circle>
-<circle cx="208.5" cy="160.7" r="3" fill="#0F766E"></circle>
-<circle cx="214.3" cy="161.0" r="3" fill="#0F766E"></circle>
-<circle cx="220.1" cy="162.0" r="3" fill="#0F766E"></circle>
-<circle cx="225.9" cy="161.6" r="3" fill="#0F766E"></circle>
-<circle cx="231.7" cy="159.7" r="3" fill="#0F766E"></circle>
-<circle cx="237.5" cy="157.7" r="3" fill="#0F766E"></circle><text x="237.5" y="147.7" font-size="12" fill="#0F766E" text-anchor="middle">6.0%</text>
-<circle cx="243.3" cy="158.7" r="3" fill="#0F766E"></circle>
-<circle cx="249.1" cy="160.6" r="3" fill="#0F766E"></circle>
-<circle cx="254.9" cy="155.9" r="3" fill="#0F766E"></circle>
-<circle cx="260.7" cy="156.2" r="3" fill="#0F766E"></circle>
-<circle cx="266.5" cy="161.1" r="3" fill="#0F766E"></circle>
-<circle cx="272.3" cy="158.0" r="3" fill="#0F766E"></circle>
-<circle cx="278.1" cy="157.6" r="3" fill="#0F766E"></circle>
-<circle cx="283.9" cy="161.0" r="3" fill="#0F766E"></circle><text x="283.9" y="151.0" font-size="12" fill="#0F766E" text-anchor="middle">5.6%</text>
-<circle cx="289.7" cy="164.5" r="3" fill="#0F766E"></circle>
-<circle cx="295.5" cy="167.5" r="3" fill="#0F766E"></circle>
-<circle cx="301.3" cy="170.3" r="3" fill="#0F766E"></circle>
-<circle cx="307.1" cy="174.9" r="3" fill="#0F766E"></circle>
-<circle cx="312.8" cy="171.3" r="3" fill="#0F766E"></circle>
-<circle cx="318.6" cy="170.6" r="3" fill="#0F766E"></circle>
-<circle cx="324.4" cy="170.7" r="3" fill="#0F766E"></circle>
-<circle cx="330.2" cy="170.6" r="3" fill="#0F766E"></circle><text x="330.2" y="160.6" font-size="12" fill="#0F766E" text-anchor="middle">4.5%</text>
-<circle cx="336.0" cy="170.7" r="3" fill="#0F766E"></circle>
-<circle cx="341.8" cy="167.9" r="3" fill="#0F766E"></circle>
-<circle cx="347.6" cy="168.2" r="3" fill="#0F766E"></circle>
-<circle cx="353.4" cy="168.7" r="3" fill="#0F766E"></circle>
-<circle cx="359.2" cy="169.1" r="3" fill="#0F766E"></circle>
-<circle cx="365.0" cy="170.2" r="3" fill="#0F766E"></circle>
-<circle cx="370.8" cy="171.1" r="3" fill="#0F766E"></circle>
-<circle cx="376.6" cy="171.5" r="3" fill="#0F766E"></circle>
-<circle cx="382.4" cy="170.8" r="3" fill="#0F766E"></circle>
-<circle cx="388.2" cy="171.3" r="3" fill="#0F766E"></circle>
-<circle cx="394.0" cy="171.4" r="3" fill="#0F766E"></circle><text x="394.0" y="161.4" font-size="12" fill="#0F766E" text-anchor="end">4.5%</text>
-<line x1="380.0" y1="171.4" x2="380.0" y2="43.8" stroke="#0F766E" stroke-width="1.5"></line>
-<rect x="146" y="30" width="208" height="62" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(154,36)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0F766E" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#0F766E">내재 IRR 4.5%</text></g><g transform="translate(154,54)"><line x1="0" y1="6" x2="22" y2="6" stroke="#9AA5BE" stroke-width="2" stroke-dasharray="6 4"></line><text x="30" y="10" font-size="12" font-weight="400" fill="#4B5876">요구수익률 18.5%</text></g><g transform="translate(154,72)"><rect x="0" y="1" width="22" height="10" fill="#D2EEE8"></rect><text x="30" y="10" font-size="12" font-weight="400" fill="#0F766E">차이 -14.0%p</text></g>
+<circle cx="75.2" cy="173.8" r="3" fill="#0F766E"></circle>
+<circle cx="81.0" cy="166.1" r="3" fill="#0F766E"></circle>
+<circle cx="86.8" cy="155.8" r="3" fill="#0F766E"></circle>
+<circle cx="92.6" cy="151.7" r="3" fill="#0F766E"></circle>
+<circle cx="98.4" cy="149.7" r="3" fill="#0F766E"></circle><text x="98.4" y="139.7" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="104.2" cy="125.7" r="3" fill="#0F766E"></circle>
+<circle cx="110.0" cy="129.3" r="3" fill="#0F766E"></circle>
+<circle cx="115.8" cy="136.4" r="3" fill="#0F766E"></circle>
+<circle cx="121.6" cy="125.1" r="3" fill="#0F766E"></circle>
+<circle cx="127.4" cy="138.1" r="3" fill="#0F766E"></circle>
+<circle cx="133.2" cy="132.7" r="3" fill="#0F766E"></circle>
+<circle cx="138.9" cy="127.2" r="3" fill="#0F766E"></circle>
+<circle cx="144.7" cy="122.1" r="3" fill="#0F766E"></circle><text x="144.7" y="112.1" font-size="12" fill="#0F766E" text-anchor="middle">12%</text>
+<circle cx="150.5" cy="128.7" r="3" fill="#0F766E"></circle>
+<circle cx="156.3" cy="136.4" r="3" fill="#0F766E"></circle>
+<circle cx="162.1" cy="129.1" r="3" fill="#0F766E"></circle>
+<circle cx="167.9" cy="117.7" r="3" fill="#0F766E"></circle>
+<circle cx="173.7" cy="131.7" r="3" fill="#0F766E"></circle>
+<circle cx="179.5" cy="120.2" r="3" fill="#0F766E"></circle>
+<circle cx="185.3" cy="119.2" r="3" fill="#0F766E"></circle>
+<circle cx="191.1" cy="86.5" r="3" fill="#0F766E"></circle><text x="191.1" y="76.5" font-size="12" fill="#0F766E" text-anchor="middle">14%</text>
+<circle cx="196.9" cy="59.9" r="3" fill="#0F766E"></circle>
+<circle cx="202.7" cy="48.7" r="3" fill="#0F766E"></circle>
+<circle cx="208.5" cy="69.5" r="3" fill="#0F766E"></circle>
+<circle cx="214.3" cy="71.4" r="3" fill="#0F766E"></circle>
+<circle cx="220.1" cy="76.6" r="3" fill="#0F766E"></circle>
+<circle cx="225.9" cy="74.2" r="3" fill="#0F766E"></circle>
+<circle cx="231.7" cy="64.5" r="3" fill="#0F766E"></circle>
+<circle cx="237.5" cy="53.3" r="3" fill="#0F766E"></circle><text x="237.5" y="43.3" font-size="12" fill="#0F766E" text-anchor="middle">16%</text>
+<circle cx="243.3" cy="58.8" r="3" fill="#0F766E"></circle>
+<circle cx="249.1" cy="69.1" r="3" fill="#0F766E"></circle>
+<circle cx="254.9" cy="43.8" r="3" fill="#0F766E"></circle>
+<circle cx="260.7" cy="45.1" r="3" fill="#0F766E"></circle>
+<circle cx="266.5" cy="71.6" r="3" fill="#0F766E"></circle>
+<circle cx="272.3" cy="54.9" r="3" fill="#0F766E"></circle>
+<circle cx="278.1" cy="52.8" r="3" fill="#0F766E"></circle>
+<circle cx="283.9" cy="71.0" r="3" fill="#0F766E"></circle><text x="283.9" y="61.0" font-size="12" fill="#0F766E" text-anchor="middle">15%</text>
+<circle cx="289.7" cy="89.7" r="3" fill="#0F766E"></circle>
+<circle cx="295.5" cy="105.6" r="3" fill="#0F766E"></circle>
+<circle cx="301.3" cy="120.5" r="3" fill="#0F766E"></circle>
+<circle cx="307.1" cy="144.4" r="3" fill="#0F766E"></circle>
+<circle cx="312.8" cy="125.7" r="3" fill="#0F766E"></circle>
+<circle cx="318.6" cy="122.2" r="3" fill="#0F766E"></circle>
+<circle cx="324.4" cy="122.7" r="3" fill="#0F766E"></circle>
+<circle cx="330.2" cy="122.2" r="3" fill="#0F766E"></circle><text x="330.2" y="112.2" font-size="12" fill="#0F766E" text-anchor="middle">12%</text>
+<circle cx="336.0" cy="122.9" r="3" fill="#0F766E"></circle>
+<circle cx="341.8" cy="108.1" r="3" fill="#0F766E"></circle>
+<circle cx="347.6" cy="109.6" r="3" fill="#0F766E"></circle>
+<circle cx="353.4" cy="112.0" r="3" fill="#0F766E"></circle>
+<circle cx="359.2" cy="114.3" r="3" fill="#0F766E"></circle>
+<circle cx="365.0" cy="120.0" r="3" fill="#0F766E"></circle>
+<circle cx="370.8" cy="124.7" r="3" fill="#0F766E"></circle>
+<circle cx="376.6" cy="127.0" r="3" fill="#0F766E"></circle>
+<circle cx="382.4" cy="123.5" r="3" fill="#0F766E"></circle>
+<circle cx="388.2" cy="125.7" r="3" fill="#0F766E"></circle>
+<circle cx="394.0" cy="126.2" r="3" fill="#0F766E"></circle><text x="394.0" y="116.2" font-size="12" fill="#0F766E" text-anchor="end">12%</text>
+<rect x="108" y="144" width="272" height="44" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(116,150)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0F766E" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#0F766E">5년 회수율 12% = 2030년까지 FCF ÷ EV</text></g><g transform="translate(116,168)"><text x="30" y="10" font-size="12" font-weight="400" fill="#4B5876">100%가 되어야 5년 안에 EV를 회수</text></g>
 <text x="52.0" y="222" font-size="12" fill="#4B5876" text-anchor="start">09.30 </text>
 <text x="98.4" y="222" font-size="12" fill="#4B5876" text-anchor="middle">10.14 </text>
 <text x="144.7" y="222" font-size="12" fill="#4B5876" text-anchor="middle">10.26 </text>
@@ -527,7 +521,7 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <text x="213.0" y="32" font-size="12" fill="#4B5876" text-anchor="end">EV 23.8조 − 현재가치 2.0조</text>
 </svg></div>
 </figure>
-<figure class="fb-brief" style="margin: 0; min-width: 0"><div style="border: 1px solid #D5DCEB; border-left: 4px solid #0C2461; border-radius: 10px; background: #F5F8FD; padding: 14px 18px 12px"><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; margin-bottom: 7px"><span style="font-size: 15px; font-weight: 900; letter-spacing: -0.03em; color: #0C2461">이번 갱신 요약</span><span style="font-size: 11.5px; color: #6B7589">2026-12-25 18:52 갱신 · 12월 24일 종가 기준</span></div><p style="margin: 0; font-size: 13.5px; line-height: 1.8; color: #1B2540; word-break: keep-all">가정은 그대로 두고 12월 24일 종가 <b style="color: #0C2461; font-weight: 700">156,100원</b>(직전 기록 대비 +0.3%)만 새로 넣었습니다. FCF 배수 <b style="color: #0C2461; font-weight: 700">9.07배</b>는 최근 3개월 평균 8.75배보다 <b style="color: #0C2461; font-weight: 700">4%</b> 높습니다. 내재 IRR은 <b style="color: #0C2461; font-weight: 700">4.5%</b>로 요구수익률 18.5%에 14.0%p 못 미치고 EV의 <b style="color: #0C2461; font-weight: 700">92%</b>(21.8조 원)가 예측기간 뒤 현금흐름의 몫이어서, 지금 주가는 2031년 이후의 성장을 미리 반영하고 있습니다.</p><div style="margin-top: 6px; font-size: 11px; color: #8A94A8">모델 숫자로 자동 작성한 요약입니다.</div></div></figure>
+<figure class="fb-brief" style="margin: 0; min-width: 0"><div style="border: 1px solid #D5DCEB; border-left: 4px solid #0C2461; border-radius: 10px; background: #F5F8FD; padding: 14px 18px 12px"><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; margin-bottom: 7px"><span style="font-size: 15px; font-weight: 900; letter-spacing: -0.03em; color: #0C2461">이번 갱신 요약</span><span style="font-size: 11.5px; color: #6B7589">2026-12-25 20:17 갱신 · 12월 24일 종가 기준</span></div><p style="margin: 0; font-size: 13.5px; line-height: 1.8; color: #1B2540; word-break: keep-all">가정은 그대로 두고 12월 24일 종가 <b style="color: #0C2461; font-weight: 700">156,100원</b>(직전 기록 대비 +0.3%)만 새로 넣었습니다. FCF 배수 <b style="color: #0C2461; font-weight: 700">9.07배</b>는 최근 3개월 평균 8.75배보다 <b style="color: #0C2461; font-weight: 700">4%</b> 높습니다. 5년 안 회수 불가: 2030년까지 FCF로 EV의 <b style="color: #0C2461; font-weight: 700">12%</b>만 회수합니다. 요구수익률 18.5%로 할인하면 EV의 <b style="color: #0C2461; font-weight: 700">92%</b>(21.8조 원)가 2031년 이후 현금흐름의 몫입니다.</p><div style="margin-top: 6px; font-size: 11px; color: #8A94A8">모델 숫자로 자동 작성한 요약입니다.</div></div></figure>
 <figure style="margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 8px">
 <figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 20px; font-weight: 900; letter-spacing: -0.04em; color: rgb(12, 36, 97)">FCF 합계 History</span><span style="font-size: 13px; color: rgb(75, 88, 118)">주요 변동이 발생한 시점에 따라 FCF 5년 합계, 시가총액, FCF 배수를 나타냅니다.</span></figcaption>
 <div style="overflow-x: auto">
@@ -644,7 +638,7 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <section style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px">
 <h2 style="margin: 0; font-size: 20px; font-weight: 900; letter-spacing: -0.04em; color: #0C2461">주석</h2>
-<span style="font-size: 14px; color: #4B5876"><span class="fbn-sub">번호 색은 그 뉴스가 건드린 FCF 항목입니다:<span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #0F766E; margin: 0 4px 0 8px"></span>매출</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #C2410C; margin: 0 4px 0 8px"></span>비용</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #0369A1; margin: 0 4px 0 8px"></span>설비투자</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #6D28D9; margin: 0 4px 0 8px"></span>운전자본</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #A16207; margin: 0 4px 0 8px"></span>세금·환율 등</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #8792A8; margin: 0 4px 0 8px"></span>구분 없음</span>. 이번 버전에 반영한 뉴스는 위 FCF Table의 바뀐 칸에도 같은 색을 칠합니다. 뉴스 한 건이 바꾼 가정마다 한 줄입니다.</span></span>
+<span style="font-size: 14px; color: #4B5876"><span class="fbn-sub">번호 색은 그 뉴스가 건드린 FCF 항목입니다:<span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #0F766E; margin: 0 4px 0 8px"></span>매출</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #C2410C; margin: 0 4px 0 8px"></span>비용</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #0369A1; margin: 0 4px 0 8px"></span>설비투자</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #6D28D9; margin: 0 4px 0 8px"></span>운전자본</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #A16207; margin: 0 4px 0 8px"></span>세금·환율 등</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #8792A8; margin: 0 4px 0 8px"></span>구분 없음</span>. 이번 버전에 반영한 뉴스는 위 FCF Table의 바뀐 칸에도 같은 색을 칠합니다. 틈 = 5년 FCF 변화율 − 주가 변화율이며, 0에 가까우면 주가가 추정이 바뀐 만큼 움직였다는 뜻입니다. 뉴스 한 건이 바꾼 가정마다 한 줄입니다.</span></span>
 <span style="font-size: 14px; color: #4B5876">분류 = 뉴스 유형 · 스토리 변화 · 3P 단계</span>
 </div>
 <div style="overflow-x: auto">
@@ -652,18 +646,17 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <thead><tr>
 <th scope="col" style="width: 5%; text-align: left">번호</th>
 <th scope="col" style="width: 8%; text-align: left">날짜</th>
-<th scope="col" style="width: 19%; text-align: left">뉴스·공시</th>
+<th scope="col" style="width: 21%; text-align: left">뉴스·공시</th>
 <th scope="col" style="width: 12%; text-align: left">분류</th>
-<th scope="col" style="width: 15%; text-align: left">가정 (전 → 후)</th>
+<th scope="col" style="width: 17%; text-align: left">가정 (전 → 후)</th>
 <th scope="col" style="width: 7%; text-align: left">적용 기간</th>
 <th scope="col" style="width: 7%; text-align: right">FCF 변화</th>
-<th scope="col" style="width: 6%; text-align: right">IRR 변화</th>
 <th scope="col" style="width: 6%; text-align: right">주가 변화</th>
 <th scope="col" style="width: 5%; text-align: right">틈</th>
-<th scope="col" style="width: 10%; text-align: left">회계사 의견</th>
+<th scope="col" style="width: 12%; text-align: left">회계사 의견</th>
 </tr></thead>
 <tbody>
-<tr><td colspan="11" style="text-align: left; color: #4B5876">반영한 뉴스·공시가 없습니다.</td></tr>
+<tr><td colspan="10" style="text-align: left; color: #4B5876">반영한 뉴스·공시가 없습니다.</td></tr>
 </tbody>
 </table>
 <style>.fbn-t td:nth-child(3),.fbn-t td:nth-child(5){white-space:normal;min-width:230px;line-height:1.45}.fbn-ck{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.fbn-ck:not(:checked) ~ table .fbn-x{display:none}.fbn-ck:checked ~ .fbn-btn .fbn-a{display:none}.fbn-ck:not(:checked) ~ .fbn-btn .fbn-b{display:none}.fbn-btn{display:inline-flex;align-items:center;margin:10px 0 2px;padding:6px 14px;border:1px solid #C9D0DE;border-radius:999px;font-size:13px;font-weight:700;color:#0C2461;background:#FFFFFF;cursor:pointer}.fbn-btn:hover{background:#F3F6FB}.fbn-ck:focus-visible ~ .fbn-btn{outline:2px solid #0C2461;outline-offset:2px}@media print{.fbn-ck ~ table .fbn-x{display:table-row !important}.fbn-btn{display:none} }</style>
@@ -674,8 +667,8 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">FCF 합계</b>&nbsp; 기준일 현재 리서치로 산출한 5개년 FCF 추정치의 합계입니다. 별도의 할인율 가정 없이 명목금액으로 합산합니다.</p>
 <p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">FCF 배수</b>&nbsp; FCF 배수 = EV ÷ FCF 5년 합계, EV = 시가총액 + 차입금 − 현금 ± 조정(지급 예정 배당, 비영업자산 등)</p>
 <p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">시장 내재 잔존가치</b>&nbsp; 기업가치(EV) − 예측기간 FCF의 현재가치(요구수익률로 할인). 음(−)의 값은 현재 시장가격이 예측기간 FCF의 현재가치에도 미치지 못함을 뜻하며, 양(+)의 값은 예측기간 이후 현금흐름에 대해 시장이 인정하는 가치를 뜻합니다.</p>
-<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">틈</b>&nbsp; 틈 = FCF 합계 변화율 − 주가 변화율</p>
-<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">내재 IRR</b>&nbsp; 현재 EV와 추정 FCF(5년 + 잔존가치)의 현재가치를 같게 만드는 할인율입니다. 시장 기대수익률과 비교해 주가가 약속하는 수익률을 봅니다.</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">틈</b>&nbsp; 틈 = 5년 FCF 변화율 − 주가 변화율. 뉴스 한 건이 5년 FCF 추정을 바꾼 비율에서, 그 뉴스 뒤 주가가 움직인 비율을 뺀 값입니다. 0에 가까우면 주가가 추정이 바뀐 만큼 움직인 것입니다. 양(+)이면 주가가 추정 변화보다 덜 올랐거나 더 내린 것이고, 음(−)이면 주가가 추정 변화보다 더 올랐거나 덜 내린 것입니다. 틈이 크면 추정에 없는 요인(신뢰, 금리, 수급)이 주가를 움직였거나 시장이 그 뉴스를 추정과 다르게 읽었다는 신호입니다.</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">5년 IRR</b>&nbsp; 지금 EV와 2030년까지 추정 FCF의 현재가치를 같게 만드는 할인율입니다. 2031년 이후 현금흐름은 넣지 않습니다. 최근 결산 뒤의 월별 FCF로 계산합니다(그 전 실적은 이미 현금·차입금에 들어 있습니다). 그 합계가 EV보다 작으면 &quot;5년 안 회수 불가&quot;와 회수율(2030년까지 FCF ÷ EV)을 적으며, 회수율은 1 ÷ FCF 배수와 조금 다를 수 있습니다.</p>
 <p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">ROIC · 재투자율</b>&nbsp; ROIC = NOPLAT ÷ 기초 투하자본, 재투자율 = 재투자 ÷ NOPLAT. 추정이 현실적인지 보는 검산입니다.</p>
 <p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">해석 방향</b>&nbsp; 시장의 현재 평가가치가 기업의 예상되는 현금흐름 대비 어느 정도의 평가를 받고 있는지 확인합니다. FCF 배수에 따라 시장이 바라보는 기업 성과의 불확실성 수준과 그 변화를 파악할 수 있고, 이 역사적인 변화를 통해 시장의 기대 등을 확인할 수 있습니다.</p>
 </div>
@@ -688,6 +681,6 @@ function denyDownload(){if(window.parent!==window){parent.postMessage({fcfToast:
 (function(){function post(){try{parent.postMessage({fcfHeight:Math.ceil(document.body.getBoundingClientRect().height)},'*')}catch(e){}}
 window.addEventListener('load',post);if(window.ResizeObserver){new ResizeObserver(post).observe(document.body)}})();
 </script>
-<!--FBHIST [{"k":"20260930","d":"2026.09.30","p":205000.0,"m":30.5081,"e":31.1099,"f":2.6278,"x":11.838958,"i":0.034598,"b":1},{"k":"20261001","d":"2026.10.01","p":206000.0,"m":30.6569,"e":31.2587,"f":2.6278,"x":11.895592,"i":0.03444,"b":1},{"k":"20261002","d":"2026.10.02","p":209500.0,"m":31.1778,"e":31.7795,"f":2.6278,"x":12.093811,"i":0.033899,"b":1},{"k":"20261006","d":"2026.10.06","p":217500.0,"m":32.3683,"e":32.9701,"f":2.6278,"x":12.546882,"i":0.032724,"b":1},{"k":"20261007","d":"2026.10.07","p":205500.0,"m":30.5825,"e":31.1843,"f":2.6278,"x":11.867275,"i":0.034519,"b":1},{"k":"20261008","d":"2026.10.08","p":195500.0,"m":29.0943,"e":29.6961,"f":2.6278,"x":11.300936,"i":0.036173,"b":1},{"k":"20261012","d":"2026.10.12","p":183600.0,"m":27.3234,"e":27.9251,"f":2.6278,"x":10.626992,"i":0.038363,"b":1},{"k":"20261013","d":"2026.10.13","p":179200.0,"m":26.6685,"e":27.2703,"f":2.6278,"x":10.377802,"i":0.039241,"b":1},{"k":"20261014","d":"2026.10.14","p":177200.0,"m":26.3709,"e":26.9727,"f":2.6278,"x":10.264535,"i":0.039654,"b":1},{"k":"20261015","d":"2026.10.15","p":155700.0,"m":23.1713,"e":23.773,"f":2.6278,"x":9.046905,"i":0.044714,"b":1},{"k":"20261016","d":"2026.10.16","p":158600.0,"m":23.6029,"e":24.2046,"f":2.6278,"x":9.211143,"i":0.043957,"b":1},{"k":"20261019","d":"2026.10.19","p":164600.0,"m":24.4958,"e":25.0975,"f":2.6278,"x":9.550947,"i":0.04247,"b":1},{"k":"20261020","d":"2026.10.20","p":155200.0,"m":23.0969,"e":23.6986,"f":2.6278,"x":9.018588,"i":0.044847,"b":1},{"k":"20261021","d":"2026.10.21","p":166100.0,"m":24.719,"e":25.3208,"f":2.6278,"x":9.635898,"i":0.042113,"b":1},{"k":"20261022","d":"2026.10.22","p":161400.0,"m":24.0195,"e":24.6213,"f":2.6278,"x":9.369718,"i":0.04325,"b":1},{"k":"20261023","d":"2026.10.23","p":156900.0,"m":23.3499,"e":23.9516,"f":2.6278,"x":9.114866,"i":0.044397,"b":1},{"k":"20261026","d":"2026.10.26","p":152900.0,"m":22.7546,"e":23.3563,"f":2.6278,"x":8.88833,"i":0.04547,"b":1},{"k":"20261027","d":"2026.10.27","p":158100.0,"m":23.5284,"e":24.1302,"f":2.6278,"x":9.182826,"i":0.044086,"b":1},{"k":"20261028","d":"2026.10.28","p":164600.0,"m":24.4958,"e":25.0975,"f":2.6278,"x":9.550947,"i":0.04247,"b":1},{"k":"20261029","d":"2026.10.29","p":158400.0,"m":23.5731,"e":24.1748,"f":2.6278,"x":9.199816,"i":0.044008,"b":1},{"k":"20261030","d":"2026.10.30","p":149600.0,"m":22.2635,"e":22.8652,"f":2.6278,"x":8.701438,"i":0.046395,"b":1},{"k":"20261102","d":"2026.11.02","p":160600.0,"m":23.9005,"e":24.5022,"f":2.6278,"x":9.324411,"i":0.04345,"b":1},{"k":"20261103","d":"2026.11.03","p":151500.0,"m":22.5462,"e":23.148,"f":2.6278,"x":8.809042,"i":0.045858,"b":1},{"k":"20261104","d":"2026.11.04","p":150700.0,"m":22.4272,"e":23.0289,"f":2.6278,"x":8.763735,"i":0.046083,"b":1},{"k":"20261105","d":"2026.11.05","p":129800.0,"m":19.3168,"e":19.9186,"f":2.6278,"x":7.580086,"i":0.052854,"b":1},{"k":"20261106","d":"2026.11.06","p":116500.0,"m":17.3375,"e":17.9393,"f":2.6278,"x":6.826854,"i":0.058319,"b":1},{"k":"20261109","d":"2026.11.09","p":111700.0,"m":16.6232,"e":17.2249,"f":2.6278,"x":6.555011,"i":0.060583,"b":1},{"k":"20261110","d":"2026.11.10","p":121000.0,"m":18.0072,"e":18.609,"f":2.6278,"x":7.081707,"i":0.056347,"b":1},{"k":"20261111","d":"2026.11.11","p":121900.0,"m":18.1412,"e":18.7429,"f":2.6278,"x":7.132678,"i":0.055968,"b":1},{"k":"20261112","d":"2026.11.12","p":124500.0,"m":18.5281,"e":19.1298,"f":2.6278,"x":7.279926,"i":0.054903,"b":1},{"k":"20261113","d":"2026.11.13","p":123300.0,"m":18.3495,"e":18.9513,"f":2.6278,"x":7.211965,"i":0.05539,"b":1},{"k":"20261116","d":"2026.11.16","p":118600.0,"m":17.6501,"e":18.2518,"f":2.6278,"x":6.945786,"i":0.057381,"b":1},{"k":"20261117","d":"2026.11.17","p":113600.0,"m":16.906,"e":17.5077,"f":2.6278,"x":6.662616,"i":0.059666,"b":1},{"k":"20261118","d":"2026.11.18","p":116000.0,"m":17.2631,"e":17.8649,"f":2.6278,"x":6.798537,"i":0.058547,"b":1},{"k":"20261119","d":"2026.11.19","p":120800.0,"m":17.9775,"e":18.5792,"f":2.6278,"x":7.07038,"i":0.056431,"b":1},{"k":"20261120","d":"2026.11.20","p":109700.0,"m":16.3256,"e":16.9273,"f":2.6278,"x":6.441743,"i":0.061579,"b":1},{"k":"20261123","d":"2026.11.23","p":110200.0,"m":16.4,"e":17.0017,"f":2.6278,"x":6.47006,"i":0.061327,"b":1},{"k":"20261124","d":"2026.11.24","p":122000.0,"m":18.156,"e":18.7578,"f":2.6278,"x":7.138341,"i":0.055927,"b":1},{"k":"20261125","d":"2026.11.25","p":114300.0,"m":17.0101,"e":17.6119,"f":2.6278,"x":6.70226,"i":0.059335,"b":1},{"k":"20261126","d":"2026.11.26","p":113400.0,"m":16.8762,"e":17.4779,"f":2.6278,"x":6.651289,"i":0.059761,"b":1},{"k":"20261127","d":"2026.11.27","p":121700.0,"m":18.1114,"e":18.7131,"f":2.6278,"x":7.121351,"i":0.056052,"b":1},{"k":"20261130","d":"2026.11.30","p":131600.0,"m":19.5847,"e":20.1865,"f":2.6278,"x":7.682027,"i":0.052193,"b":1},{"k":"20261201","d":"2026.12.01","p":141300.0,"m":21.0283,"e":21.63,"f":2.6278,"x":8.231376,"i":0.048899,"b":1},{"k":"20261202","d":"2026.12.02","p":151700.0,"m":22.576,"e":23.1777,"f":2.6278,"x":8.820369,"i":0.045802,"b":1},{"k":"20261203","d":"2026.12.03","p":172000.0,"m":25.597,"e":26.1988,"f":2.6278,"x":9.970038,"i":0.040769,"b":1},{"k":"20261204","d":"2026.12.04","p":155700.0,"m":23.1713,"e":23.773,"f":2.6278,"x":9.046905,"i":0.044714,"b":1},{"k":"20261207","d":"2026.12.07","p":153000.0,"m":22.7695,"e":23.3712,"f":2.6278,"x":8.893993,"i":0.045443,"b":1},{"k":"20261208","d":"2026.12.08","p":153400.0,"m":22.829,"e":23.4307,"f":2.6278,"x":8.916647,"i":0.045333,"b":1},{"k":"20261209","d":"2026.12.09","p":153000.0,"m":22.7695,"e":23.3712,"f":2.6278,"x":8.893993,"i":0.045443,"b":1},{"k":"20261210","d":"2026.12.10","p":153500.0,"m":22.8439,"e":23.4456,"f":2.6278,"x":8.92231,"i":0.045306,"b":1},{"k":"20261211","d":"2026.12.11","p":142900.0,"m":21.2664,"e":21.8681,"f":2.6278,"x":8.32199,"i":0.048395,"b":1},{"k":"20261214","d":"2026.12.14","p":143900.0,"m":21.4152,"e":22.017,"f":2.6278,"x":8.378624,"i":0.048086,"b":1},{"k":"20261215","d":"2026.12.15","p":145600.0,"m":21.6682,"e":22.2699,"f":2.6278,"x":8.474902,"i":0.047569,"b":1},{"k":"20261216","d":"2026.12.16","p":147200.0,"m":21.9063,"e":22.5081,"f":2.6278,"x":8.565516,"i":0.047092,"b":1},{"k":"20261217","d":"2026.12.17","p":151300.0,"m":22.5165,"e":23.1182,"f":2.6278,"x":8.797715,"i":0.045914,"b":1},{"k":"20261218","d":"2026.12.18","p":154900.0,"m":23.0522,"e":23.654,"f":2.6278,"x":9.001598,"i":0.044927,"b":1},{"k":"20261221","d":"2026.12.21","p":156700.0,"m":23.3201,"e":23.9218,"f":2.6278,"x":9.103539,"i":0.04445,"b":1},{"k":"20261222","d":"2026.12.22","p":154000.0,"m":22.9183,"e":23.52,"f":2.6278,"x":8.950627,"i":0.04517,"b":1},{"k":"20261223","d":"2026.12.23","p":155700.0,"m":23.1713,"e":23.773,"f":2.6278,"x":9.046905,"i":0.044714,"b":1},{"k":"20261224","d":"2026.12.24","p":156100,"m":23.2308,"e":23.8326,"f":2.6278,"x":9.069558,"i":0.044608}]-->
+<!--FBHIST [{"k":"20260930","d":"2026.09.30","p":205000.0,"m":30.5081,"e":31.1099,"f":2.6278,"x":11.838958,"i":-0.57174,"r":0.093275,"b":1},{"k":"20261001","d":"2026.10.01","p":206000.0,"m":30.6569,"e":31.2587,"f":2.6278,"x":11.895592,"i":-0.572382,"r":0.092831,"b":1},{"k":"20261002","d":"2026.10.02","p":209500.0,"m":31.1778,"e":31.7795,"f":2.6278,"x":12.093811,"i":-0.574596,"r":0.09131,"b":1},{"k":"20261006","d":"2026.10.06","p":217500.0,"m":32.3683,"e":32.9701,"f":2.6278,"x":12.546882,"i":-0.579474,"r":0.088012,"b":1},{"k":"20261007","d":"2026.10.07","p":205500.0,"m":30.5825,"e":31.1843,"f":2.6278,"x":11.867275,"i":-0.572062,"r":0.093053,"b":1},{"k":"20261008","d":"2026.10.08","p":195500.0,"m":29.0943,"e":29.6961,"f":2.6278,"x":11.300936,"i":-0.565422,"r":0.097716,"b":1},{"k":"20261012","d":"2026.10.12","p":183600.0,"m":27.3234,"e":27.9251,"f":2.6278,"x":10.626992,"i":-0.556895,"r":0.103913,"b":1},{"k":"20261013","d":"2026.10.13","p":179200.0,"m":26.6685,"e":27.2703,"f":2.6278,"x":10.377802,"i":-0.553551,"r":0.106408,"b":1},{"k":"20261014","d":"2026.10.14","p":177200.0,"m":26.3709,"e":26.9727,"f":2.6278,"x":10.264535,"i":-0.551994,"r":0.107582,"b":1},{"k":"20261015","d":"2026.10.15","p":155700.0,"m":23.1713,"e":23.773,"f":2.6278,"x":9.046905,"i":-0.533587,"r":0.122062,"b":1},{"k":"20261016","d":"2026.10.16","p":158600.0,"m":23.6029,"e":24.2046,"f":2.6278,"x":9.211143,"i":-0.536265,"r":0.119885,"b":1},{"k":"20261019","d":"2026.10.19","p":164600.0,"m":24.4958,"e":25.0975,"f":2.6278,"x":9.550947,"i":-0.541601,"r":0.11562,"b":1},{"k":"20261020","d":"2026.10.20","p":155200.0,"m":23.0969,"e":23.6986,"f":2.6278,"x":9.018588,"i":-0.533118,"r":0.122445,"b":1},{"k":"20261021","d":"2026.10.21","p":166100.0,"m":24.719,"e":25.3208,"f":2.6278,"x":9.635898,"i":-0.542895,"r":0.114601,"b":1},{"k":"20261022","d":"2026.10.22","p":161400.0,"m":24.0195,"e":24.6213,"f":2.6278,"x":9.369718,"i":-0.538789,"r":0.117856,"b":1},{"k":"20261023","d":"2026.10.23","p":156900.0,"m":23.3499,"e":23.9516,"f":2.6278,"x":9.114866,"i":-0.534703,"r":0.121152,"b":1},{"k":"20261026","d":"2026.10.26","p":152900.0,"m":22.7546,"e":23.3563,"f":2.6278,"x":8.88833,"i":-0.530935,"r":0.12424,"b":1},{"k":"20261027","d":"2026.10.27","p":158100.0,"m":23.5284,"e":24.1302,"f":2.6278,"x":9.182826,"i":-0.535808,"r":0.120255,"b":1},{"k":"20261028","d":"2026.10.28","p":164600.0,"m":24.4958,"e":25.0975,"f":2.6278,"x":9.550947,"i":-0.541601,"r":0.11562,"b":1},{"k":"20261029","d":"2026.10.29","p":158400.0,"m":23.5731,"e":24.1748,"f":2.6278,"x":9.199816,"i":-0.536082,"r":0.120033,"b":1},{"k":"20261030","d":"2026.10.30","p":149600.0,"m":22.2635,"e":22.8652,"f":2.6278,"x":8.701438,"i":-0.527724,"r":0.126908,"b":1},{"k":"20261102","d":"2026.11.02","p":160600.0,"m":23.9005,"e":24.5022,"f":2.6278,"x":9.324411,"i":-0.538074,"r":0.118429,"b":1},{"k":"20261103","d":"2026.11.03","p":151500.0,"m":22.5462,"e":23.148,"f":2.6278,"x":8.809042,"i":-0.529585,"r":0.125358,"b":1},{"k":"20261104","d":"2026.11.04","p":150700.0,"m":22.4272,"e":23.0289,"f":2.6278,"x":8.763735,"i":-0.528805,"r":0.126006,"b":1},{"k":"20261105","d":"2026.11.05","p":129800.0,"m":19.3168,"e":19.9186,"f":2.6278,"x":7.580086,"i":-0.506203,"r":0.145682,"b":1},{"k":"20261106","d":"2026.11.06","p":116500.0,"m":17.3375,"e":17.9393,"f":2.6278,"x":6.826854,"i":-0.489054,"r":0.161755,"b":1},{"k":"20261109","d":"2026.11.09","p":111700.0,"m":16.6232,"e":17.2249,"f":2.6278,"x":6.555011,"i":-0.482194,"r":0.168464,"b":1},{"k":"20261110","d":"2026.11.10","p":121000.0,"m":18.0072,"e":18.609,"f":2.6278,"x":7.081707,"i":-0.495144,"r":0.155934,"b":1},{"k":"20261111","d":"2026.11.11","p":121900.0,"m":18.1412,"e":18.7429,"f":2.6278,"x":7.132678,"i":-0.496324,"r":0.15482,"b":1},{"k":"20261112","d":"2026.11.12","p":124500.0,"m":18.5281,"e":19.1298,"f":2.6278,"x":7.279926,"i":-0.499669,"r":0.151689,"b":1},{"k":"20261113","d":"2026.11.13","p":123300.0,"m":18.3495,"e":18.9513,"f":2.6278,"x":7.211965,"i":-0.498138,"r":0.153118,"b":1},{"k":"20261116","d":"2026.11.16","p":118600.0,"m":17.6501,"e":18.2518,"f":2.6278,"x":6.945786,"i":-0.491935,"r":0.158986,"b":1},{"k":"20261117","d":"2026.11.17","p":113600.0,"m":16.906,"e":17.5077,"f":2.6278,"x":6.662616,"i":-0.484957,"r":0.165743,"b":1},{"k":"20261118","d":"2026.11.18","p":116000.0,"m":17.2631,"e":17.8649,"f":2.6278,"x":6.798537,"i":-0.488358,"r":0.162429,"b":1},{"k":"20261119","d":"2026.11.19","p":120800.0,"m":17.9775,"e":18.5792,"f":2.6278,"x":7.07038,"i":-0.494879,"r":0.156184,"b":1},{"k":"20261120","d":"2026.11.20","p":109700.0,"m":16.3256,"e":16.9273,"f":2.6278,"x":6.441743,"i":-0.479216,"r":0.171426,"b":1},{"k":"20261123","d":"2026.11.23","p":110200.0,"m":16.4,"e":17.0017,"f":2.6278,"x":6.47006,"i":-0.479967,"r":0.170676,"b":1},{"k":"20261124","d":"2026.11.24","p":122000.0,"m":18.156,"e":18.7578,"f":2.6278,"x":7.138341,"i":-0.496455,"r":0.154697,"b":1},{"k":"20261125","d":"2026.11.25","p":114300.0,"m":17.0101,"e":17.6119,"f":2.6278,"x":6.70226,"i":-0.485959,"r":0.164762,"b":1},{"k":"20261126","d":"2026.11.26","p":113400.0,"m":16.8762,"e":17.4779,"f":2.6278,"x":6.651289,"i":-0.484669,"r":0.166026,"b":1},{"k":"20261127","d":"2026.11.27","p":121700.0,"m":18.1114,"e":18.7131,"f":2.6278,"x":7.121351,"i":-0.496062,"r":0.155067,"b":1},{"k":"20261130","d":"2026.11.30","p":131600.0,"m":19.5847,"e":20.1865,"f":2.6278,"x":7.682027,"i":-0.50834,"r":0.143748,"b":1},{"k":"20261201","d":"2026.12.01","p":141300.0,"m":21.0283,"e":21.63,"f":2.6278,"x":8.231376,"i":-0.519204,"r":0.134155,"b":1},{"k":"20261202","d":"2026.12.02","p":151700.0,"m":22.576,"e":23.1777,"f":2.6278,"x":8.820369,"i":-0.529779,"r":0.125197,"b":1},{"k":"20261203","d":"2026.12.03","p":172000.0,"m":25.597,"e":26.1988,"f":2.6278,"x":9.970038,"i":-0.54783,"r":0.11076,"b":1},{"k":"20261204","d":"2026.12.04","p":155700.0,"m":23.1713,"e":23.773,"f":2.6278,"x":9.046905,"i":-0.533587,"r":0.122062,"b":1},{"k":"20261207","d":"2026.12.07","p":153000.0,"m":22.7695,"e":23.3712,"f":2.6278,"x":8.893993,"i":-0.531031,"r":0.12416,"b":1},{"k":"20261208","d":"2026.12.08","p":153400.0,"m":22.829,"e":23.4307,"f":2.6278,"x":8.916647,"i":-0.531413,"r":0.123845,"b":1},{"k":"20261209","d":"2026.12.09","p":153000.0,"m":22.7695,"e":23.3712,"f":2.6278,"x":8.893993,"i":-0.531031,"r":0.12416,"b":1},{"k":"20261210","d":"2026.12.10","p":153500.0,"m":22.8439,"e":23.4456,"f":2.6278,"x":8.92231,"i":-0.531509,"r":0.123766,"b":1},{"k":"20261211","d":"2026.12.11","p":142900.0,"m":21.2664,"e":21.8681,"f":2.6278,"x":8.32199,"i":-0.520899,"r":0.132695,"b":1},{"k":"20261214","d":"2026.12.14","p":143900.0,"m":21.4152,"e":22.017,"f":2.6278,"x":8.378624,"i":-0.521946,"r":0.131797,"b":1},{"k":"20261215","d":"2026.12.15","p":145600.0,"m":21.6682,"e":22.2699,"f":2.6278,"x":8.474902,"i":-0.523701,"r":0.1303,"b":1},{"k":"20261216","d":"2026.12.16","p":147200.0,"m":21.9063,"e":22.5081,"f":2.6278,"x":8.565516,"i":-0.525329,"r":0.128921,"b":1},{"k":"20261217","d":"2026.12.17","p":151300.0,"m":22.5165,"e":23.1182,"f":2.6278,"x":8.797715,"i":-0.52939,"r":0.125519,"b":1},{"k":"20261218","d":"2026.12.18","p":154900.0,"m":23.0522,"e":23.654,"f":2.6278,"x":9.001598,"i":-0.532836,"r":0.122676,"b":1},{"k":"20261221","d":"2026.12.21","p":156700.0,"m":23.3201,"e":23.9218,"f":2.6278,"x":9.103539,"i":-0.534518,"r":0.121303,"b":1},{"k":"20261222","d":"2026.12.22","p":154000.0,"m":22.9183,"e":23.52,"f":2.6278,"x":8.950627,"i":-0.531985,"r":0.123375,"b":1},{"k":"20261223","d":"2026.12.23","p":155700.0,"m":23.1713,"e":23.773,"f":2.6278,"x":9.046905,"i":-0.533587,"r":0.122062,"b":1},{"k":"20261224","d":"2026.12.24","p":156100,"m":23.2308,"e":23.8326,"f":2.6278,"x":9.069558,"i":-0.53396,"r":0.121757}]-->
 </body>
 </html>
