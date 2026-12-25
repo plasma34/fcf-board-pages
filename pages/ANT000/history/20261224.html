@@ -503,11 +503,11 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <section style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px">
 <h2 style="margin: 0; font-size: 20px; font-weight: 900; letter-spacing: -0.04em; color: #0C2461">주석</h2>
-<span style="font-size: 14px; color: #4B5876">번호 색으로 위 FCF Table의 바뀐 칸을 칠합니다. 뉴스 한 건이 바꾼 가정마다 한 줄입니다.</span>
+<span style="font-size: 14px; color: #4B5876">색 번호는 이번 버전에 반영한 뉴스로, 위 FCF Table의 바뀐 칸을 같은 색으로 칠합니다. 회색 번호는 앞서 반영한 뉴스입니다. 뉴스 한 건이 바꾼 가정마다 한 줄입니다.</span>
 <span style="font-size: 14px; color: #4B5876">분류 = 뉴스 유형 · 스토리 변화 · 3P 단계</span>
 </div>
 <div style="overflow-x: auto">
-<table class="t small" style="width: 100%">
+<table class="t small fbn-t" style="width: 100%">
 <thead><tr>
 <th scope="col" style="width: 5%; text-align: left">번호</th>
 <th scope="col" style="width: 8%; text-align: left">날짜</th>
@@ -522,9 +522,10 @@ a{color:#1D4ED8}a:hover{color:#0C2461}
 <th scope="col" style="width: 10%; text-align: left">회계사 의견</th>
 </tr></thead>
 <tbody>
-<tr><td colspan="11" style="text-align: left; color: #4B5876">이 버전에 반영한 뉴스·공시가 없습니다.</td></tr>
+<tr><td colspan="11" style="text-align: left; color: #4B5876">반영한 뉴스·공시가 없습니다.</td></tr>
 </tbody>
 </table>
+<style>.fbn-t td:nth-child(3),.fbn-t td:nth-child(5){white-space:normal;min-width:230px;line-height:1.45}.fbn-ck{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.fbn-ck:not(:checked) ~ table .fbn-x{display:none}.fbn-ck:checked ~ .fbn-btn .fbn-a{display:none}.fbn-ck:not(:checked) ~ .fbn-btn .fbn-b{display:none}.fbn-btn{display:inline-flex;align-items:center;margin:10px 0 2px;padding:6px 14px;border:1px solid #C9D0DE;border-radius:999px;font-size:13px;font-weight:700;color:#0C2461;background:#FFFFFF;cursor:pointer}.fbn-btn:hover{background:#F3F6FB}.fbn-ck:focus-visible ~ .fbn-btn{outline:2px solid #0C2461;outline-offset:2px}@media print{.fbn-ck ~ table .fbn-x{display:table-row !important}.fbn-btn{display:none} }</style>
 </div>
 </section>
 <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0; padding-top: 14px; border-top: 1px solid #C9D0DE">
