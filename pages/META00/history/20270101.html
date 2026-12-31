@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>메타 FCF Board 20270101</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base target="_blank">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FCFDFF}
+a{color:#1D4ED8}a:hover{color:#0C2461}
+.t{width:100%;min-width:720px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:15px;font-variant-numeric:tabular-nums}
+.t th,.t td{padding:13px 14px;border-bottom:1px solid #D9DFEA;vertical-align:middle;font-weight:400}
+.t thead th{border-bottom:2px solid #0C2461;font-size:13px;font-weight:700;color:#0C2461}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.t tfoot th,.t tfoot td{border-top:2px solid #0C2461;border-bottom:0}
+.t.dense th,.t.dense td{padding:9px 8px}
+.t.dense thead th{font-size:12px}
+.t th,.t td{white-space:nowrap}
+.t.small{font-size:12px}
+.t.small th,.t.small td{padding:6px 10px}
+.t.small thead th{font-size:11px}
+.t.small.tight th,.t.small.tight td{padding:6px 5px}
+
+.fb-shell{display:flex;align-items:flex-start;background:linear-gradient(to right,#F6F8FC 211px,#E3E8F1 211px,#E3E8F1 212px,transparent 212px)}
+.fb-nav{flex:0 0 212px;box-sizing:border-box;position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:22px 14px 32px 20px;border-right:0;background:transparent;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+.fb-brand{font-size:21px;font-weight:900;letter-spacing:-0.04em;line-height:1.1;color:#0C2461;text-decoration:none;display:block}
+.fb-tag{font-size:11px;line-height:1.5;color:#8A94A8;margin:6px 0 14px}
+.fb-sec{font-size:11px;font-weight:700;color:#8A94A8;margin:10px 0 2px;letter-spacing:0.02em}
+.fb-item{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:2.5px 8px;margin:0 -8px;border-radius:6px;font-size:12.5px;line-height:1.45;font-weight:500;color:#1B2540;text-decoration:none;white-space:nowrap}
+.fb-nm{display:flex;align-items:center;gap:5px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.fb-fl{flex:0 0 14px;width:14px;height:10px;border-radius:1.5px;box-shadow:0 0 0 0.5px rgba(27,37,64,0.28);background-size:100% 100%;background-repeat:no-repeat}
+.fb-fl.kr{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23fff'/%3E%3Cg transform='rotate%2833.69 15 10%29'%3E%3Cpath d='M10 10a5 5 0 0 1 10 0z' fill='%23CD2E3A'/%3E%3Cpath d='M10 10a5 5 0 0 0 10 0z' fill='%230047A0'/%3E%3Ccircle cx='12.5' cy='10' r='2.5' fill='%23CD2E3A'/%3E%3Ccircle cx='17.5' cy='10' r='2.5' fill='%230047A0'/%3E%3C/g%3E%3Cpath stroke='%23111' stroke-width='1' d='M4.4 6.3l3.3-2.2M5.2 7.5l3.3-2.2M6 8.7l3.3-2.2M22.3 15.9l3.3-2.2M21.5 14.7l3.3-2.2M20.7 13.5l3.3-2.2M22.3 4.1l3.3 2.2M21.5 5.3l3.3 2.2M20.7 6.5l3.3 2.2M4.4 13.7l3.3 2.2M5.2 12.5l3.3 2.2M6 11.3l3.3 2.2'/%3E%3C/svg%3E")}
+.fb-fl.us{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23B22234'/%3E%3Cpath stroke='%23fff' stroke-width='1.54' d='M0 2.31h30M0 5.38h30M0 8.46h30M0 11.54h30M0 14.62h30M0 17.69h30'/%3E%3Crect width='12.5' height='10.77' fill='%233C3B6E'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='2.6' cy='2.6' r='.85'/%3E%3Ccircle cx='6.25' cy='2.6' r='.85'/%3E%3Ccircle cx='9.9' cy='2.6' r='.85'/%3E%3Ccircle cx='4.4' cy='5.4' r='.85'/%3E%3Ccircle cx='8.1' cy='5.4' r='.85'/%3E%3Ccircle cx='2.6' cy='8.2' r='.85'/%3E%3Ccircle cx='6.25' cy='8.2' r='.85'/%3E%3Ccircle cx='9.9' cy='8.2' r='.85'/%3E%3C/g%3E%3C/svg%3E")}
+.fb-sg{flex:0 0 10px;width:10px;height:14px}
+.fb-sg.up{color:#DC2626}
+.fb-sg.dn{color:#1D4ED8}
+.fb-item.on .fb-sg.up{color:#FCA5A5}
+.fb-item.on .fb-sg.dn{color:#93C5FD}
+.fb-lg{margin-top:14px;padding-top:9px;border-top:1px solid #D9DFEA;font-size:10.5px;line-height:1.7;color:#8A94A8}
+.fb-lg div{display:flex;align-items:center;gap:5px}
+.fb-item:hover{background:#EBF0FA;color:#0C2461}
+.fb-item span{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:400;color:#8A94A8;font-variant-numeric:tabular-nums}
+.fb-item.on{background:#0C2461;color:#FFFFFF}
+.fb-item.on span{color:#C9D4EE}
+.fb-main{flex:1 1 auto;min-width:0}
+.fb-m{display:none}
+.fb-as{padding-top:6px;border-top:1px solid #E3E8F1;overflow-x:auto}
+.fb-at{width:100%;table-layout:fixed;border-collapse:collapse;font-size:11.5px;line-height:1.35;color:#7A8499;font-variant-numeric:tabular-nums}
+.fb-at th,.fb-at td{padding:2.5px 8px;white-space:nowrap;border-bottom:1px solid #EEF1F6;font-weight:400;text-align:right}
+.fb-at thead th:last-child{padding-left:18px}
+.fb-at thead th{font-size:11px;font-weight:700;color:#6B7589;border-bottom:1px solid #D9DFEA}
+.fb-at tbody th{text-align:left;font-weight:700;color:#6B7589}
+.fb-at td.nt{text-align:left;color:#9AA3B5;padding-left:18px;overflow:hidden;text-overflow:ellipsis}
+.fb-at tbody tr:last-child th,.fb-at tbody tr:last-child td{border-bottom:0}
+.fb-as-m{display:none;font-size:12px;color:#8A94A8;padding-top:6px}
+.t.dense th,.t.dense td{padding:3px 8px;line-height:1.45}
+.t.dense{font-size:13px}
+@media (max-width:820px){
+.fb-shell{flex-direction:column;align-items:stretch;background:none}
+.fb-nav{position:static;max-height:none;flex:none;width:100%;display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap;padding:10px 16px;border-right:0;border-bottom:1px solid #E3E8F1;background:#F6F8FC}
+.fb-brand{font-size:16px;margin-right:6px}
+.fb-tag{display:none}
+.fb-sec{display:inline;margin:0 0 0 6px}
+.fb-lg{display:none}
+.fb-item{margin:0;padding:4px 10px;border:1px solid #D9DFEA;border-radius:999px;background:#FFFFFF}
+.fb-as{display:none}
+.fb-as-m{display:block}
+.fb-d{display:none}
+.fb-m{display:block}
+}
+</style>
+</head>
+<body>
+<div id="toast" role="status" hidden style="position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 50; padding: 10px 20px; border-radius: 4px; background: #0C2461; color: #FFFFFF; font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: 0 6px 20px rgba(12, 36, 97, 0.25)">권한이 없습니다</div>
+
+<div class="fb-shell">
+<nav class="fb-nav" aria-label="종목 목록">
+<a class="fb-brand" href="/fcf" target="_top">FCF Board</a>
+<div class="fb-tag">리서치로 산출한 FCF와 기업가치 비교</div>
+<div class="fb-sec">반도체</div>
+<a class="fb-item" href="/fcf?code=000660" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>SK하이닉스</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>0.58배</span></a>
+<a class="fb-item" href="/fcf?code=005930" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성전자</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>0.59배</span></a>
+<a class="fb-item" href="/fcf?code=036930" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>주성엔지니어링</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>29.00배</span></a>
+<a class="fb-item" href="/fcf?code=030530" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>원익홀딩스</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>5.84배</span></a>
+<a class="fb-item" href="/fcf?code=042700" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>한미반도체</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>9.23배</span></a>
+<a class="fb-item" href="/fcf?code=NVDA00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>엔비디아</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>1.33배</span></a>
+<a class="fb-item" href="/fcf?code=MU0000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>마이크론</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>0.76배</span></a>
+<a class="fb-item" href="/fcf?code=AMD000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>AMD</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>5.00배</span></a>
+<a class="fb-item" href="/fcf?code=AVGO00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>브로드컴</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>2.97배</span></a>
+<a class="fb-item" href="/fcf?code=SNDK00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>샌디스크</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>0.47배</span></a>
+<a class="fb-item" href="/fcf?code=INTC00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>인텔</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>7.56배</span></a>
+<a class="fb-item" href="/fcf?code=MRVL00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>마벨</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>3.71배</span></a>
+<div class="fb-sec">자동차</div>
+<a class="fb-item" href="/fcf?code=005380" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>현대차</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>23.24배</span></a>
+<a class="fb-item" href="/fcf?code=012330" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>현대모비스</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>0.55배</span></a>
+<a class="fb-item" href="/fcf?code=000270" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>기아</b><span>—</span></a>
+<a class="fb-item" href="/fcf?code=TSLA00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>테슬라</b><span>—</span></a>
+<div class="fb-sec">2차전지</div>
+<a class="fb-item" href="/fcf?code=%22373220%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>LG에너지솔루션</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>8.06배</span></a>
+<a class="fb-item" href="/fcf?code=006400" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성SDI</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>8.93배</span></a>
+<div class="fb-sec">전력기기</div>
+<a class="fb-item" href="/fcf?code=%22298040%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>효성중공업</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>5.31배</span></a>
+<a class="fb-item" href="/fcf?code=%22267260%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>HD현대일렉트릭</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>5.80배</span></a>
+<a class="fb-item" href="/fcf?code=010120" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>LS ELECTRIC</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>9.10배</span></a>
+<a class="fb-item" href="/fcf?code=BE0000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>블룸에너지</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>15.92배</span></a>
+<div class="fb-sec">전기전자</div>
+<a class="fb-item" href="/fcf?code=009150" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성전기</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>11.09배</span></a>
+<a class="fb-item" href="/fcf?code=066570" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>LG전자</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>3.93배</span></a>
+<a class="fb-item" href="/fcf?code=AAPL00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>애플</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>6.08배</span></a>
+<a class="fb-item" href="/fcf?code=DELL00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>델 테크놀로지스</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>1.83배</span></a>
+<div class="fb-sec">IT·소프트웨어·보안</div>
+<a class="fb-item" href="/fcf?code=053800" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>안랩</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>16.48배</span></a>
+<a class="fb-item" href="/fcf?code=%22263860%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>지니언스</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>7.40배</span></a>
+<a class="fb-item" href="/fcf?code=064400" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>LG CNS</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>3.09배</span></a>
+<a class="fb-item" href="/fcf?code=018260" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성SDS</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>4.05배</span></a>
+<a class="fb-item" href="/fcf?code=%22356680%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>엑스게이트</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>48.56배</span></a>
+<a class="fb-item" href="/fcf?code=MSFT00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>마이크로소프트</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>7.38배</span></a>
+<a class="fb-item" href="/fcf?code=PANW00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>팔로알토네트웍스</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>36.51배</span></a>
+<a class="fb-item" href="/fcf?code=PLTR00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>팔란티어</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>13.48배</span></a>
+<a class="fb-item" href="/fcf?code=ORCL00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>오라클</b><span>—</span></a>
+<a class="fb-item" href="/fcf?code=CSCO00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>시스코</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>5.18배</span></a>
+<a class="fb-item" href="/fcf?code=CRWD00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>크라우드스트라이크</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>797배</span></a>
+<div class="fb-sec">방산·우주·원전·플랜트</div>
+<a class="fb-item" href="/fcf?code=028050" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>삼성E&amp;A</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>1.17배</span></a>
+<a class="fb-item" href="/fcf?code=034020" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>두산에너빌리티</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>20.99배</span></a>
+<a class="fb-item" href="/fcf?code=012450" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>한화에어로스페이스</b><span>—</span></a>
+<a class="fb-item" href="/fcf?code=SPCX00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>스페이스X</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>26.39배</span></a>
+<div class="fb-sec">로봇</div>
+<a class="fb-item" href="/fcf?code=%22277810%22" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>레인보우로보틱스</b><span>—</span></a>
+<div class="fb-sec">인터넷·AI</div>
+<a class="fb-item" href="/fcf?code=035420" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl kr" role="img" aria-label="한국"></i>NAVER</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>0.26배</span></a>
+<a class="fb-item" href="/fcf?code=ANT000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>앤트로픽</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>20.09배</span></a>
+<a class="fb-item" href="/fcf?code=AMZN00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>아마존</b><span>—</span></a>
+<a class="fb-item on" href="/fcf?code=META00" target="_top" aria-current="page"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>메타</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>10.97배</span></a>
+<a class="fb-item" href="/fcf?code=GOOGL0" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>알파벳</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>19.72배</span></a>
+<a class="fb-item" href="/fcf?code=CRWV00" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>코어위브</b><span>—</span></a>
+<div class="fb-sec">제약·바이오</div>
+<a class="fb-item" href="/fcf?code=LLY000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>일라이릴리</b><span><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>9.52배</span></a>
+<div class="fb-sec">유통</div>
+<a class="fb-item" href="/fcf?code=WMT000" target="_top"><b class="fb-nm" style="font-weight: inherit"><i class="fb-fl us" role="img" aria-label="미국"></i>월마트</b><span><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>17.50배</span></a>
+<div class="fb-lg"><div><svg class="fb-sg up" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 높음"><title>FCF 배수가 최근 3개월 평균보다 높음</title><path d="M2 13L6.3 7.4L3.6 6.3L8 1.2M4.9 1.2H8V4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>FCF 배수가 평균 위</div><div><svg class="fb-sg dn" viewBox="0 0 10 14" role="img" aria-label="FCF 배수가 평균보다 낮음"><title>FCF 배수가 최근 3개월 평균보다 낮음</title><path d="M2 1L6.3 6.6L3.6 7.7L8 12.8M4.9 12.8H8V9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg>FCF 배수가 평균 아래</div><div>평균 = 최근 3개월 기록 평균</div><div>기록 5건부터 표시</div></div>
+</nav>
+<div class="fb-main">
+<div style="max-width: 1760px; margin: 0; box-sizing: border-box; padding: 18px clamp(14px, 2vw, 28px) 40px; display: flex; flex-direction: column; gap: 22px; font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #1B2540; line-height: 1.6">
+
+<div style="display: flex; flex-direction: column; gap: 0">
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding-bottom: 12px; border-bottom: 3px solid #0C2461">
+<h1 style="margin: 0; font-size: 40px; font-weight: 900; letter-spacing: -0.05em; line-height: 1.1; color: #0C2461">메타</h1>
+<span style="font-size: 16px; color: rgb(75, 88, 118)">인터넷·AI · 미국 · META</span>
+<span style="padding: 3px 10px; border: 1px solid rgb(197, 207, 227); border-radius: 999px; font-size: 12px; font-weight: 700; color: rgb(12, 36, 97)">모델 20270101 · 회계사 확정 전</span>
+<div style="display: flex; flex-direction: column; gap: 0; text-align: right; margin-left: auto; font-variant-numeric: tabular-nums">
+<div style="font-size: 13px; font-weight: 500; color: #4B5876">모델 확정일 <span style="font-size: 16px; font-weight: 900; color: #0C2461">2027.01.01</span></div>
+<div style="font-size: 13px; font-weight: 500; color: #4B5876">주가 기준일 <span style="font-size: 16px; font-weight: 900; color: #0C2461">2026.12.31</span></div>
+</div>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 28px">
+<div style="flex: 5 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<figure style="margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<figcaption style="display: flex; flex-direction: column; gap: 8px"><div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px"><h2 style="margin: 0; font-size: 20px; font-weight: 900; letter-spacing: -0.04em; color: #0C2461">FCF 배수</h2><span style="font-size: 14px; color: #4B5876">EV ÷ 5년 FCF 합계. 모델 확정일마다 한 점</span></div></figcaption>
+<div style="overflow-x: auto">
+<table class="t small tight" style="width: 100%; min-width: 0">
+<thead><tr>
+<th scope="col" style="width: 10%; text-align: right">주가 (달러)</th>
+<th scope="col" style="width: 10%; text-align: right">× 주식수(백만)</th>
+<th scope="col" style="width: 10%; text-align: right">= 시가총액</th>
+<th scope="col" style="width: 10%; text-align: right">+ 차입금</th>
+<th scope="col" style="width: 10%; text-align: right">− 현금</th>
+<th scope="col" style="width: 10%; text-align: right">± 기타 조정</th>
+<th scope="col" style="width: 10%; text-align: right">= EV</th>
+<th scope="col" style="width: 10%; text-align: right">÷ 5년 FCF</th>
+<th scope="col" style="width: 10%; text-align: right">= FCF 배수</th>
+<th scope="col" style="width: 10%; text-align: right">5년 IRR</th>
+</tr></thead>
+<tbody><tr>
+<td style="text-align: right">703.13</td><td style="text-align: right">2,560.0</td><td style="text-align: right">1,800.0</td><td style="text-align: right">114.8</td><td style="text-align: right">82.4</td><td style="text-align: right">-32.6</td><td style="text-align: right; font-weight: 700; color: #0C2461">1,799.8</td><td style="text-align: right">164.1</td><td style="text-align: right; font-weight: 700; color: #0C2461">10.970배</td><td style="text-align: right">회수 9.3%</td>
+</tr></tbody>
+</table>
+</div>
+<h3 style="margin: 6px 0 0; font-size: 15px; font-weight: 800; letter-spacing: -0.03em; color: #0C2461">FCF 배수 추이</h3>
+<div class="fb-d"><svg id="mchart" data-now="10.9698" data-avgs="10.3951" viewBox="0 0 820 230" role="img" aria-label="EV 기준 FCF 배수 기록과 3개월 평균" style="width: 100%; height: auto">
+<line x1="52" y1="200.0" x2="794" y2="200.0" stroke="#D9DFEA"></line><text x="44" y="204.0" font-size="12" fill="#4B5876" text-anchor="end">7.96</text>
+<line x1="52" y1="157.0" x2="794" y2="157.0" stroke="#D9DFEA"></line><text x="44" y="161.0" font-size="12" fill="#4B5876" text-anchor="end">9.14</text>
+<line x1="52" y1="114.0" x2="794" y2="114.0" stroke="#D9DFEA"></line><text x="44" y="118.0" font-size="12" fill="#4B5876" text-anchor="end">10.32</text>
+<line x1="52" y1="71.0" x2="794" y2="71.0" stroke="#D9DFEA"></line><text x="44" y="75.0" font-size="12" fill="#4B5876" text-anchor="end">11.50</text>
+<line x1="52" y1="28.0" x2="794" y2="28.0" stroke="#D9DFEA"></line><text x="44" y="32.0" font-size="12" fill="#4B5876" text-anchor="end">12.68</text>
+<text x="44" y="12" font-size="12" fill="#4B5876" text-anchor="end">(배)</text>
+<line x1="52" y1="111.4" x2="794" y2="111.4" stroke="#0C2461" stroke-width="2" stroke-dasharray="8 4" stroke-linecap="round"></line>
+<polyline points="52.0,77.5 63.8,76.2 75.6,68.4 87.3,70.1 99.1,80.1 110.9,80.3 122.7,81.6 134.4,67.8 146.2,56.7 158.0,70.9 169.8,71.3 181.6,86.9 193.3,89.1 205.1,95.5 216.9,93.6 228.7,121.3 240.4,124.8 252.2,131.7 264.0,137.6 275.8,142.0 287.6,135.1 299.3,140.5 311.1,145.2 322.9,137.1 334.7,132.0 346.4,146.2 358.2,143.3 370.0,125.5 381.8,125.5 393.6,132.7 405.3,135.6 417.1,125.4 428.9,134.0 440.7,138.3 452.4,139.8 464.2,151.2 476.0,171.3 487.8,150.4 499.6,154.9 511.3,143.4 523.1,132.6 534.9,130.0 546.7,121.8 558.4,122.7 570.2,133.4 582.0,134.5 593.8,120.3 605.6,114.6 617.3,120.0 629.1,121.0 640.9,99.4 652.7,115.4 664.4,116.2 676.2,104.8 688.0,90.0 699.8,85.1 711.6,79.4 723.3,74.0 735.1,75.0 746.9,71.2 758.7,75.7 770.4,79.7 782.2,89.3 794.0,90.4" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linejoin="round"></polyline>
+<circle cx="52.0" cy="77.5" r="3" fill="#1D4ED8"></circle><text x="52.0" y="67.5" font-size="12" fill="#1D4ED8" text-anchor="start">11.326</text>
+<circle cx="63.8" cy="76.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="75.6" cy="68.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="87.3" cy="70.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="99.1" cy="80.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="110.9" cy="80.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="122.7" cy="81.6" r="3" fill="#1D4ED8"></circle>
+<circle cx="134.4" cy="67.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="146.2" cy="56.7" r="3" fill="#1D4ED8"></circle><text x="146.2" y="46.7" font-size="12" fill="#1D4ED8" text-anchor="middle">11.896</text>
+<circle cx="158.0" cy="70.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="169.8" cy="71.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="181.6" cy="86.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="193.3" cy="89.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="205.1" cy="95.5" r="3" fill="#1D4ED8"></circle>
+<circle cx="216.9" cy="93.6" r="3" fill="#1D4ED8"></circle>
+<circle cx="228.7" cy="121.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="240.4" cy="124.8" r="3" fill="#1D4ED8"></circle><text x="240.4" y="114.8" font-size="12" fill="#1D4ED8" text-anchor="middle">10.026</text>
+<circle cx="252.2" cy="131.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="264.0" cy="137.6" r="3" fill="#1D4ED8"></circle>
+<circle cx="275.8" cy="142.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="287.6" cy="135.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="299.3" cy="140.5" r="3" fill="#1D4ED8"></circle>
+<circle cx="311.1" cy="145.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="322.9" cy="137.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="334.7" cy="132.0" r="3" fill="#1D4ED8"></circle><text x="334.7" y="122.0" font-size="12" fill="#1D4ED8" text-anchor="middle">9.829</text>
+<circle cx="346.4" cy="146.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="358.2" cy="143.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="370.0" cy="125.5" r="3" fill="#1D4ED8"></circle>
+<circle cx="381.8" cy="125.5" r="3" fill="#1D4ED8"></circle>
+<circle cx="393.6" cy="132.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="405.3" cy="135.6" r="3" fill="#1D4ED8"></circle>
+<circle cx="417.1" cy="125.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="428.9" cy="134.0" r="3" fill="#1D4ED8"></circle><text x="428.9" y="124.0" font-size="12" fill="#1D4ED8" text-anchor="middle">9.773</text>
+<circle cx="440.7" cy="138.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="452.4" cy="139.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="464.2" cy="151.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="476.0" cy="171.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="487.8" cy="150.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="499.6" cy="154.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="511.3" cy="143.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="523.1" cy="132.6" r="3" fill="#1D4ED8"></circle><text x="523.1" y="122.6" font-size="12" fill="#1D4ED8" text-anchor="middle">9.812</text>
+<circle cx="534.9" cy="130.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="546.7" cy="121.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="558.4" cy="122.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="570.2" cy="133.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="582.0" cy="134.5" r="3" fill="#1D4ED8"></circle>
+<circle cx="593.8" cy="120.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="605.6" cy="114.6" r="3" fill="#1D4ED8"></circle>
+<circle cx="617.3" cy="120.0" r="3" fill="#1D4ED8"></circle><text x="617.3" y="110.0" font-size="12" fill="#1D4ED8" text-anchor="middle">10.159</text>
+<circle cx="629.1" cy="121.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="640.9" cy="99.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="652.7" cy="115.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="664.4" cy="116.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="676.2" cy="104.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="688.0" cy="90.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="699.8" cy="85.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="711.6" cy="79.4" r="3" fill="#1D4ED8"></circle><text x="711.6" y="69.4" font-size="12" fill="#1D4ED8" text-anchor="middle">11.272</text>
+<circle cx="723.3" cy="74.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="735.1" cy="75.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="746.9" cy="71.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="758.7" cy="75.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="770.4" cy="79.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="782.2" cy="89.3" r="3" fill="#1D4ED8"></circle>
+<circle class="ring" cx="794.0" cy="90.4" r="7" fill="none" stroke-width="2" stroke="#DC2626"><animate attributeName="r" values="7;22" dur="1.6s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.9;0" dur="1.6s" repeatCount="indefinite"></animate></circle>
+<circle class="dot" cx="794.0" cy="90.4" r="7" fill="#DC2626"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"></animate></circle>
+<text x="768.0" y="68.4" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="end">10.970배</text>
+<text x="52.0" y="222" font-size="12" fill="#4B5876" text-anchor="start">10.02 </text>
+<text x="146.2" y="222" font-size="12" fill="#4B5876" text-anchor="middle">10.14 </text>
+<text x="240.4" y="222" font-size="12" fill="#4B5876" text-anchor="middle">10.24 </text>
+<text x="334.7" y="222" font-size="12" fill="#4B5876" text-anchor="middle">11.05 </text>
+<text x="428.9" y="222" font-size="12" fill="#4B5876" text-anchor="middle">11.17 </text>
+<text x="523.1" y="222" font-size="12" fill="#4B5876" text-anchor="middle">11.28 </text>
+<text x="617.3" y="222" font-size="12" fill="#4B5876" text-anchor="middle">12.10 </text>
+<text x="711.6" y="222" font-size="12" fill="#4B5876" text-anchor="middle">12.22 </text>
+<text x="794.0" y="222" font-size="12" fill="#4B5876" text-anchor="end">01.01 </text>
+<rect x="58" y="30" width="236" height="44" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(66,36)"><line x1="0" y1="6" x2="22" y2="6" stroke="#1D4ED8" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#1D4ED8">FCF 배수 = EV ÷ FCF 5년 합계</text></g><g transform="translate(66,54)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0C2461" stroke-width="2" stroke-dasharray="8 4"></line><text x="30" y="10" font-size="12" font-weight="400" fill="#0C2461">3개월 평균</text></g>
+<text class="fb-avg" x="56.0" y="106.4" font-size="10.5" fill="#9AA5BE">10.395</text>
+</svg></div><div class="fb-m"><svg id="mchart-m" data-now="10.9698" data-avgs="10.3951" viewBox="0 0 420 280" role="img" aria-label="EV 기준 FCF 배수 기록과 3개월 평균" style="width: 100%; height: auto">
+<line x1="52" y1="250.0" x2="394" y2="250.0" stroke="#D9DFEA"></line><text x="44" y="254.0" font-size="12" fill="#4B5876" text-anchor="end">7.96</text>
+<line x1="52" y1="194.5" x2="394" y2="194.5" stroke="#D9DFEA"></line><text x="44" y="198.5" font-size="12" fill="#4B5876" text-anchor="end">9.14</text>
+<line x1="52" y1="139.0" x2="394" y2="139.0" stroke="#D9DFEA"></line><text x="44" y="143.0" font-size="12" fill="#4B5876" text-anchor="end">10.32</text>
+<line x1="52" y1="83.5" x2="394" y2="83.5" stroke="#D9DFEA"></line><text x="44" y="87.5" font-size="12" fill="#4B5876" text-anchor="end">11.50</text>
+<line x1="52" y1="28.0" x2="394" y2="28.0" stroke="#D9DFEA"></line><text x="44" y="32.0" font-size="12" fill="#4B5876" text-anchor="end">12.68</text>
+<text x="44" y="12" font-size="12" fill="#4B5876" text-anchor="end">(배)</text>
+<line x1="52" y1="135.6" x2="394" y2="135.6" stroke="#0C2461" stroke-width="2" stroke-dasharray="8 4" stroke-linecap="round"></line>
+<polyline points="52.0,91.8 57.4,90.3 62.9,80.1 68.3,82.3 73.7,95.2 79.1,95.5 84.6,97.2 90.0,79.3 95.4,65.0 100.9,83.3 106.3,83.9 111.7,104.0 117.1,106.9 122.6,115.1 128.0,112.7 133.4,148.4 138.9,153.0 144.3,161.8 149.7,169.4 155.1,175.1 160.6,166.3 166.0,173.3 171.4,179.3 176.9,168.8 182.3,162.2 187.7,180.5 193.1,176.8 198.6,153.9 204.0,153.9 209.4,163.1 214.9,166.9 220.3,153.7 225.7,164.9 231.1,170.4 236.6,172.2 242.0,187.0 247.4,213.0 252.9,186.0 258.3,191.7 263.7,177.0 269.1,163.0 274.6,159.7 280.0,149.1 285.4,150.3 290.9,164.1 296.3,165.4 301.7,147.1 307.1,139.8 312.6,146.7 318.0,148.0 323.4,120.2 328.9,140.9 334.3,141.9 339.7,127.1 345.1,108.1 350.6,101.7 356.0,94.4 361.4,87.4 366.9,88.7 372.3,83.8 377.7,89.5 383.1,94.7 388.6,107.1 394.0,108.6" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linejoin="round"></polyline>
+<circle cx="52.0" cy="91.8" r="3" fill="#1D4ED8"></circle><text x="52.0" y="81.8" font-size="12" fill="#1D4ED8" text-anchor="start">11.326</text>
+<circle cx="57.4" cy="90.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="62.9" cy="80.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="68.3" cy="82.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="73.7" cy="95.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="79.1" cy="95.5" r="3" fill="#1D4ED8"></circle>
+<circle cx="84.6" cy="97.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="90.0" cy="79.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="95.4" cy="65.0" r="3" fill="#1D4ED8"></circle><text x="95.4" y="55.0" font-size="12" fill="#1D4ED8" text-anchor="middle">11.896</text>
+<circle cx="100.9" cy="83.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="106.3" cy="83.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="111.7" cy="104.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="117.1" cy="106.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="122.6" cy="115.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="128.0" cy="112.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="133.4" cy="148.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="138.9" cy="153.0" r="3" fill="#1D4ED8"></circle><text x="138.9" y="143.0" font-size="12" fill="#1D4ED8" text-anchor="middle">10.026</text>
+<circle cx="144.3" cy="161.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="149.7" cy="169.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="155.1" cy="175.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="160.6" cy="166.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="166.0" cy="173.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="171.4" cy="179.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="176.9" cy="168.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="182.3" cy="162.2" r="3" fill="#1D4ED8"></circle><text x="182.3" y="152.2" font-size="12" fill="#1D4ED8" text-anchor="middle">9.829</text>
+<circle cx="187.7" cy="180.5" r="3" fill="#1D4ED8"></circle>
+<circle cx="193.1" cy="176.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="198.6" cy="153.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="204.0" cy="153.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="209.4" cy="163.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="214.9" cy="166.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="220.3" cy="153.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="225.7" cy="164.9" r="3" fill="#1D4ED8"></circle><text x="225.7" y="154.9" font-size="12" fill="#1D4ED8" text-anchor="middle">9.773</text>
+<circle cx="231.1" cy="170.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="236.6" cy="172.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="242.0" cy="187.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="247.4" cy="213.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="252.9" cy="186.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="258.3" cy="191.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="263.7" cy="177.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="269.1" cy="163.0" r="3" fill="#1D4ED8"></circle><text x="269.1" y="153.0" font-size="12" fill="#1D4ED8" text-anchor="middle">9.812</text>
+<circle cx="274.6" cy="159.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="280.0" cy="149.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="285.4" cy="150.3" r="3" fill="#1D4ED8"></circle>
+<circle cx="290.9" cy="164.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="296.3" cy="165.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="301.7" cy="147.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="307.1" cy="139.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="312.6" cy="146.7" r="3" fill="#1D4ED8"></circle><text x="312.6" y="136.7" font-size="12" fill="#1D4ED8" text-anchor="middle">10.159</text>
+<circle cx="318.0" cy="148.0" r="3" fill="#1D4ED8"></circle>
+<circle cx="323.4" cy="120.2" r="3" fill="#1D4ED8"></circle>
+<circle cx="328.9" cy="140.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="334.3" cy="141.9" r="3" fill="#1D4ED8"></circle>
+<circle cx="339.7" cy="127.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="345.1" cy="108.1" r="3" fill="#1D4ED8"></circle>
+<circle cx="350.6" cy="101.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="356.0" cy="94.4" r="3" fill="#1D4ED8"></circle><text x="356.0" y="84.4" font-size="12" fill="#1D4ED8" text-anchor="middle">11.272</text>
+<circle cx="361.4" cy="87.4" r="3" fill="#1D4ED8"></circle>
+<circle cx="366.9" cy="88.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="372.3" cy="83.8" r="3" fill="#1D4ED8"></circle>
+<circle cx="377.7" cy="89.5" r="3" fill="#1D4ED8"></circle>
+<circle cx="383.1" cy="94.7" r="3" fill="#1D4ED8"></circle>
+<circle cx="388.6" cy="107.1" r="3" fill="#1D4ED8"></circle>
+<circle class="ring" cx="394.0" cy="108.6" r="7" fill="none" stroke-width="2" stroke="#DC2626"><animate attributeName="r" values="7;22" dur="1.6s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.9;0" dur="1.6s" repeatCount="indefinite"></animate></circle>
+<circle class="dot" cx="394.0" cy="108.6" r="7" fill="#DC2626"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"></animate></circle>
+<text x="368.0" y="86.6" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="end">10.970배</text>
+<text x="52.0" y="272" font-size="12" fill="#4B5876" text-anchor="start">10.02 </text>
+<text x="95.4" y="272" font-size="12" fill="#4B5876" text-anchor="middle">10.14 </text>
+<text x="138.9" y="272" font-size="12" fill="#4B5876" text-anchor="middle">10.24 </text>
+<text x="182.3" y="272" font-size="12" fill="#4B5876" text-anchor="middle">11.05 </text>
+<text x="225.7" y="272" font-size="12" fill="#4B5876" text-anchor="middle">11.17 </text>
+<text x="269.1" y="272" font-size="12" fill="#4B5876" text-anchor="middle">11.28 </text>
+<text x="312.6" y="272" font-size="12" fill="#4B5876" text-anchor="middle">12.10 </text>
+<text x="356.0" y="272" font-size="12" fill="#4B5876" text-anchor="middle">12.22 </text>
+<text x="394.0" y="272" font-size="12" fill="#4B5876" text-anchor="end">01.01 </text>
+<rect x="58" y="30" width="236" height="44" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(66,36)"><line x1="0" y1="6" x2="22" y2="6" stroke="#1D4ED8" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#1D4ED8">FCF 배수 = EV ÷ FCF 5년 합계</text></g><g transform="translate(66,54)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0C2461" stroke-width="2" stroke-dasharray="8 4"></line><text x="30" y="10" font-size="12" font-weight="400" fill="#0C2461">3개월 평균</text></g>
+<text class="fb-avg" x="56.0" y="130.6" font-size="10.5" fill="#9AA5BE">10.395</text>
+</svg></div><div class="fb-bf" style="margin-top: 4px; font-size: 11px; line-height: 1.5; color: #8A94A8">2026.10.02~2026.12.23 구간(58건)은 과거 종가로 채운 값이고 5년 FCF 추정은 지금 모델 그대로입니다. 소급 · 회계사 미검토</div>
+<h3 style="margin: 6px 0 0; font-size: 15px; font-weight: 800; letter-spacing: -0.03em; color: #0C2461">5년 IRR과 요구수익률 <span class="fb-irr5" style="margin-left: 8px; font-size: 13px; font-weight: 700; color: #0F766E">5년 안 회수 불가 · 2030년까지 FCF로 EV의 9.3% 회수</span></h3>
+<div style="font-size: 11.5px; line-height: 1.55; color: #8A94A8"><b style="color: #6B7589">5년 IRR</b> 지금 EV를 내고 2030년까지의 추정 FCF만 받을 때의 연 수익률입니다(2031년 이후 현금흐름은 넣지 않습니다). 요구수익률보다 높으면 지금 가격이 5년 추정 FCF의 현재가치에도 못 미친다는 뜻이고, 낮으면 그 차이를 2031년 이후 현금흐름이 채워야 합니다. 2030년까지 FCF가 EV보다 작으면 수익률이 음수라 숫자 대신 회수율(FCF ÷ EV)을 적습니다. 요구수익률(WACC) 10.5% = 무위험이자율 5.03% + 베타 1.26 × 시장위험프리미엄 4.62%를 차입금 비중으로 가중.</div>
+<div class="fb-d"><svg viewBox="0 0 820 180" role="img" aria-label="5년 회수율(2030년까지 FCF ÷ EV)" style="width: 100%; height: auto">
+<line x1="52" y1="146.0" x2="794" y2="146.0" stroke="#EEF1F6"></line><text x="44" y="150.0" font-size="12" fill="#4B5876" text-anchor="end">8.3%</text>
+<line x1="52" y1="117.0" x2="794" y2="117.0" stroke="#EEF1F6"></line><text x="44" y="121.0" font-size="12" fill="#4B5876" text-anchor="end">9.2%</text>
+<line x1="52" y1="88.0" x2="794" y2="88.0" stroke="#EEF1F6"></line><text x="44" y="92.0" font-size="12" fill="#4B5876" text-anchor="end">10.2%</text>
+<line x1="52" y1="59.0" x2="794" y2="59.0" stroke="#EEF1F6"></line><text x="44" y="63.0" font-size="12" fill="#4B5876" text-anchor="end">11.1%</text>
+<line x1="52" y1="30.0" x2="794" y2="30.0" stroke="#EEF1F6"></line><text x="44" y="34.0" font-size="12" fill="#4B5876" text-anchor="end">12.0%</text>
+<polyline points="52.0,122.8 63.8,123.6 75.6,128.9 87.3,127.7 99.1,121.0 110.9,120.8 122.7,119.9 134.4,129.3 146.2,136.3 158.0,127.2 169.8,126.9 181.6,116.2 193.3,114.6 205.1,109.9 216.9,111.3 228.7,89.2 240.4,86.2 252.2,80.1 264.0,74.6 275.8,70.5 287.6,76.9 299.3,71.8 311.1,67.3 322.9,75.1 334.7,79.8 346.4,66.4 358.2,69.2 370.0,85.6 381.8,85.6 393.6,79.2 405.3,76.5 417.1,85.7 428.9,77.9 440.7,73.9 452.4,72.6 464.2,61.4 476.0,39.7 487.8,62.1 499.6,57.6 511.3,69.1 523.1,79.3 534.9,81.6 546.7,88.8 558.4,88.0 570.2,78.5 582.0,77.6 593.8,90.1 605.6,94.9 617.3,90.4 629.1,89.5 640.9,106.9 652.7,94.2 664.4,93.5 676.2,102.8 688.0,113.9 699.8,117.5 711.6,121.4 723.3,125.1 735.1,124.4 746.9,127.0 758.7,124.0 770.4,121.3 782.2,114.5 794.0,113.6" fill="none" stroke="#0F766E" stroke-width="3" stroke-linejoin="round"></polyline>
+<circle cx="52.0" cy="122.8" r="3" fill="#0F766E"></circle><text x="52.0" y="112.8" font-size="12" fill="#0F766E" text-anchor="start">9.0%</text>
+<circle cx="63.8" cy="123.6" r="3" fill="#0F766E"></circle>
+<circle cx="75.6" cy="128.9" r="3" fill="#0F766E"></circle>
+<circle cx="87.3" cy="127.7" r="3" fill="#0F766E"></circle>
+<circle cx="99.1" cy="121.0" r="3" fill="#0F766E"></circle>
+<circle cx="110.9" cy="120.8" r="3" fill="#0F766E"></circle>
+<circle cx="122.7" cy="119.9" r="3" fill="#0F766E"></circle>
+<circle cx="134.4" cy="129.3" r="3" fill="#0F766E"></circle>
+<circle cx="146.2" cy="136.3" r="3" fill="#0F766E"></circle><text x="146.2" y="126.3" font-size="12" fill="#0F766E" text-anchor="middle">8.6%</text>
+<circle cx="158.0" cy="127.2" r="3" fill="#0F766E"></circle>
+<circle cx="169.8" cy="126.9" r="3" fill="#0F766E"></circle>
+<circle cx="181.6" cy="116.2" r="3" fill="#0F766E"></circle>
+<circle cx="193.3" cy="114.6" r="3" fill="#0F766E"></circle>
+<circle cx="205.1" cy="109.9" r="3" fill="#0F766E"></circle>
+<circle cx="216.9" cy="111.3" r="3" fill="#0F766E"></circle>
+<circle cx="228.7" cy="89.2" r="3" fill="#0F766E"></circle>
+<circle cx="240.4" cy="86.2" r="3" fill="#0F766E"></circle><text x="240.4" y="76.2" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="252.2" cy="80.1" r="3" fill="#0F766E"></circle>
+<circle cx="264.0" cy="74.6" r="3" fill="#0F766E"></circle>
+<circle cx="275.8" cy="70.5" r="3" fill="#0F766E"></circle>
+<circle cx="287.6" cy="76.9" r="3" fill="#0F766E"></circle>
+<circle cx="299.3" cy="71.8" r="3" fill="#0F766E"></circle>
+<circle cx="311.1" cy="67.3" r="3" fill="#0F766E"></circle>
+<circle cx="322.9" cy="75.1" r="3" fill="#0F766E"></circle>
+<circle cx="334.7" cy="79.8" r="3" fill="#0F766E"></circle><text x="334.7" y="69.8" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="346.4" cy="66.4" r="3" fill="#0F766E"></circle>
+<circle cx="358.2" cy="69.2" r="3" fill="#0F766E"></circle>
+<circle cx="370.0" cy="85.6" r="3" fill="#0F766E"></circle>
+<circle cx="381.8" cy="85.6" r="3" fill="#0F766E"></circle>
+<circle cx="393.6" cy="79.2" r="3" fill="#0F766E"></circle>
+<circle cx="405.3" cy="76.5" r="3" fill="#0F766E"></circle>
+<circle cx="417.1" cy="85.7" r="3" fill="#0F766E"></circle>
+<circle cx="428.9" cy="77.9" r="3" fill="#0F766E"></circle><text x="428.9" y="67.9" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="440.7" cy="73.9" r="3" fill="#0F766E"></circle>
+<circle cx="452.4" cy="72.6" r="3" fill="#0F766E"></circle>
+<circle cx="464.2" cy="61.4" r="3" fill="#0F766E"></circle>
+<circle cx="476.0" cy="39.7" r="3" fill="#0F766E"></circle>
+<circle cx="487.8" cy="62.1" r="3" fill="#0F766E"></circle>
+<circle cx="499.6" cy="57.6" r="3" fill="#0F766E"></circle>
+<circle cx="511.3" cy="69.1" r="3" fill="#0F766E"></circle>
+<circle cx="523.1" cy="79.3" r="3" fill="#0F766E"></circle><text x="523.1" y="69.3" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="534.9" cy="81.6" r="3" fill="#0F766E"></circle>
+<circle cx="546.7" cy="88.8" r="3" fill="#0F766E"></circle>
+<circle cx="558.4" cy="88.0" r="3" fill="#0F766E"></circle>
+<circle cx="570.2" cy="78.5" r="3" fill="#0F766E"></circle>
+<circle cx="582.0" cy="77.6" r="3" fill="#0F766E"></circle>
+<circle cx="593.8" cy="90.1" r="3" fill="#0F766E"></circle>
+<circle cx="605.6" cy="94.9" r="3" fill="#0F766E"></circle>
+<circle cx="617.3" cy="90.4" r="3" fill="#0F766E"></circle><text x="617.3" y="80.4" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="629.1" cy="89.5" r="3" fill="#0F766E"></circle>
+<circle cx="640.9" cy="106.9" r="3" fill="#0F766E"></circle>
+<circle cx="652.7" cy="94.2" r="3" fill="#0F766E"></circle>
+<circle cx="664.4" cy="93.5" r="3" fill="#0F766E"></circle>
+<circle cx="676.2" cy="102.8" r="3" fill="#0F766E"></circle>
+<circle cx="688.0" cy="113.9" r="3" fill="#0F766E"></circle>
+<circle cx="699.8" cy="117.5" r="3" fill="#0F766E"></circle>
+<circle cx="711.6" cy="121.4" r="3" fill="#0F766E"></circle><text x="711.6" y="111.4" font-size="12" fill="#0F766E" text-anchor="middle">9.0%</text>
+<circle cx="723.3" cy="125.1" r="3" fill="#0F766E"></circle>
+<circle cx="735.1" cy="124.4" r="3" fill="#0F766E"></circle>
+<circle cx="746.9" cy="127.0" r="3" fill="#0F766E"></circle>
+<circle cx="758.7" cy="124.0" r="3" fill="#0F766E"></circle>
+<circle cx="770.4" cy="121.3" r="3" fill="#0F766E"></circle>
+<circle cx="782.2" cy="114.5" r="3" fill="#0F766E"></circle>
+<circle cx="794.0" cy="113.6" r="3" fill="#0F766E"></circle><text x="794.0" y="103.6" font-size="12" fill="#0F766E" text-anchor="end">9.3%</text>
+<rect x="508" y="30" width="272" height="44" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(516,36)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0F766E" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#0F766E">5년 회수율 9.3% = 2030년까지 FCF ÷ EV</text></g><g transform="translate(516,54)"><text x="30" y="10" font-size="12" font-weight="400" fill="#4B5876">100%가 되어야 5년 안에 EV를 회수</text></g>
+<text x="52.0" y="172" font-size="12" fill="#4B5876" text-anchor="start">10.02 </text>
+<text x="146.2" y="172" font-size="12" fill="#4B5876" text-anchor="middle">10.14 </text>
+<text x="240.4" y="172" font-size="12" fill="#4B5876" text-anchor="middle">10.24 </text>
+<text x="334.7" y="172" font-size="12" fill="#4B5876" text-anchor="middle">11.05 </text>
+<text x="428.9" y="172" font-size="12" fill="#4B5876" text-anchor="middle">11.17 </text>
+<text x="523.1" y="172" font-size="12" fill="#4B5876" text-anchor="middle">11.28 </text>
+<text x="617.3" y="172" font-size="12" fill="#4B5876" text-anchor="middle">12.10 </text>
+<text x="711.6" y="172" font-size="12" fill="#4B5876" text-anchor="middle">12.22 </text>
+<text x="794.0" y="172" font-size="12" fill="#4B5876" text-anchor="end">01.01 </text>
+</svg></div><div class="fb-m"><svg viewBox="0 0 420 230" role="img" aria-label="5년 회수율(2030년까지 FCF ÷ EV)" style="width: 100%; height: auto">
+<line x1="52" y1="196.0" x2="394" y2="196.0" stroke="#EEF1F6"></line><text x="44" y="200.0" font-size="12" fill="#4B5876" text-anchor="end">8.3%</text>
+<line x1="52" y1="154.5" x2="394" y2="154.5" stroke="#EEF1F6"></line><text x="44" y="158.5" font-size="12" fill="#4B5876" text-anchor="end">9.2%</text>
+<line x1="52" y1="113.0" x2="394" y2="113.0" stroke="#EEF1F6"></line><text x="44" y="117.0" font-size="12" fill="#4B5876" text-anchor="end">10.2%</text>
+<line x1="52" y1="71.5" x2="394" y2="71.5" stroke="#EEF1F6"></line><text x="44" y="75.5" font-size="12" fill="#4B5876" text-anchor="end">11.1%</text>
+<line x1="52" y1="30.0" x2="394" y2="30.0" stroke="#EEF1F6"></line><text x="44" y="34.0" font-size="12" fill="#4B5876" text-anchor="end">12.0%</text>
+<polyline points="52.0,162.8 57.4,164.0 62.9,171.5 68.3,169.9 73.7,160.2 79.1,160.0 84.6,158.7 90.0,172.0 95.4,182.2 100.9,169.1 106.3,168.7 111.7,153.3 117.1,151.0 122.6,144.3 128.0,146.3 133.4,114.8 138.9,110.4 144.3,101.7 149.7,93.9 155.1,87.9 160.6,97.2 166.0,89.9 171.4,83.4 176.9,94.5 182.3,101.3 187.7,82.1 193.1,86.1 198.6,109.5 204.0,109.5 209.4,100.3 214.9,96.5 220.3,109.7 225.7,98.6 231.1,92.9 236.6,91.0 242.0,74.9 247.4,43.8 252.9,76.0 258.3,69.5 263.7,85.9 269.1,100.5 274.6,103.8 280.0,114.2 285.4,113.0 290.9,99.4 296.3,98.1 301.7,116.0 307.1,122.8 312.6,116.4 318.0,115.1 323.4,140.1 328.9,121.8 334.3,120.9 339.7,134.2 345.1,150.1 350.6,155.1 356.0,160.9 361.4,166.2 366.9,165.2 372.3,168.8 377.7,164.5 383.1,160.6 388.6,150.9 394.0,149.7" fill="none" stroke="#0F766E" stroke-width="3" stroke-linejoin="round"></polyline>
+<circle cx="52.0" cy="162.8" r="3" fill="#0F766E"></circle><text x="52.0" y="152.8" font-size="12" fill="#0F766E" text-anchor="start">9.0%</text>
+<circle cx="57.4" cy="164.0" r="3" fill="#0F766E"></circle>
+<circle cx="62.9" cy="171.5" r="3" fill="#0F766E"></circle>
+<circle cx="68.3" cy="169.9" r="3" fill="#0F766E"></circle>
+<circle cx="73.7" cy="160.2" r="3" fill="#0F766E"></circle>
+<circle cx="79.1" cy="160.0" r="3" fill="#0F766E"></circle>
+<circle cx="84.6" cy="158.7" r="3" fill="#0F766E"></circle>
+<circle cx="90.0" cy="172.0" r="3" fill="#0F766E"></circle>
+<circle cx="95.4" cy="182.2" r="3" fill="#0F766E"></circle><text x="95.4" y="172.2" font-size="12" fill="#0F766E" text-anchor="middle">8.6%</text>
+<circle cx="100.9" cy="169.1" r="3" fill="#0F766E"></circle>
+<circle cx="106.3" cy="168.7" r="3" fill="#0F766E"></circle>
+<circle cx="111.7" cy="153.3" r="3" fill="#0F766E"></circle>
+<circle cx="117.1" cy="151.0" r="3" fill="#0F766E"></circle>
+<circle cx="122.6" cy="144.3" r="3" fill="#0F766E"></circle>
+<circle cx="128.0" cy="146.3" r="3" fill="#0F766E"></circle>
+<circle cx="133.4" cy="114.8" r="3" fill="#0F766E"></circle>
+<circle cx="138.9" cy="110.4" r="3" fill="#0F766E"></circle><text x="138.9" y="100.4" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="144.3" cy="101.7" r="3" fill="#0F766E"></circle>
+<circle cx="149.7" cy="93.9" r="3" fill="#0F766E"></circle>
+<circle cx="155.1" cy="87.9" r="3" fill="#0F766E"></circle>
+<circle cx="160.6" cy="97.2" r="3" fill="#0F766E"></circle>
+<circle cx="166.0" cy="89.9" r="3" fill="#0F766E"></circle>
+<circle cx="171.4" cy="83.4" r="3" fill="#0F766E"></circle>
+<circle cx="176.9" cy="94.5" r="3" fill="#0F766E"></circle>
+<circle cx="182.3" cy="101.3" r="3" fill="#0F766E"></circle><text x="182.3" y="91.3" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="187.7" cy="82.1" r="3" fill="#0F766E"></circle>
+<circle cx="193.1" cy="86.1" r="3" fill="#0F766E"></circle>
+<circle cx="198.6" cy="109.5" r="3" fill="#0F766E"></circle>
+<circle cx="204.0" cy="109.5" r="3" fill="#0F766E"></circle>
+<circle cx="209.4" cy="100.3" r="3" fill="#0F766E"></circle>
+<circle cx="214.9" cy="96.5" r="3" fill="#0F766E"></circle>
+<circle cx="220.3" cy="109.7" r="3" fill="#0F766E"></circle>
+<circle cx="225.7" cy="98.6" r="3" fill="#0F766E"></circle><text x="225.7" y="88.6" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="231.1" cy="92.9" r="3" fill="#0F766E"></circle>
+<circle cx="236.6" cy="91.0" r="3" fill="#0F766E"></circle>
+<circle cx="242.0" cy="74.9" r="3" fill="#0F766E"></circle>
+<circle cx="247.4" cy="43.8" r="3" fill="#0F766E"></circle>
+<circle cx="252.9" cy="76.0" r="3" fill="#0F766E"></circle>
+<circle cx="258.3" cy="69.5" r="3" fill="#0F766E"></circle>
+<circle cx="263.7" cy="85.9" r="3" fill="#0F766E"></circle>
+<circle cx="269.1" cy="100.5" r="3" fill="#0F766E"></circle><text x="269.1" y="90.5" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="274.6" cy="103.8" r="3" fill="#0F766E"></circle>
+<circle cx="280.0" cy="114.2" r="3" fill="#0F766E"></circle>
+<circle cx="285.4" cy="113.0" r="3" fill="#0F766E"></circle>
+<circle cx="290.9" cy="99.4" r="3" fill="#0F766E"></circle>
+<circle cx="296.3" cy="98.1" r="3" fill="#0F766E"></circle>
+<circle cx="301.7" cy="116.0" r="3" fill="#0F766E"></circle>
+<circle cx="307.1" cy="122.8" r="3" fill="#0F766E"></circle>
+<circle cx="312.6" cy="116.4" r="3" fill="#0F766E"></circle><text x="312.6" y="106.4" font-size="12" fill="#0F766E" text-anchor="middle">10%</text>
+<circle cx="318.0" cy="115.1" r="3" fill="#0F766E"></circle>
+<circle cx="323.4" cy="140.1" r="3" fill="#0F766E"></circle>
+<circle cx="328.9" cy="121.8" r="3" fill="#0F766E"></circle>
+<circle cx="334.3" cy="120.9" r="3" fill="#0F766E"></circle>
+<circle cx="339.7" cy="134.2" r="3" fill="#0F766E"></circle>
+<circle cx="345.1" cy="150.1" r="3" fill="#0F766E"></circle>
+<circle cx="350.6" cy="155.1" r="3" fill="#0F766E"></circle>
+<circle cx="356.0" cy="160.9" r="3" fill="#0F766E"></circle><text x="356.0" y="150.9" font-size="12" fill="#0F766E" text-anchor="middle">9.0%</text>
+<circle cx="361.4" cy="166.2" r="3" fill="#0F766E"></circle>
+<circle cx="366.9" cy="165.2" r="3" fill="#0F766E"></circle>
+<circle cx="372.3" cy="168.8" r="3" fill="#0F766E"></circle>
+<circle cx="377.7" cy="164.5" r="3" fill="#0F766E"></circle>
+<circle cx="383.1" cy="160.6" r="3" fill="#0F766E"></circle>
+<circle cx="388.6" cy="150.9" r="3" fill="#0F766E"></circle>
+<circle cx="394.0" cy="149.7" r="3" fill="#0F766E"></circle><text x="394.0" y="139.7" font-size="12" fill="#0F766E" text-anchor="end">9.3%</text>
+<rect x="108" y="30" width="272" height="44" fill="#FCFDFF" opacity="0.9"></rect><g transform="translate(116,36)"><line x1="0" y1="6" x2="22" y2="6" stroke="#0F766E" stroke-width="3"></line><text x="30" y="10" font-size="12" font-weight="700" fill="#0F766E">5년 회수율 9.3% = 2030년까지 FCF ÷ EV</text></g><g transform="translate(116,54)"><text x="30" y="10" font-size="12" font-weight="400" fill="#4B5876">100%가 되어야 5년 안에 EV를 회수</text></g>
+<text x="52.0" y="222" font-size="12" fill="#4B5876" text-anchor="start">10.02 </text>
+<text x="95.4" y="222" font-size="12" fill="#4B5876" text-anchor="middle">10.14 </text>
+<text x="138.9" y="222" font-size="12" fill="#4B5876" text-anchor="middle">10.24 </text>
+<text x="182.3" y="222" font-size="12" fill="#4B5876" text-anchor="middle">11.05 </text>
+<text x="225.7" y="222" font-size="12" fill="#4B5876" text-anchor="middle">11.17 </text>
+<text x="269.1" y="222" font-size="12" fill="#4B5876" text-anchor="middle">11.28 </text>
+<text x="312.6" y="222" font-size="12" fill="#4B5876" text-anchor="middle">12.10 </text>
+<text x="356.0" y="222" font-size="12" fill="#4B5876" text-anchor="middle">12.22 </text>
+<text x="394.0" y="222" font-size="12" fill="#4B5876" text-anchor="end">01.01 </text>
+</svg></div>
+<h3 style="margin: 6px 0 0; font-size: 15px; font-weight: 800; letter-spacing: -0.03em; color: #0C2461">시장 내재 잔존가치</h3>
+<div style="font-size: 11.5px; line-height: 1.55; color: #8A94A8"><b style="color: #6B7589">시장 내재 잔존가치</b> = 기업가치(EV) − 예측기간 FCF의 현재가치(요구수익률로 할인). 음(−)의 값은 현재 시장가격이 예측기간 FCF의 현재가치에도 미치지 못함을 뜻하며, 양(+)의 값은 예측기간 이후 현금흐름에 대해 시장이 인정하는 가치를 뜻합니다.</div>
+<div class="fb-d"><svg viewBox="0 0 820 64" role="img" aria-label="시장 내재 잔존가치 막대" style="width: 100%; height: auto">
+<rect x="52" y="14" width="742" height="26" fill="#F4F7FD"></rect>
+<rect x="423.0" y="14" width="333.9" height="26" fill="#BFDCCB"></rect>
+<line x1="423.0" y1="6" x2="423.0" y2="48" stroke="#0C2461" stroke-width="2"></line>
+<text x="423.0" y="62" font-size="12" fill="#4B5876" text-anchor="middle">0</text>
+<text x="52" y="62" font-size="12" fill="#4B5876">← 예측기간 FCF 미반영</text>
+<text x="794" y="62" font-size="12" fill="#4B5876" text-anchor="end">예측기간 이후 가치 반영 →</text>
+<text x="764.9" y="32" font-size="12" font-weight="700" fill="#166534">$1,671.0B</text>
+<text x="413.0" y="32" font-size="12" fill="#4B5876" text-anchor="end">EV $1,799.8B − 현재가치 $128.8B</text>
+</svg></div><div class="fb-m"><svg viewBox="0 0 420 64" role="img" aria-label="시장 내재 잔존가치 막대" style="width: 100%; height: auto">
+<rect x="52" y="14" width="342" height="26" fill="#F4F7FD"></rect>
+<rect x="223.0" y="14" width="153.9" height="26" fill="#BFDCCB"></rect>
+<line x1="223.0" y1="6" x2="223.0" y2="48" stroke="#0C2461" stroke-width="2"></line>
+<text x="223.0" y="62" font-size="12" fill="#4B5876" text-anchor="middle">0</text>
+<text x="52" y="62" font-size="12" fill="#4B5876">← 예측기간 FCF 미반영</text>
+<text x="394" y="62" font-size="12" fill="#4B5876" text-anchor="end">예측기간 이후 가치 반영 →</text>
+<text x="384.9" y="32" font-size="12" font-weight="700" fill="#166534">$1,671.0B</text>
+<text x="213.0" y="32" font-size="12" fill="#4B5876" text-anchor="end">EV $1,799.8B − 현재가치 $128.8B</text>
+</svg></div>
+</figure>
+<figure class="fb-brief" style="margin: 0; min-width: 0"><div style="border: 1px solid #D5DCEB; border-left: 4px solid #0C2461; border-radius: 10px; background: #F5F8FD; padding: 14px 18px 12px"><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; margin-bottom: 4px"><span style="font-size: 15px; font-weight: 900; letter-spacing: -0.03em; color: #0C2461">이번 갱신 요약</span><span style="font-size: 11.5px; color: #6B7589">2027-01-01 07:12 갱신 · 12월 31일 종가 기준</span></div><div style="display: flex; gap: 10px; margin-top: 6px"><span style="flex: 0 0 82px; padding-top: 2px; font-size: 12px; font-weight: 800; letter-spacing: -0.02em; color: #0C2461">① 반영한 것</span><span style="flex: 1 1 0; min-width: 0; font-size: 13.5px; line-height: 1.75; color: #1B2540; word-break: keep-all">가정은 그대로 두고 12월 31일 종가 <b style="color: #0C2461; font-weight: 700">703.13달러</b>(직전 기록 대비 −0.3%)만 새로 넣었습니다. 5년 FCF 추정(1,641억 달러)은 바뀌지 않았고, 주가가 바뀐 만큼 EV와 아래 숫자들이 움직였습니다.</span></div><div style="display: flex; gap: 10px; margin-top: 6px"><span style="flex: 0 0 82px; padding-top: 2px; font-size: 12px; font-weight: 800; letter-spacing: -0.02em; color: #0C2461">② FCF 배수</span><span style="flex: 1 1 0; min-width: 0; font-size: 13.5px; line-height: 1.75; color: #1B2540; word-break: keep-all">EV 1.80조 달러 ÷ 5년 FCF 1,641억 달러 = <b style="color: #0C2461; font-weight: 700">10.97배</b>입니다. 2026~2030년에 벌 것으로 추정한 현금을 그대로 더하면 지금 기업가치의 <b style="color: #0C2461; font-weight: 700">9.1%</b>입니다. 할인하지 않고 더한 5년 치만으로는 기업가치에 못 미칩니다.</span></div><div style="display: flex; gap: 10px; margin-top: 6px"><span style="flex: 0 0 82px; padding-top: 2px; font-size: 12px; font-weight: 800; letter-spacing: -0.02em; color: #0C2461">③ 석 달 평균</span><span style="flex: 1 1 0; min-width: 0; font-size: 13.5px; line-height: 1.75; color: #1B2540; word-break: keep-all">지금 배수 10.97배는 최근 3개월 평균 10.40배보다 <b style="color: #0C2461; font-weight: 700">6%</b> 높습니다. 배수가 평균보다 높다는 것은, 5년 FCF 한 단위에 시장이 매기는 값이 석 달 평균보다 비싸졌다는 뜻입니다. 주가가 올랐거나 추정 FCF가 줄었을 때 이렇게 됩니다.</span></div><div style="display: flex; gap: 10px; margin-top: 6px"><span style="flex: 0 0 82px; padding-top: 2px; font-size: 12px; font-weight: 800; letter-spacing: -0.02em; color: #0C2461">④ 5년 회수</span><span style="flex: 1 1 0; min-width: 0; font-size: 13.5px; line-height: 1.75; color: #1B2540; word-break: keep-all">이미 지나간 달(최근 결산까지)은 빼고 앞으로 2030년까지 받을 추정 FCF만 더하면 EV의 <b style="color: #0C2461; font-weight: 700">9.3%</b>입니다. 5년 안에는 낸 값을 회수하지 못하므로 수익률 대신 회수율을 적습니다. 이 회사에 요구되는 수익률 10.5%로 할인하면 5년 치 FCF의 현재가치는 1,288억 달러이고, EV에서 이를 뺀 <b style="color: #0C2461; font-weight: 700">1.67조 달러</b>(EV의 <b style="color: #0C2461; font-weight: 700">93%</b>)가 2031년 이후 현금흐름에 시장이 매긴 값입니다(시장 내재 잔존가치).</span></div><div style="display: flex; gap: 10px; margin-top: 6px"><span style="flex: 0 0 82px; padding-top: 2px; font-size: 12px; font-weight: 800; letter-spacing: -0.02em; color: #0C2461">⑤ 읽는 법</span><span style="flex: 1 1 0; min-width: 0; font-size: 13.5px; line-height: 1.75; color: #1B2540; word-break: keep-all">가격의 대부분(93%)이 2031년 이후에 기대고 있습니다. 쟁점은 ‘장기 성장과 금리’입니다. 5년 안의 수주나 분기 실적은 5년 FCF를 바꿔도 가격을 설명하는 힘이 작고, 장기 수요 전망, 증설, 금리를 바꾸는 뉴스에 더 크게 움직입니다.</span></div><div style="margin-top: 8px; font-size: 11px; color: #8A94A8">모델 숫자로 자동 작성한 요약입니다. 지난 요약은 ‘날짜별 요약 기록 보기’ 버튼에서 볼 수 있습니다.</div></div></figure>
+<figure style="margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 20px; font-weight: 900; letter-spacing: -0.04em; color: rgb(12, 36, 97)">FCF 합계 History</span><span style="font-size: 13px; color: rgb(75, 88, 118)">주요 변동이 발생한 시점에 따라 FCF 5년 합계, 시가총액, FCF 배수를 나타냅니다.</span></figcaption>
+<div style="overflow-x: auto">
+<table class="t small" style="width: 100%; min-width: 0">
+<thead><tr>
+<th scope="col" style="width: 15%; text-align: left">모델 확정일</th>
+<th scope="col" style="width: 14%; text-align: right">주가 (달러)</th>
+<th scope="col" style="width: 13%; text-align: right">시가총액</th>
+<th scope="col" style="width: 13%; text-align: right">EV</th>
+<th scope="col" style="width: 17%; text-align: right">FCF 5년 합계</th>
+<th scope="col" style="width: 13%; text-align: right">FCF 배수</th>
+<th scope="col" style="width: 15%; text-align: left">주석</th>
+</tr></thead>
+<tbody>
+<tr><td colspan="7" style="text-align: left; color: #8A94A8">앞선 기록 44건은 표에서 줄였습니다. 위 FCF 배수 추이 그래프에는 모두 나옵니다.</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.04</th><td style="text-align: right; color: #1B2540">627.51</td><td style="text-align: right; color: #1B2540">1,606.4</td><td style="text-align: right; color: #1B2540">1,606.2</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">9.790배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.05</th><td style="text-align: right; color: #1B2540">625.70</td><td style="text-align: right; color: #1B2540">1,601.8</td><td style="text-align: right; color: #1B2540">1,601.6</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">9.762배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.08</th><td style="text-align: right; color: #1B2540">650.60</td><td style="text-align: right; color: #1B2540">1,665.5</td><td style="text-align: right; color: #1B2540">1,665.3</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.150배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.09</th><td style="text-align: right; color: #1B2540">660.62</td><td style="text-align: right; color: #1B2540">1,691.2</td><td style="text-align: right; color: #1B2540">1,691.0</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.306배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.10</th><td style="text-align: right; color: #1B2540">651.17</td><td style="text-align: right; color: #1B2540">1,667.0</td><td style="text-align: right; color: #1B2540">1,666.8</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.159배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.11</th><td style="text-align: right; color: #1B2540">649.34</td><td style="text-align: right; color: #1B2540">1,662.3</td><td style="text-align: right; color: #1B2540">1,662.1</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.130배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.12</th><td style="text-align: right; color: #1B2540">687.34</td><td style="text-align: right; color: #1B2540">1,759.6</td><td style="text-align: right; color: #1B2540">1,759.4</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.723배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.15</th><td style="text-align: right; color: #1B2540">659.14</td><td style="text-align: right; color: #1B2540">1,687.4</td><td style="text-align: right; color: #1B2540">1,687.2</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.283배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.16</th><td style="text-align: right; color: #1B2540">657.72</td><td style="text-align: right; color: #1B2540">1,683.8</td><td style="text-align: right; color: #1B2540">1,683.5</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.261배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.17</th><td style="text-align: right; color: #1B2540">677.91</td><td style="text-align: right; color: #1B2540">1,735.4</td><td style="text-align: right; color: #1B2540">1,735.2</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.576배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.18</th><td style="text-align: right; color: #1B2540">703.80</td><td style="text-align: right; color: #1B2540">1,801.7</td><td style="text-align: right; color: #1B2540">1,801.5</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">10.980배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.19</th><td style="text-align: right; color: #1B2540">712.46</td><td style="text-align: right; color: #1B2540">1,823.9</td><td style="text-align: right; color: #1B2540">1,823.7</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">11.115배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.22</th><td style="text-align: right; color: #1B2540">722.49</td><td style="text-align: right; color: #1B2540">1,849.6</td><td style="text-align: right; color: #1B2540">1,849.3</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">11.272배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.23</th><td style="text-align: right; color: #1B2540">732.04</td><td style="text-align: right; color: #1B2540">1,874.0</td><td style="text-align: right; color: #1B2540">1,873.8</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">11.421배</td><td style="text-align: left; color: #1B2540">소급</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.24</th><td style="text-align: right; color: #1B2540">730.22</td><td style="text-align: right; color: #1B2540">1,869.4</td><td style="text-align: right; color: #1B2540">1,869.1</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">11.392배</td><td style="text-align: left; color: #1B2540">—</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.25</th><td style="text-align: right; color: #1B2540">736.89</td><td style="text-align: right; color: #1B2540">1,886.4</td><td style="text-align: right; color: #1B2540">1,886.2</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">11.497배</td><td style="text-align: left; color: #1B2540">주가 갱신</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.29</th><td style="text-align: right; color: #1B2540">729.11</td><td style="text-align: right; color: #1B2540">1,866.5</td><td style="text-align: right; color: #1B2540">1,866.3</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">11.375배</td><td style="text-align: left; color: #1B2540">주가 갱신</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.30</th><td style="text-align: right; color: #1B2540">722.07</td><td style="text-align: right; color: #1B2540">1,848.5</td><td style="text-align: right; color: #1B2540">1,848.3</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">11.265배</td><td style="text-align: left; color: #1B2540">주가 갱신</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #1B2540">2026.12.31</th><td style="text-align: right; color: #1B2540">705.19</td><td style="text-align: right; color: #1B2540">1,805.3</td><td style="text-align: right; color: #1B2540">1,805.1</td><td style="text-align: right; color: #1B2540">164.1</td><td style="text-align: right; color: #1B2540">11.002배</td><td style="text-align: left; color: #1B2540">주가 갱신</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">2027.01.01</th><td style="text-align: right; color: #0C2461; font-weight: 700; background: #EBF0FA">703.13</td><td style="text-align: right; color: #0C2461; font-weight: 700; background: #EBF0FA">1,800.0</td><td style="text-align: right; color: #0C2461; font-weight: 700; background: #EBF0FA">1,799.8</td><td style="text-align: right; color: #0C2461; font-weight: 700; background: #EBF0FA">164.1</td><td style="text-align: right; color: #0C2461; font-weight: 700; background: #EBF0FA">10.970배</td><td style="text-align: left; color: #0C2461; font-weight: 700; background: #EBF0FA">주가 갱신</td></tr>
+</tbody>
+</table>
+</div>
+<span style="font-size: 13px; color: #4B5876">모델이 바뀐 날만 한 줄씩 쌓입니다. 맨 아래 줄이 현재 모델입니다. FCF 배수 = EV ÷ FCF 5년 합계</span>
+</figure>
+
+</div>
+<div style="flex: 7 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<section style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 900; letter-spacing: -0.04em; color: #0C2461">FCF&nbsp; Table</h2>
+<span style="font-size: 14px; color: #4B5876">단위: 십억 달러($B). 2026년은 1~9월 실적 + 10~12월 추정</span>
+<button type="button" onclick="denyDownload()" style="margin-left: auto; align-self: center; display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border: 1px solid #0C2461; border-radius: 4px; background: #FFFFFF; color: #0C2461; font-family: inherit; font-size: 13px; font-weight: 700; white-space: nowrap; cursor: pointer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg>FCF 월별 시트 다운로드</button>
+</div>
+<div style="overflow-x: auto">
+<table class="t dense" style="width: 100%; min-width: 760px; font-size: 14px">
+<thead><tr>
+<th scope="col" style="width: 20%; text-align: left">항목</th>
+<th scope="col" style="width: 10%; text-align: right">2024 실적</th>
+<th scope="col" style="width: 10%; text-align: right">2025 실적</th>
+<th scope="col" style="width: 10%; text-align: right; background: #F4F7FD">2026 추정</th>
+<th scope="col" style="width: 10%; text-align: right; background: #F4F7FD">2027 추정</th>
+<th scope="col" style="width: 10%; text-align: right; background: #F4F7FD">2028 추정</th>
+<th scope="col" style="width: 10%; text-align: right; background: #F4F7FD">2029 추정</th>
+<th scope="col" style="width: 10%; text-align: right; background: #F4F7FD">2030 추정</th>
+<th scope="col" style="width: 10%; text-align: right; background: #EBF0FA">5년 합계</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">매출</th><td style="text-align: right">164.5</td><td style="text-align: right">201.0</td><td style="text-align: right; background: #F4F7FD">250.9</td><td style="text-align: right; background: #F4F7FD">313.4</td><td style="text-align: right; background: #F4F7FD">362.5</td><td style="text-align: right; background: #F4F7FD">396.5</td><td style="text-align: right; background: #F4F7FD">421.0</td><td style="text-align: right; background: #EBF0FA">1,744.4</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">영업비용</th><td style="text-align: right">—</td><td style="text-align: right">—</td><td style="text-align: right; background: #F4F7FD">−131.0</td><td style="text-align: right; background: #F4F7FD">−154.0</td><td style="text-align: right; background: #F4F7FD">−168.3</td><td style="text-align: right; background: #F4F7FD">−177.6</td><td style="text-align: right; background: #F4F7FD">−184.5</td><td style="text-align: right; background: #EBF0FA">−815.4</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; padding-left: 30px; color: #36415E">변동비 (매출 비례)</th><td style="text-align: right">—</td><td style="text-align: right">—</td><td style="text-align: right; background: #F4F7FD">—</td><td style="text-align: right; background: #F4F7FD">−27.1</td><td style="text-align: right; background: #F4F7FD">−31.4</td><td style="text-align: right; background: #F4F7FD">−34.3</td><td style="text-align: right; background: #F4F7FD">−36.4</td><td style="text-align: right; background: #EBF0FA">—</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; padding-left: 30px; color: #36415E">고정비</th><td style="text-align: right">—</td><td style="text-align: right">—</td><td style="text-align: right; background: #F4F7FD">—</td><td style="text-align: right; background: #F4F7FD">−126.9</td><td style="text-align: right; background: #F4F7FD">−136.9</td><td style="text-align: right; background: #F4F7FD">−143.3</td><td style="text-align: right; background: #F4F7FD">−148.1</td><td style="text-align: right; background: #EBF0FA">—</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">영업이익</th><td style="text-align: right">69.4</td><td style="text-align: right">83.3</td><td style="text-align: right; background: #F4F7FD">93.0</td><td style="text-align: right; background: #F4F7FD">123.8</td><td style="text-align: right; background: #F4F7FD">149.0</td><td style="text-align: right; background: #F4F7FD">164.1</td><td style="text-align: right; background: #F4F7FD">172.7</td><td style="text-align: right; background: #EBF0FA">702.6</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">법인세</th><td style="text-align: right">−6.9</td><td style="text-align: right">−8.3</td><td style="text-align: right; background: #F4F7FD">−9.3</td><td style="text-align: right; background: #F4F7FD">−12.4</td><td style="text-align: right; background: #F4F7FD">−14.9</td><td style="text-align: right; background: #F4F7FD">−16.4</td><td style="text-align: right; background: #F4F7FD">−17.3</td><td style="text-align: right; background: #EBF0FA">−70.3</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">NOPLAT</th><td style="text-align: right">62.4</td><td style="text-align: right">74.9</td><td style="text-align: right; background: #F4F7FD">83.7</td><td style="text-align: right; background: #F4F7FD">111.4</td><td style="text-align: right; background: #F4F7FD">134.1</td><td style="text-align: right; background: #F4F7FD">147.7</td><td style="text-align: right; background: #F4F7FD">155.4</td><td style="text-align: right; background: #EBF0FA">632.4</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">감가상각비</th><td style="text-align: right">15.4</td><td style="text-align: right">18.6</td><td style="text-align: right; background: #F4F7FD">26.9</td><td style="text-align: right; background: #F4F7FD">35.6</td><td style="text-align: right; background: #F4F7FD">45.2</td><td style="text-align: right; background: #F4F7FD">54.8</td><td style="text-align: right; background: #F4F7FD">63.9</td><td style="text-align: right; background: #EBF0FA">226.4</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">유·무형자산 취득</th><td style="text-align: right">−37.3</td><td style="text-align: right">−69.7</td><td style="text-align: right; background: #F4F7FD">−115.1</td><td style="text-align: right; background: #F4F7FD">−129.4</td><td style="text-align: right; background: #F4F7FD">−139.6</td><td style="text-align: right; background: #F4F7FD">−146.1</td><td style="text-align: right; background: #F4F7FD">−150.6</td><td style="text-align: right; background: #EBF0FA">−680.8</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; font-weight: 700; color: #0C2461">운전자본 증감</th><td style="text-align: right">1.0</td><td style="text-align: right">−0.9</td><td style="text-align: right; background: #F4F7FD">−2.1</td><td style="text-align: right; background: #F4F7FD">−4.6</td><td style="text-align: right; background: #F4F7FD">−3.2</td><td style="text-align: right; background: #F4F7FD">−2.3</td><td style="text-align: right; background: #F4F7FD">−1.7</td><td style="text-align: right; background: #EBF0FA">−13.9</td>
+</tr>
+</tbody>
+<tfoot><tr>
+<th scope="row" style="text-align: left; font-weight: 900; color: #0C2461">FCF</th><td style="text-align: right; font-weight: 900; color: #0C2461">41.7</td><td style="text-align: right; font-weight: 900; color: #0C2461">23.0</td><td style="text-align: right; font-weight: 900; color: #0C2461; background: #F4F7FD">−6.6</td><td style="text-align: right; font-weight: 900; color: #0C2461; background: #F4F7FD">13.0</td><td style="text-align: right; font-weight: 900; color: #0C2461; background: #F4F7FD">36.6</td><td style="text-align: right; font-weight: 900; color: #0C2461; background: #F4F7FD">54.1</td><td style="text-align: right; font-weight: 900; color: #0C2461; background: #F4F7FD">67.0</td><td style="text-align: right; font-weight: 900; background: #0C2461; color: #FFFFFF">164.1</td>
+</tr>
+<tr>
+<th scope="row" style="border-top: 1px solid #D9DFEA; text-align: left; font-weight: 400; color: #4B5876">투하자본이익률 (ROIC)</th><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876">—</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876">—</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">40%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">34%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">32%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">28%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">25%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #EBF0FA">평균 32%</td>
+</tr>
+<tr>
+<th scope="row" style="border-top: 1px solid #D9DFEA; text-align: left; font-weight: 400; color: #4B5876">재투자율</th><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876">—</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876">—</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">108%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">88%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">73%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">63%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #F4F7FD">57%</td><td style="border-top: 1px solid #D9DFEA; text-align: right; font-weight: 400; color: #4B5876; background: #EBF0FA">평균 78%</td>
+</tr>
+</tfoot>
+</table>
+</div>
+<div class="fb-as"><table class="fb-at"><colgroup><col style="width: 130px"><col style="width: 92px"><col style="width: 110px"><col style="width: 170px"><col></colgroup><thead><tr><th scope="col" style="text-align: left">주요 가정</th><th scope="col" style="text-align: right">2026 4Q</th><th scope="col" style="text-align: right">2027</th><th scope="col" style="text-align: right">2028~2030</th><th scope="col" style="text-align: left">비고</th></tr></thead><tbody><tr><th scope="row">전사 매출</th><td>+7%</td><td>+22%</td><td>+5% ~ +12%</td><td class="nt">물량·단가 · 변동비율 9%</td></tr><tr><th scope="row">고정비 증가율</th><td>+11%</td><td>+11%</td><td>+3% ~ +6%</td><td class="nt">연</td></tr><tr><th scope="row">유·무형자산 취득</th><td>$32B</td><td>$129.4B</td><td>$139.6B ~ $150.6B</td><td class="nt">26년은 4분기 금액</td></tr><tr><th scope="row">감가상각 · 운전자본</th><td></td><td></td><td></td><td class="nt">기초 자산 × 10.2% · 매출채권 32일 · 재고 0일 · 매입채무 90일</td></tr></tbody></table></div><div class="fb-as-m">FCF 주요 가정은 PC 화면에서 볼 수 있습니다.</div>
+</section>
+
+
+<section class="fb-parts" style="min-width: 0; margin-top: 18px"><div style="border: 1px solid #D5DCEB; border-radius: 10px; background: #fff; padding: 14px 18px 12px"><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px"><span style="font-size: 15px; font-weight: 900; letter-spacing: -0.03em; color: #0C2461">주가를 설명하는 요인</span><span style="font-size: 11.5px; color: #6B7589">12월 31일 종가 기준</span></div><div style="margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: #6B7589; word-break: keep-all">주가가 움직인 원인이 아니라, 지금 기업가치(EV)를 5년 안 추정과 그 뒤로 나눈 몫입니다.</div><div style="display: flex; height: 24px; border-radius: 5px; overflow: hidden; margin: 10px 0 6px"><div style="width: 7.16%; background: #0C2461;"></div><div style="width: 23.63%; background: #3B6FD4;"></div><div style="width: 69.22%; background: #A9C4F2;"></div></div><div style="display: flex; gap: 7px; align-items: baseline; margin-top: 3px"><span style="flex: 0 0 11px; height: 11px; border-radius: 2px; background: #0C2461; border: 1px solid #0C2461; position: relative; top: 1px"></span><span style="font-size: 12.5px; line-height: 1.55; color: #1B2540; word-break: keep-all">5년 안 추정 FCF의 현재가치 <b style="color: #0C2461; font-weight: 700">1,288억 달러</b> (EV의 7.2%)</span></div><div style="display: flex; gap: 7px; align-items: baseline; margin-top: 3px"><span style="flex: 0 0 11px; height: 11px; border-radius: 2px; background: #3B6FD4; border: 1px solid #3B6FD4; position: relative; top: 1px"></span><span style="font-size: 12.5px; line-height: 1.55; color: #1B2540; word-break: keep-all">2031년 이후, 2030년 수준이 그대로 이어질 때의 가치 <b style="color: #0C2461; font-weight: 700">4,252억 달러</b> (EV의 24%)</span></div><div style="display: flex; gap: 7px; align-items: baseline; margin-top: 3px"><span style="flex: 0 0 11px; height: 11px; border-radius: 2px; background: #A9C4F2; border: 1px solid #A9C4F2; position: relative; top: 1px"></span><span style="font-size: 12.5px; line-height: 1.55; color: #1B2540; word-break: keep-all">그보다 더 커져야 채워지는 몫 <b style="color: #0C2461; font-weight: 700">1.25조 달러</b> (EV의 69%)</span></div><div style="margin-top: 14px; font-size: 13px; font-weight: 900; letter-spacing: -0.02em; color: #0C2461">지금 주가를 설명하는 5년 뒤 실적</div><div style="margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: #6B7589; word-break: keep-all">5년 뒤는 2031년 이후를 뜻합니다. 모델의 5년 추정과 요구수익률 10.5%를 그대로 두고 주가에서 거꾸로 계산했습니다.</div><div style="margin-top: 6px; font-size: 14px; font-weight: 700; line-height: 1.7; letter-spacing: -0.02em; color: #1B2540; word-break: keep-all">5년 추정이 그대로 실현되어도, 2031년부터 FCF가 해마다 <b style="color: #C2410C">7.6%</b>씩 늘어야 지금 주가가 설명됩니다. 성장 없이 맞추려면 2030년 추정의 3.9배(해마다 2,632억 달러) 수준이 이어져야 합니다.</div><div style="margin-top: 14px; font-size: 13px; font-weight: 900; letter-spacing: -0.02em; color: #0C2461">같은 주가를 만드는 조합</div><div style="margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: #6B7589; word-break: keep-all">5년 추정이 덜(더) 실현될 때, 같은 주가가 되려면 그 뒤가 얼마나 되어야 하는지입니다.</div><table style="width: 100%; max-width: 520px; border-collapse: collapse; font-size: 12.5px; margin-top: 6px"><tr style="font-size: 11.5px; color: #55607A"><th scope="col" style="padding: 3px 8px; font-weight: 600">5년 추정이 실현되는 정도</th><th scope="col" style="padding: 3px 8px; font-weight: 600">2031년 이후 필요한 FCF 수준 (2030년 추정 대비)</th></tr><tr><td style="padding: 4px 8px; border-top: 1px solid #E3E8F2; text-align: center">150%</td><td style="padding: 4px 8px; border-top: 1px solid #E3E8F2; text-align: center; font-weight: 700; color: #0C2461">2030년 추정의 3.8배</td></tr><tr><td style="padding: 4px 8px; border-top: 1px solid #E3E8F2; text-align: center">100%</td><td style="padding: 4px 8px; border-top: 1px solid #E3E8F2; text-align: center; font-weight: 700; color: #0C2461">2030년 추정의 3.9배</td></tr><tr><td style="padding: 4px 8px; border-top: 1px solid #E3E8F2; text-align: center">50%</td><td style="padding: 4px 8px; border-top: 1px solid #E3E8F2; text-align: center; font-weight: 700; color: #0C2461">2030년 추정의 4.1배</td></tr></table><div style="margin-top: 14px; font-size: 13px; font-weight: 900; letter-spacing: -0.02em; color: #0C2461">5년 뒤 성과에 대한 현재 기대치</div><div style="margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: #6B7589; word-break: keep-all">최근 석 달 추이입니다. 2031년 이후 FCF가 2030년 추정의 몇 %여야 그날 주가가 설명되는지를 주가에서 거꾸로 계산한 값이며, 시장의 실제 전망과 같다는 뜻은 아닙니다.</div><div style="margin-top: 6px; overflow-x: auto"><svg viewBox="0 0 600 118" width="100%" role="img" aria-label="2031년 이후 필요 수준의 최근 석 달 추이" style="display: block; min-width: 520px; max-width: 640px"><polyline points="8.0,36.8 15.0,36.0 22.0,31.1 29.0,32.2 36.1,38.5 43.1,38.6 50.1,39.4 57.1,30.7 64.1,23.6 71.1,32.6 78.2,32.9 85.2,42.8 92.2,44.2 99.2,48.3 106.2,47.1 113.2,64.6 120.3,66.9 127.3,71.2 134.3,75.0 141.3,77.7 148.3,73.4 155.3,76.8 162.3,79.8 169.4,74.7 176.4,71.4 183.4,80.4 190.4,78.6 197.4,67.3 204.4,67.3 211.5,71.9 218.5,73.7 225.5,67.2 232.5,72.7 239.5,75.4 246.5,76.3 253.6,83.6 260.6,96.4 267.6,83.1 274.6,85.9 281.6,78.7 288.6,71.8 295.7,70.2 302.7,64.9 309.7,65.5 316.7,72.3 323.7,73.0 330.7,64.0 337.7,60.4 344.8,63.8 351.8,64.4 358.8,50.7 365.8,60.9 372.8,61.4 379.8,54.1 386.9,44.8 393.9,41.7 400.9,38.1 407.9,34.6 414.9,35.3 421.9,32.9 429.0,35.7 436.0,38.2 443.0,44.3 450.0,45.0" fill="none" stroke="#0C2461" stroke-width="1.8" stroke-linejoin="round"/><text x="64.1" y="17.6" font-size="10.5" fill="#55607A" text-anchor="middle">4.3배</text><text x="260.6" y="110.4" font-size="10.5" fill="#55607A" text-anchor="middle">3.1배</text><circle cx="450.0" cy="45.0" r="3.4" fill="#0C2461"/><text x="458.0" y="49.0" font-size="12.5" font-weight="800" fill="#0C2461">3.9배</text></svg></div><div style="margin-top: 6px; font-size: 12px; line-height: 1.6; color: #55607A; word-break: keep-all">주가가 오르면 선이 올라가고, 5년 추정을 올리면 선이 내려갑니다.</div><div style="margin-top: 12px; padding-top: 8px; border-top: 1px solid #E3E8F2; font-size: 12px; line-height: 1.7; color: #1B2540; word-break: keep-all"><b style="color: #0C2461">뉴스가 건드리는 곳</b> · <b>5년 안</b>(판가 · 출하 · 수주 · 가이던스 · 투자 일정): 가정이 바뀌어 막대의 첫 칸과 위 숫자가 함께 움직입니다. <b>5년 뒤</b>(장기 수요 전망 · 증설 경쟁 · 기술 세대 교체): 모델 숫자는 그대로이고, 위에 적힌 수준에 닿을 수 있느냐의 판단이 바뀝니다. <b>요구수익률</b>(금리 · 위험): 모든 칸의 환산 비율이 바뀝니다.</div><div style="margin-top: 8px; font-size: 11px; color: #8A94A8">모델 숫자로 자동 계산한 값이며 투자 의견이 아닙니다.</div></div></section>
+<section class="fb-briefs" style="min-width: 0"><style>.fbb-btn{display:inline-flex;align-items:center;padding:7px 16px;border:1px solid #C9D0DE;border-radius:999px;font-size:13px;font-weight:700;color:#0C2461;background:#FFFFFF;cursor:pointer;list-style:none}.fbb-btn::-webkit-details-marker{display:none}.fbb-btn:hover{background:#F3F6FB}.fbb[open] .fbb-a{display:none}.fbb:not([open]) .fbb-b{display:none}.fbb-list{margin-top:10px;max-height:440px;overflow-y:auto;padding:0 14px;border:1px solid #D5DCEB;border-radius:10px;background:#FBFCFE}.fbb-list .fbb-i:first-child{border-top:0 !important}@media print{.fbb-list{max-height:none;overflow:visible}}</style><details class="fbb"><summary class="fbb-btn"><span class="fbb-a">날짜별 요약 기록 보기 · 6건</span><span class="fbb-b">날짜별 요약 기록 접기</span></summary><div class="fbb-list"><div class="fbb-i" data-s="2027-01-01 07:12" data-d="2026.12.31" style="padding: 10px 0 9px; border-top: 1px solid #E6EAF2"><div style="margin-bottom: 3px; font-size: 11.5px; color: #6B7589"><b style="color: #0C2461">2027-01-01</b> 07:12 갱신 · 12월 31일 종가 기준</div><p style="margin: 0; font-size: 13px; line-height: 1.7; color: #1B2540; word-break: keep-all"><b style="color: #0C2461">① 반영한 것</b> 가정은 그대로 두고 12월 31일 종가 <b style="color: #0C2461; font-weight: 700">703.13달러</b>(직전 기록 대비 −0.3%)만 새로 넣었습니다. 5년 FCF 추정(1,641억 달러)은 바뀌지 않았고, 주가가 바뀐 만큼 EV와 아래 숫자들이 움직였습니다.<br><b style="color: #0C2461">② FCF 배수</b> EV 1.80조 달러 ÷ 5년 FCF 1,641억 달러 = <b style="color: #0C2461; font-weight: 700">10.97배</b>입니다. 2026~2030년에 벌 것으로 추정한 현금을 그대로 더하면 지금 기업가치의 <b style="color: #0C2461; font-weight: 700">9.1%</b>입니다. 할인하지 않고 더한 5년 치만으로는 기업가치에 못 미칩니다.<br><b style="color: #0C2461">③ 석 달 평균</b> 지금 배수 10.97배는 최근 3개월 평균 10.40배보다 <b style="color: #0C2461; font-weight: 700">6%</b> 높습니다. 배수가 평균보다 높다는 것은, 5년 FCF 한 단위에 시장이 매기는 값이 석 달 평균보다 비싸졌다는 뜻입니다. 주가가 올랐거나 추정 FCF가 줄었을 때 이렇게 됩니다.<br><b style="color: #0C2461">④ 5년 회수</b> 이미 지나간 달(최근 결산까지)은 빼고 앞으로 2030년까지 받을 추정 FCF만 더하면 EV의 <b style="color: #0C2461; font-weight: 700">9.3%</b>입니다. 5년 안에는 낸 값을 회수하지 못하므로 수익률 대신 회수율을 적습니다. 이 회사에 요구되는 수익률 10.5%로 할인하면 5년 치 FCF의 현재가치는 1,288억 달러이고, EV에서 이를 뺀 <b style="color: #0C2461; font-weight: 700">1.67조 달러</b>(EV의 <b style="color: #0C2461; font-weight: 700">93%</b>)가 2031년 이후 현금흐름에 시장이 매긴 값입니다(시장 내재 잔존가치).<br><b style="color: #0C2461">⑤ 읽는 법</b> 가격의 대부분(93%)이 2031년 이후에 기대고 있습니다. 쟁점은 ‘장기 성장과 금리’입니다. 5년 안의 수주나 분기 실적은 5년 FCF를 바꿔도 가격을 설명하는 힘이 작고, 장기 수요 전망, 증설, 금리를 바꾸는 뉴스에 더 크게 움직입니다.</p></div><div class="fbb-i" data-s="2026-12-31 07:12" data-d="2026.12.30" style="padding: 10px 0 9px; border-top: 1px solid #E6EAF2"><div style="margin-bottom: 3px; font-size: 11.5px; color: #6B7589"><b style="color: #0C2461">2026-12-31</b> 07:12 갱신 · 12월 30일 종가 기준</div><p style="margin: 0; font-size: 13px; line-height: 1.7; color: #1B2540; word-break: keep-all"><b style="color: #0C2461">① 반영한 것</b> 가정은 그대로 두고 12월 30일 종가 <b style="color: #0C2461; font-weight: 700">705.19달러</b>(직전 기록 대비 −2.3%)만 새로 넣었습니다. 5년 FCF 추정(1,641억 달러)은 바뀌지 않았고, 주가가 바뀐 만큼 EV와 아래 숫자들이 움직였습니다.<br><b style="color: #0C2461">② FCF 배수</b> EV 1.81조 달러 ÷ 5년 FCF 1,641억 달러 = <b style="color: #0C2461; font-weight: 700">11.00배</b>입니다. 2026~2030년에 벌 것으로 추정한 현금을 그대로 더하면 지금 기업가치의 <b style="color: #0C2461; font-weight: 700">9.1%</b>입니다. 할인하지 않고 더한 5년 치만으로는 기업가치에 못 미칩니다.<br><b style="color: #0C2461">③ 석 달 평균</b> 지금 배수 11.00배는 최근 3개월 평균 10.39배보다 <b style="color: #0C2461; font-weight: 700">6%</b> 높습니다. 배수가 평균보다 높다는 것은, 5년 FCF 한 단위에 시장이 매기는 값이 석 달 평균보다 비싸졌다는 뜻입니다. 주가가 올랐거나 추정 FCF가 줄었을 때 이렇게 됩니다.<br><b style="color: #0C2461">④ 5년 회수</b> 이미 지나간 달(최근 결산까지)은 빼고 앞으로 2030년까지 받을 추정 FCF만 더하면 EV의 <b style="color: #0C2461; font-weight: 700">9.3%</b>(직전 9.0%)입니다. 5년 안에는 낸 값을 회수하지 못하므로 수익률 대신 회수율을 적습니다. 이 회사에 요구되는 수익률 10.5%로 할인하면 5년 치 FCF의 현재가치는 1,288억 달러이고, EV에서 이를 뺀 <b style="color: #0C2461; font-weight: 700">1.68조 달러</b>(EV의 <b style="color: #0C2461; font-weight: 700">93%</b>)가 2031년 이후 현금흐름에 시장이 매긴 값입니다(시장 내재 잔존가치).<br><b style="color: #0C2461">⑤ 읽는 법</b> 가격의 대부분(93%)이 2031년 이후에 기대고 있습니다. 쟁점은 ‘장기 성장과 금리’입니다. 5년 안의 수주나 분기 실적은 5년 FCF를 바꿔도 가격을 설명하는 힘이 작고, 장기 수요 전망, 증설, 금리를 바꾸는 뉴스에 더 크게 움직입니다.</p></div><div class="fbb-i" data-s="2026-12-30 07:12" data-d="2026.12.29" style="padding: 10px 0 9px; border-top: 1px solid #E6EAF2"><div style="margin-bottom: 3px; font-size: 11.5px; color: #6B7589"><b style="color: #0C2461">2026-12-30</b> 07:12 갱신 · 12월 29일 종가 기준</div><p style="margin: 0; font-size: 13px; line-height: 1.7; color: #1B2540; word-break: keep-all"><b style="color: #0C2461">① 반영한 것</b> 가정은 그대로 두고 12월 29일 종가 <b style="color: #0C2461; font-weight: 700">722.07달러</b>(직전 기록 대비 −1.0%)만 새로 넣었습니다. 5년 FCF 추정(1,641억 달러)은 바뀌지 않았고, 주가가 바뀐 만큼 EV와 아래 숫자들이 움직였습니다.<br><b style="color: #0C2461">② FCF 배수</b> EV 1.85조 달러 ÷ 5년 FCF 1,641억 달러 = <b style="color: #0C2461; font-weight: 700">11.27배</b>입니다. 2026~2030년에 벌 것으로 추정한 현금을 그대로 더하면 지금 기업가치의 <b style="color: #0C2461; font-weight: 700">8.9%</b>입니다. 할인하지 않고 더한 5년 치만으로는 기업가치에 못 미칩니다.<br><b style="color: #0C2461">③ 석 달 평균</b> 지금 배수 11.27배는 최근 3개월 평균 10.38배보다 <b style="color: #0C2461; font-weight: 700">9%</b> 높습니다. 배수가 평균보다 높다는 것은, 5년 FCF 한 단위에 시장이 매기는 값이 석 달 평균보다 비싸졌다는 뜻입니다. 주가가 올랐거나 추정 FCF가 줄었을 때 이렇게 됩니다.<br><b style="color: #0C2461">④ 5년 회수</b> 이미 지나간 달(최근 결산까지)은 빼고 앞으로 2030년까지 받을 추정 FCF만 더하면 EV의 <b style="color: #0C2461; font-weight: 700">9.0%</b>입니다. 5년 안에는 낸 값을 회수하지 못하므로 수익률 대신 회수율을 적습니다. 이 회사에 요구되는 수익률 10.5%로 할인하면 5년 치 FCF의 현재가치는 1,288억 달러이고, EV에서 이를 뺀 <b style="color: #0C2461; font-weight: 700">1.72조 달러</b>(EV의 <b style="color: #0C2461; font-weight: 700">93%</b>)가 2031년 이후 현금흐름에 시장이 매긴 값입니다(시장 내재 잔존가치).<br><b style="color: #0C2461">⑤ 읽는 법</b> 가격의 대부분(93%)이 2031년 이후에 기대고 있습니다. 쟁점은 ‘장기 성장과 금리’입니다. 5년 안의 수주나 분기 실적은 5년 FCF를 바꿔도 가격을 설명하는 힘이 작고, 장기 수요 전망, 증설, 금리를 바꾸는 뉴스에 더 크게 움직입니다.</p></div><div class="fbb-i" data-s="2026-12-29 07:12" data-d="2026.12.28" style="padding: 10px 0 9px; border-top: 1px solid #E6EAF2"><div style="margin-bottom: 3px; font-size: 11.5px; color: #6B7589"><b style="color: #0C2461">2026-12-29</b> 07:12 갱신 · 12월 28일 종가 기준</div><p style="margin: 0; font-size: 13px; line-height: 1.7; color: #1B2540; word-break: keep-all"><b style="color: #0C2461">① 반영한 것</b> 가정은 그대로 두고 12월 28일 종가 <b style="color: #0C2461; font-weight: 700">729.11달러</b>(직전 기록 대비 −1.1%)만 새로 넣었습니다. 5년 FCF 추정(1,641억 달러)은 바뀌지 않았고, 주가가 바뀐 만큼 EV와 아래 숫자들이 움직였습니다.<br><b style="color: #0C2461">② FCF 배수</b> EV 1.87조 달러 ÷ 5년 FCF 1,641억 달러 = <b style="color: #0C2461; font-weight: 700">11.38배</b>입니다. 2026~2030년에 벌 것으로 추정한 현금을 그대로 더하면 지금 기업가치의 <b style="color: #0C2461; font-weight: 700">8.8%</b>입니다. 할인하지 않고 더한 5년 치만으로는 기업가치에 못 미칩니다.<br><b style="color: #0C2461">③ 석 달 평균</b> 지금 배수 11.38배는 최근 3개월 평균 10.36배보다 <b style="color: #0C2461; font-weight: 700">10%</b> 높습니다. 배수가 평균보다 높다는 것은, 5년 FCF 한 단위에 시장이 매기는 값이 석 달 평균보다 비싸졌다는 뜻입니다. 주가가 올랐거나 추정 FCF가 줄었을 때 이렇게 됩니다.<br><b style="color: #0C2461">④ 5년 회수</b> 이미 지나간 달(최근 결산까지)은 빼고 앞으로 2030년까지 받을 추정 FCF만 더하면 EV의 <b style="color: #0C2461; font-weight: 700">9.0%</b>(직전 8.9%)입니다. 5년 안에는 낸 값을 회수하지 못하므로 수익률 대신 회수율을 적습니다. 이 회사에 요구되는 수익률 10.5%로 할인하면 5년 치 FCF의 현재가치는 1,288억 달러이고, EV에서 이를 뺀 <b style="color: #0C2461; font-weight: 700">1.74조 달러</b>(EV의 <b style="color: #0C2461; font-weight: 700">93%</b>)가 2031년 이후 현금흐름에 시장이 매긴 값입니다(시장 내재 잔존가치).<br><b style="color: #0C2461">⑤ 읽는 법</b> 가격의 대부분(93%)이 2031년 이후에 기대고 있습니다. 쟁점은 ‘장기 성장과 금리’입니다. 5년 안의 수주나 분기 실적은 5년 FCF를 바꿔도 가격을 설명하는 힘이 작고, 장기 수요 전망, 증설, 금리를 바꾸는 뉴스에 더 크게 움직입니다.</p></div><div class="fbb-i" data-s="2026-12-27 08:33" data-d="2026.12.24" style="padding: 10px 0 9px; border-top: 1px solid #E6EAF2"><div style="margin-bottom: 3px; font-size: 11.5px; color: #6B7589"><b style="color: #0C2461">2026-12-27</b> 08:33 갱신 · 12월 24일 종가 기준</div><p style="margin: 0; font-size: 13px; line-height: 1.7; color: #1B2540; word-break: keep-all"><b style="color: #0C2461">① 반영한 것</b> 가정은 그대로 두고 12월 24일 종가 <b style="color: #0C2461; font-weight: 700">736.89달러</b>(직전 기록 대비 +0.9%)만 새로 넣었습니다. 5년 FCF 추정(1,641억 달러)은 바뀌지 않았고, 주가가 바뀐 만큼 EV와 아래 숫자들이 움직였습니다.<br><b style="color: #0C2461">② FCF 배수</b> EV 1.89조 달러 ÷ 5년 FCF 1,641억 달러 = <b style="color: #0C2461; font-weight: 700">11.50배</b>입니다. 2026~2030년에 벌 것으로 추정한 현금을 그대로 더하면 지금 기업가치의 <b style="color: #0C2461; font-weight: 700">8.7%</b>입니다. 할인하지 않고 더한 5년 치만으로는 기업가치에 못 미칩니다.<br><b style="color: #0C2461">③ 석 달 평균</b> 지금 배수 11.50배는 최근 3개월 평균 10.34배보다 <b style="color: #0C2461; font-weight: 700">11%</b> 높습니다. 배수가 평균보다 높다는 것은, 5년 FCF 한 단위에 시장이 매기는 값이 석 달 평균보다 비싸졌다는 뜻입니다. 주가가 올랐거나 추정 FCF가 줄었을 때 이렇게 됩니다.<br><b style="color: #0C2461">④ 5년 회수</b> 이미 지나간 달(최근 결산까지)은 빼고 앞으로 2030년까지 받을 추정 FCF만 더하면 EV의 <b style="color: #0C2461; font-weight: 700">8.9%</b>입니다. 5년 안에는 낸 값을 회수하지 못하므로 수익률 대신 회수율을 적습니다. 이 회사에 요구되는 수익률 10.5%로 할인하면 5년 치 FCF의 현재가치는 1,288억 달러이고, EV에서 이를 뺀 <b style="color: #0C2461; font-weight: 700">1.76조 달러</b>(EV의 <b style="color: #0C2461; font-weight: 700">93%</b>)가 2031년 이후 현금흐름에 시장이 매긴 값입니다(시장 내재 잔존가치).<br><b style="color: #0C2461">⑤ 읽는 법</b> 가격의 대부분(93%)이 2031년 이후에 기대고 있습니다. 쟁점은 ‘장기 성장과 금리’입니다. 5년 안의 수주나 분기 실적은 5년 FCF를 바꿔도 가격을 설명하는 힘이 작고, 장기 수요 전망, 증설, 금리를 바꾸는 뉴스에 더 크게 움직입니다.</p></div><div class="fbb-i" data-s="2026-12-25 21:08" data-d="2026.12.23" style="padding: 10px 0 9px; border-top: 1px solid #E6EAF2"><div style="margin-bottom: 3px; font-size: 11.5px; color: #6B7589"><b style="color: #0C2461">2026-12-25</b> 21:08 갱신 · 12월 23일 종가 기준</div><p style="margin: 0; font-size: 13px; line-height: 1.7; color: #1B2540; word-break: keep-all"><b style="color: #0C2461">① 반영한 것</b> 가정은 그대로 두고 12월 23일 종가 <b style="color: #0C2461; font-weight: 700">730.22달러</b>(직전 기록 대비 −0.2%)만 새로 넣었습니다. 5년 FCF 추정(1,641억 달러)은 바뀌지 않았고, 주가가 바뀐 만큼 EV와 아래 숫자들이 움직였습니다.<br><b style="color: #0C2461">② FCF 배수</b> EV 1.87조 달러 ÷ 5년 FCF 1,641억 달러 = <b style="color: #0C2461; font-weight: 700">11.39배</b>입니다. 2026~2030년에 벌 것으로 추정한 현금을 그대로 더하면 지금 기업가치의 <b style="color: #0C2461; font-weight: 700">8.8%</b>입니다. 할인하지 않고 더한 5년 치만으로는 기업가치에 못 미칩니다.<br><b style="color: #0C2461">③ 석 달 평균</b> 지금 배수 11.39배는 최근 3개월 평균 10.33배보다 <b style="color: #0C2461; font-weight: 700">10%</b> 높습니다. 배수가 평균보다 높다는 것은, 5년 FCF 한 단위에 시장이 매기는 값이 석 달 평균보다 비싸졌다는 뜻입니다. 주가가 올랐거나 추정 FCF가 줄었을 때 이렇게 됩니다.<br><b style="color: #0C2461">④ 5년 회수</b> 이미 지나간 달(최근 결산까지)은 빼고 앞으로 2030년까지 받을 추정 FCF만 더하면 EV의 <b style="color: #0C2461; font-weight: 700">8.9%</b>입니다. 5년 안에는 낸 값을 회수하지 못하므로 수익률 대신 회수율을 적습니다. 이 회사에 요구되는 수익률 10.5%로 할인하면 5년 치 FCF의 현재가치는 1,288억 달러이고, EV에서 이를 뺀 <b style="color: #0C2461; font-weight: 700">1.74조 달러</b>(EV의 <b style="color: #0C2461; font-weight: 700">93%</b>)가 2031년 이후 현금흐름에 시장이 매긴 값입니다(시장 내재 잔존가치).<br><b style="color: #0C2461">⑤ 읽는 법</b> 가격의 대부분(93%)이 2031년 이후에 기대고 있습니다. 쟁점은 ‘장기 성장과 금리’입니다. 5년 안의 수주나 분기 실적은 5년 FCF를 바꿔도 가격을 설명하는 힘이 작고, 장기 수요 전망, 증설, 금리를 바꾸는 뉴스에 더 크게 움직입니다.</p></div></div></details><div style="margin-top: 6px; font-size: 11px; line-height: 1.5; color: #8A94A8">‘이번 갱신 요약’ 칸의 글이 바뀔 때마다 여기에 쌓입니다. 최근 것이 위입니다.</div></section>
+</div>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 900; letter-spacing: -0.04em; color: #0C2461">주석</h2>
+<span style="font-size: 14px; color: #4B5876"><span class="fbn-sub">번호 색은 그 뉴스가 건드린 FCF 항목입니다:<span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #0F766E; margin: 0 4px 0 8px"></span>매출</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #C2410C; margin: 0 4px 0 8px"></span>비용</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #0369A1; margin: 0 4px 0 8px"></span>설비투자</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #6D28D9; margin: 0 4px 0 8px"></span>운전자본</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #A16207; margin: 0 4px 0 8px"></span>세금·환율 등</span><span style="white-space: nowrap"><span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #8792A8; margin: 0 4px 0 8px"></span>구분 없음</span>. 이번 버전에 반영한 뉴스는 위 FCF Table의 바뀐 칸에도 같은 색을 칠합니다. 건드리는 곳은 그 뉴스가 바꾸는 자리(5년 안 · 5년 뒤 · 요구수익률)이고 읽는 법은 위 ‘주가를 설명하는 요인’ 칸 아래에 있습니다. 가를 수 없으면 비워 둡니다. 틈 = 5년 FCF 변화율 − 주가 변화율이며, 0에 가까우면 주가가 추정이 바뀐 만큼 움직였다는 뜻입니다. 뉴스 한 건이 바꾼 가정마다 한 줄입니다.</span></span>
+<span style="font-size: 14px; color: #4B5876">분류 = 뉴스 유형 · 스토리 변화 · 3P 단계</span>
+</div>
+<div style="overflow-x: auto">
+<table class="t small fbn-t" style="width: 100%">
+<thead><tr>
+<th scope="col" style="width: 5%; text-align: left">번호</th>
+<th scope="col" style="width: 8%; text-align: left">날짜</th>
+<th scope="col" style="width: 20%; text-align: left">뉴스·공시</th>
+<th scope="col" style="width: 11%; text-align: left">분류</th>
+<th scope="col" style="width: 16%; text-align: left">가정 (전 → 후)</th>
+<th scope="col" style="width: 7%; text-align: left">적용 기간</th>
+<th scope="col" style="width: 7%; text-align: left">건드리는 곳</th>
+<th scope="col" style="width: 7%; text-align: right">FCF 변화</th>
+<th scope="col" style="width: 6%; text-align: right">주가 변화</th>
+<th scope="col" style="width: 5%; text-align: right">틈</th>
+<th scope="col" style="width: 8%; text-align: left">회계사 의견</th>
+</tr></thead>
+<tbody>
+<tr class="fbn-o">
+<th scope="row" style="text-align: left"><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 3px; box-sizing: border-box; border-radius: 10px; background: #0F766E; color: #FFFFFF; font-size: 11px; font-weight: 700">6</span></th><td style="text-align: left; color: #4B5876">2026-12-24</td><td style="text-align: left; color: #1B2540"><a href="https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098">네덜란드 암스테르담 법원, 메타 스마트안경(레이밴·오클리)의 네덜란드 판매 중단 명령. 1/18부터 위반하면 하루 10만 유로, 메타는 항소 예정</a></td><td style="text-align: left; color: #4B5876">정책 · 변화 없음 · 가능 · 미산정</td><td style="text-align: left; color: #1B2540">가정 변경 없음 (네덜란드 스마트안경 매출이 공시되지 않아 물량 증가율 유지)</td><td style="text-align: left; color: #4B5876">2027년</td><td class="fbn-w" style="text-align: left; color: #1B2540"><br></td><td style="text-align: right; color: #1B2540">0.0</td><td style="text-align: right; color: #4B5876">+0.9%</td><td style="text-align: right; color: #4B5876">−0.9%p</td><td style="text-align: left; color: #4B5876">자동 반영 · 회계사 미검토</td>
+</tr>
+<tr class="fbn-o">
+<th scope="row" style="text-align: left"><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 3px; box-sizing: border-box; border-radius: 10px; background: #8792A8; color: #FFFFFF; font-size: 11px; font-weight: 700">5</span></th><td style="text-align: left; color: #4B5876">2026-12-15</td><td style="text-align: left; color: #1B2540"><a href="https://ppc.land/france-fines-meta-eur275m-over-an-ad-checker-as-eu-makes-platforms-repay-scams/">프랑스 경쟁당국, 광고 검증업체 차별로 과징금 2억 7,500만 유로 부과. 같은 주 유럽의회는 사기 피해 환급 책임을 플랫폼에도 지우는 규칙 승인</a></td><td style="text-align: left; color: #4B5876">정책 · 변화 없음 · 타당 · 미산정</td><td style="text-align: left; color: #1B2540">가정 변경 없음 (과징금은 5년 FCF의 0.2% 수준이고, 환급 책임은 부담액과 시행일이 정해지지 않음)</td><td style="text-align: left; color: #4B5876">2027~2028년</td><td class="fbn-w" style="text-align: left; color: #1B2540"><br></td><td style="text-align: right; color: #1B2540">0.0</td><td style="text-align: right; color: #4B5876">−0.2%</td><td style="text-align: right; color: #4B5876">+0.2%p</td><td style="text-align: left; color: #4B5876">소급 반영 · 회계사 미검토</td>
+</tr>
+<tr class="fbn-o">
+<th scope="row" style="text-align: left"><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 3px; box-sizing: border-box; border-radius: 10px; background: #0369A1; color: #FFFFFF; font-size: 11px; font-weight: 700">4</span></th><td style="text-align: left; color: #4B5876">2026-12-03</td><td style="text-align: left; color: #1B2540"><a href="https://www.techtarget.com/news/trump-signs-baaja-putting-new-power-costs-on-data-centers/">미국 &#x27;미국 가계부담 완화·일자리법&#x27; 서명: 앞으로 전력망에 연결하는 데이터센터는 전력 공급에 드는 추가 비용을 전액 부담</a></td><td style="text-align: left; color: #4B5876">정책 · 변화 없음 · 가능 · 미산정</td><td style="text-align: left; color: #1B2540">가정 변경 없음 (회사별 부담액이 나오지 않아 설비투자·고정비 가정 유지)</td><td style="text-align: left; color: #4B5876">2027~2030년</td><td class="fbn-w" style="text-align: left; color: #1B2540"><br></td><td style="text-align: right; color: #1B2540">0.0</td><td style="text-align: right; color: #4B5876">−2.9%</td><td style="text-align: right; color: #4B5876">+2.9%p</td><td style="text-align: left; color: #4B5876">소급 반영 · 회계사 미검토</td>
+</tr>
+<tr class="fbn-o">
+<th scope="row" style="text-align: left"><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 3px; box-sizing: border-box; border-radius: 10px; background: #C2410C; color: #FFFFFF; font-size: 11px; font-weight: 700">3</span></th><td style="text-align: left; color: #4B5876">2026-12-03</td><td style="text-align: left; color: #1B2540"><a href="https://www.gurufocus.com/news/9237101/meta-meta-signs-multibilliondollar-google-ai-chip-lease-deal">구글 AI 칩(TPU) 약 375MW를 5년간 빌리는 계약 막바지(상대 Crux: 알파벳·블랙스톤 합작사) 보도</a></td><td style="text-align: left; color: #4B5876">보도 · 변화 없음 · 가능 · 미산정</td><td style="text-align: left; color: #1B2540">가정 변경 없음 (아직 협의 중이고 금액이 &#x27;수백억 달러&#x27;로만 알려져 고정비 가정 유지)</td><td style="text-align: left; color: #4B5876">2027~2030년</td><td class="fbn-w" style="text-align: left; color: #1B2540"><br></td><td style="text-align: right; color: #1B2540">0.0</td><td style="text-align: right; color: #4B5876">−2.9%</td><td style="text-align: right; color: #4B5876">+2.9%p</td><td style="text-align: left; color: #4B5876">소급 반영 · 회계사 미검토</td>
+</tr>
+<tr class="fbn-o">
+<th scope="row" style="text-align: left"><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 3px; box-sizing: border-box; border-radius: 10px; background: #0F766E; color: #FFFFFF; font-size: 11px; font-weight: 700">2</span></th><td style="text-align: left; color: #4B5876">2026-12-03</td><td style="text-align: left; color: #1B2540"><a href="https://www.techi.com/meta-eu-scam-ads-dsa-fine-cap-12-billion/">EU 집행위, 페이스북·인스타그램 사기 광고 대응이 디지털서비스법(DSA) 위반이라는 예비 판단(과징금 상한: 전 세계 매출의 6%)</a></td><td style="text-align: left; color: #4B5876">정책 · 변화 없음 · 가능 · 미산정</td><td style="text-align: left; color: #1B2540">가정 변경 없음 (예비 판단이라 과징금이 정해지지 않았고 유럽 광고 매출 영향도 발표되지 않음)</td><td style="text-align: left; color: #4B5876">2027년</td><td class="fbn-w" style="text-align: left; color: #1B2540"><br></td><td style="text-align: right; color: #1B2540">0.0</td><td style="text-align: right; color: #4B5876">−2.9%</td><td style="text-align: right; color: #4B5876">+2.9%p</td><td style="text-align: left; color: #4B5876">소급 반영 · 회계사 미검토</td>
+</tr>
+<tr class="fbn-o">
+<th scope="row" style="text-align: left"><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 3px; box-sizing: border-box; border-radius: 10px; background: #0369A1; color: #FFFFFF; font-size: 11px; font-weight: 700">1</span></th><td style="text-align: left; color: #4B5876">2026-10-21</td><td style="text-align: left; color: #1B2540"><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx">3분기 실적: 매출 646억 달러(+26%), 법적 비용 98.9억 달러. 4분기 매출 전망 730~760억 달러, 2026년 설비투자 1,300~1,450억 → 1,350~1,450억 달러, 총비용 1,750~1,790억 달러로 상향</a></td><td style="text-align: left; color: #4B5876">회사 발표 · 변화 없음 · 개연 · 미산정</td><td style="text-align: left; color: #1B2540">가정 변경 없음 (설비투자 4분기 320억 달러는 산식 값이라 빼낼 금액 없음. 4분기 매출 전망은 모델에 넣은 752억 달러를 포함)</td><td style="text-align: left; color: #4B5876">2026년 4분기</td><td class="fbn-w" style="text-align: left; color: #1B2540"><br></td><td style="text-align: right; color: #1B2540">0.0</td><td style="text-align: right; color: #4B5876">−7.0%</td><td style="text-align: right; color: #4B5876">+7.0%p</td><td style="text-align: left; color: #4B5876">소급 반영 · 회계사 미검토</td>
+</tr>
+</tbody>
+</table>
+<style>.fbn-t td:nth-child(3),.fbn-t td:nth-child(5){white-space:normal;min-width:215px;line-height:1.45}.fbn-t td:nth-child(4){white-space:normal;min-width:118px;line-height:1.45}.fbn-ck{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.fbn-ck:not(:checked) ~ table .fbn-x{display:none}.fbn-ck:checked ~ .fbn-btn .fbn-a{display:none}.fbn-ck:not(:checked) ~ .fbn-btn .fbn-b{display:none}.fbn-btn{display:inline-flex;align-items:center;margin:10px 0 2px;padding:6px 14px;border:1px solid #C9D0DE;border-radius:999px;font-size:13px;font-weight:700;color:#0C2461;background:#FFFFFF;cursor:pointer}.fbn-btn:hover{background:#F3F6FB}.fbn-ck:focus-visible ~ .fbn-btn{outline:2px solid #0C2461;outline-offset:2px}@media print{.fbn-ck ~ table .fbn-x{display:table-row !important}.fbn-btn{display:none} }</style>
+</div>
+</section>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0; padding-top: 14px; border-top: 1px solid #C9D0DE">
+<p style="margin: 0; font-size: 12px; font-weight: 700; color: #8B95AA">용어 정의 및 해석 방향</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">FCF 합계</b>&nbsp; 기준일 현재 리서치로 산출한 5개년 FCF 추정치의 합계입니다. 별도의 할인율 가정 없이 명목금액으로 합산합니다.</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">FCF 배수</b>&nbsp; FCF 배수 = EV ÷ FCF 5년 합계, EV = 시가총액 + 차입금 − 현금 ± 조정(지급 예정 배당, 비영업자산 등)</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">시장 내재 잔존가치</b>&nbsp; 기업가치(EV) − 예측기간 FCF의 현재가치(요구수익률로 할인). 음(−)의 값은 현재 시장가격이 예측기간 FCF의 현재가치에도 미치지 못함을 뜻하며, 양(+)의 값은 예측기간 이후 현금흐름에 대해 시장이 인정하는 가치를 뜻합니다.</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">틈</b>&nbsp; 틈 = 5년 FCF 변화율 − 주가 변화율. 뉴스 한 건이 5년 FCF 추정을 바꾼 비율에서, 그 뉴스 뒤 주가가 움직인 비율을 뺀 값입니다. 0에 가까우면 주가가 추정이 바뀐 만큼 움직인 것입니다. 양(+)이면 주가가 추정 변화보다 덜 올랐거나 더 내린 것이고, 음(−)이면 주가가 추정 변화보다 더 올랐거나 덜 내린 것입니다. 틈이 크면 추정에 없는 요인(신뢰, 금리, 수급)이 주가를 움직였거나 시장이 그 뉴스를 추정과 다르게 읽었다는 신호입니다.</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">5년 IRR</b>&nbsp; 지금 EV와 2030년까지 추정 FCF의 현재가치를 같게 만드는 할인율입니다. 2031년 이후 현금흐름은 넣지 않습니다. 최근 결산 뒤의 월별 FCF로 계산합니다(그 전 실적은 이미 현금·차입금에 들어 있습니다). 그 합계가 EV보다 작으면 &quot;5년 안 회수 불가&quot;와 회수율(2030년까지 FCF ÷ EV)을 적으며, 회수율은 1 ÷ FCF 배수와 조금 다를 수 있습니다.</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">ROIC · 재투자율</b>&nbsp; ROIC = NOPLAT ÷ 기초 투하자본, 재투자율 = 재투자 ÷ NOPLAT. 추정이 현실적인지 보는 검산입니다.</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.65; color: #8B95AA"><b style="font-weight: 700; color: #6B7590">해석 방향</b>&nbsp; 시장의 현재 평가가치가 기업의 예상되는 현금흐름 대비 어느 정도의 평가를 받고 있는지 확인합니다. FCF 배수에 따라 시장이 바라보는 기업 성과의 불확실성 수준과 그 변화를 파악할 수 있고, 이 역사적인 변화를 통해 시장의 기대 등을 확인할 수 있습니다.</p>
+</div>
+
+</div>
+</div>
+</div>
+<script>
+function denyDownload(){if(window.parent!==window){parent.postMessage({fcfToast:'권한이 없습니다'},'*');return}var t=document.getElementById('toast');t.hidden=false;clearTimeout(window._tt);window._tt=setTimeout(function(){t.hidden=true},3000)}
+(function(){function post(){try{parent.postMessage({fcfHeight:Math.ceil(document.body.getBoundingClientRect().height)},'*')}catch(e){}}
+window.addEventListener('load',post);if(window.ResizeObserver){new ResizeObserver(post).observe(document.body)}})();
+</script>
+<!--FBHIST [{"k":"20261002","d":"2026.10.01","p":725.93,"m":1858.3808,"e":1858.1498,"f":164.0673,"x":11.325533,"i":-0.551928,"r":0.090433,"v":128.8272,"q":425.2271,"b":1},{"k":"20261003","d":"2026.10.02","p":728.08,"m":1863.8848,"e":1863.6538,"f":164.0673,"x":11.35908,"i":-0.552337,"r":0.090166,"v":128.8272,"q":425.2271,"b":1},{"k":"20261006","d":"2026.10.05","p":741.9,"m":1899.264,"e":1899.033,"f":164.0673,"x":11.574719,"i":-0.554923,"r":0.088486,"v":128.8272,"q":425.2271,"b":1},{"k":"20261007","d":"2026.10.06","p":738.88,"m":1891.5328,"e":1891.3018,"f":164.0673,"x":11.527596,"i":-0.554363,"r":0.088848,"v":128.8272,"q":425.2271,"b":1},{"k":"20261008","d":"2026.10.07","p":721.31,"m":1846.5536,"e":1846.3226,"f":164.0673,"x":11.253446,"i":-0.551045,"r":0.091012,"v":128.8272,"q":425.2271,"b":1},{"k":"20261009","d":"2026.10.08","p":720.89,"m":1845.4784,"e":1845.2474,"f":164.0673,"x":11.246892,"i":-0.550965,"r":0.091065,"v":128.8272,"q":425.2271,"b":1},{"k":"20261010","d":"2026.10.09","p":718.67,"m":1839.7952,"e":1839.5642,"f":164.0673,"x":11.212253,"i":-0.550537,"r":0.091347,"v":128.8272,"q":425.2271,"b":1},{"k":"20261013","d":"2026.10.12","p":742.96,"m":1901.9776,"e":1901.7466,"f":164.0673,"x":11.591258,"i":-0.555118,"r":0.08836,"v":128.8272,"q":425.2271,"b":1},{"k":"20261014","d":"2026.10.13","p":762.5,"m":1952.0,"e":1951.769,"f":164.0673,"x":11.896148,"i":-0.558658,"r":0.086095,"v":128.8272,"q":425.2271,"b":1},{"k":"20261015","d":"2026.10.14","p":737.54,"m":1888.1024,"e":1887.8714,"f":164.0673,"x":11.506688,"i":-0.554114,"r":0.089009,"v":128.8272,"q":425.2271,"b":1},{"k":"20261016","d":"2026.10.15","p":736.72,"m":1886.0032,"e":1885.7722,"f":164.0673,"x":11.493893,"i":-0.553961,"r":0.089108,"v":128.8272,"q":425.2271,"b":1},{"k":"20261017","d":"2026.10.16","p":709.33,"m":1815.8848,"e":1815.6538,"f":164.0673,"x":11.066517,"i":-0.54872,"r":0.092549,"v":128.8272,"q":425.2271,"b":1},{"k":"20261020","d":"2026.10.19","p":705.44,"m":1805.9264,"e":1805.6954,"f":164.0673,"x":11.00582,"i":-0.547953,"r":0.09306,"v":128.8272,"q":425.2271,"b":1},{"k":"20261021","d":"2026.10.20","p":694.25,"m":1777.28,"e":1777.049,"f":164.0673,"x":10.831219,"i":-0.545715,"r":0.09456,"v":128.8272,"q":425.2271,"b":1},{"k":"20261022","d":"2026.10.21","p":697.52,"m":1785.6512,"e":1785.4202,"f":164.0673,"x":10.882242,"i":-0.546374,"r":0.094117,"v":128.8272,"q":425.2271,"b":1},{"k":"20261023","d":"2026.10.22","p":648.85,"m":1661.056,"e":1660.825,"f":164.0673,"x":10.122827,"i":-0.536106,"r":0.101177,"v":128.8272,"q":425.2271,"b":1},{"k":"20261024","d":"2026.10.23","p":642.62,"m":1645.1072,"e":1644.8762,"f":164.0673,"x":10.025618,"i":-0.534716,"r":0.102158,"v":128.8272,"q":425.2271,"b":1},{"k":"20261027","d":"2026.10.26","p":630.56,"m":1614.2336,"e":1614.0026,"f":164.0673,"x":9.837441,"i":-0.531972,"r":0.104112,"v":128.8272,"q":425.2271,"b":1},{"k":"20261028","d":"2026.10.27","p":620.19,"m":1587.6864,"e":1587.4554,"f":164.0673,"x":9.675635,"i":-0.529556,"r":0.105854,"v":128.8272,"q":425.2271,"b":1},{"k":"20261029","d":"2026.10.28","p":612.49,"m":1567.9744,"e":1567.7434,"f":164.0673,"x":9.555489,"i":-0.527725,"r":0.107185,"v":128.8272,"q":425.2271,"b":1},{"k":"20261030","d":"2026.10.29","p":624.52,"m":1598.7712,"e":1598.5402,"f":164.0673,"x":9.743197,"i":-0.530571,"r":0.10512,"v":128.8272,"q":425.2271,"b":1},{"k":"20261031","d":"2026.10.30","p":614.99,"m":1574.3744,"e":1574.1434,"f":164.0673,"x":9.594497,"i":-0.528323,"r":0.106749,"v":128.8272,"q":425.2271,"b":1},{"k":"20261103","d":"2026.11.02","p":606.73,"m":1553.2288,"e":1552.9978,"f":164.0673,"x":9.465613,"i":-0.526335,"r":0.108202,"v":128.8272,"q":425.2271,"b":1},{"k":"20261104","d":"2026.11.03","p":621.03,"m":1589.8368,"e":1589.6058,"f":164.0673,"x":9.688741,"i":-0.529753,"r":0.10571,"v":128.8272,"q":425.2271,"b":1},{"k":"20261105","d":"2026.11.04","p":630.0,"m":1612.8,"e":1612.569,"f":164.0673,"x":9.828703,"i":-0.531843,"r":0.104205,"v":128.8272,"q":425.2271,"b":1},{"k":"20261106","d":"2026.11.05","p":605.08,"m":1549.0048,"e":1548.7738,"f":164.0673,"x":9.439868,"i":-0.525933,"r":0.108497,"v":128.8272,"q":425.2271,"b":1},{"k":"20261107","d":"2026.11.06","p":610.15,"m":1561.984,"e":1561.753,"f":164.0673,"x":9.518977,"i":-0.527162,"r":0.107596,"v":128.8272,"q":425.2271,"b":1},{"k":"20261110","d":"2026.11.09","p":641.37,"m":1641.9072,"e":1641.6762,"f":164.0673,"x":10.006114,"i":-0.534435,"r":0.102357,"v":128.8272,"q":425.2271,"b":1},{"k":"20261111","d":"2026.11.10","p":641.39,"m":1641.9584,"e":1641.7274,"f":164.0673,"x":10.006426,"i":-0.534439,"r":0.102354,"v":128.8272,"q":425.2271,"b":1},{"k":"20261112","d":"2026.11.11","p":628.77,"m":1609.6512,"e":1609.4202,"f":164.0673,"x":9.809511,"i":-0.531559,"r":0.104409,"v":128.8272,"q":425.2271,"b":1},{"k":"20261113","d":"2026.11.12","p":623.61,"m":1596.4416,"e":1596.2106,"f":164.0673,"x":9.728998,"i":-0.530359,"r":0.105273,"v":128.8272,"q":425.2271,"b":1},{"k":"20261114","d":"2026.11.13","p":641.69,"m":1642.7264,"e":1642.4954,"f":164.0673,"x":10.011107,"i":-0.534507,"r":0.102306,"v":128.8272,"q":425.2271,"b":1},{"k":"20261117","d":"2026.11.16","p":626.41,"m":1603.6096,"e":1603.3786,"f":164.0673,"x":9.772687,"i":-0.531012,"r":0.104802,"v":128.8272,"q":425.2271,"b":1},{"k":"20261118","d":"2026.11.17","p":618.87,"m":1584.3072,"e":1584.0762,"f":164.0673,"x":9.655038,"i":-0.529244,"r":0.106079,"v":128.8272,"q":425.2271,"b":1},{"k":"20261119","d":"2026.11.18","p":616.38,"m":1577.9328,"e":1577.7018,"f":164.0673,"x":9.616186,"i":-0.528654,"r":0.106508,"v":128.8272,"q":425.2271,"b":1},{"k":"20261120","d":"2026.11.19","p":596.22,"m":1526.3232,"e":1526.0922,"f":164.0673,"x":9.301622,"i":-0.523752,"r":0.11011,"v":128.8272,"q":425.2271,"b":1},{"k":"20261121","d":"2026.11.20","p":560.84,"m":1435.7504,"e":1435.5194,"f":164.0673,"x":8.749576,"i":-0.514578,"r":0.117057,"v":128.8272,"q":425.2271,"b":1},{"k":"20261124","d":"2026.11.23","p":597.6,"m":1529.856,"e":1529.625,"f":164.0673,"x":9.323155,"i":-0.524094,"r":0.109856,"v":128.8272,"q":425.2271,"b":1},{"k":"20261125","d":"2026.11.24","p":589.82,"m":1509.9392,"e":1509.7082,"f":164.0673,"x":9.201761,"i":-0.522148,"r":0.111305,"v":128.8272,"q":425.2271,"b":1},{"k":"20261126","d":"2026.11.25","p":609.89,"m":1561.3184,"e":1561.0874,"f":164.0673,"x":9.51492,"i":-0.5271,"r":0.107642,"v":128.8272,"q":425.2271,"b":1},{"k":"20261128","d":"2026.11.27","p":628.96,"m":1610.1376,"e":1609.9066,"f":164.0673,"x":9.812476,"i":-0.531603,"r":0.104377,"v":128.8272,"q":425.2271,"b":1},{"k":"20261201","d":"2026.11.30","p":633.47,"m":1621.6832,"e":1621.4522,"f":164.0673,"x":9.882847,"i":-0.532641,"r":0.103634,"v":128.8272,"q":425.2271,"b":1},{"k":"20261202","d":"2026.12.01","p":647.97,"m":1658.8032,"e":1658.5722,"f":164.0673,"x":10.109096,"i":-0.535911,"r":0.101315,"v":128.8272,"q":425.2271,"b":1},{"k":"20261203","d":"2026.12.02","p":646.3,"m":1654.528,"e":1654.297,"f":164.0673,"x":10.083038,"i":-0.535539,"r":0.101577,"v":128.8272,"q":425.2271,"b":1},{"k":"20261204","d":"2026.12.03","p":627.51,"m":1606.4256,"e":1606.1946,"f":164.0673,"x":9.789851,"i":-0.531267,"r":0.104619,"v":128.8272,"q":425.2271,"b":1},{"k":"20261205","d":"2026.12.04","p":625.7,"m":1601.792,"e":1601.561,"f":164.0673,"x":9.761609,"i":-0.530847,"r":0.104921,"v":128.8272,"q":425.2271,"b":1},{"k":"20261208","d":"2026.12.07","p":650.6,"m":1665.536,"e":1665.305,"f":164.0673,"x":10.150133,"i":-0.536493,"r":0.100905,"v":128.8272,"q":425.2271,"b":1},{"k":"20261209","d":"2026.12.08","p":660.62,"m":1691.1872,"e":1690.9562,"f":164.0673,"x":10.306478,"i":-0.538683,"r":0.099374,"v":128.8272,"q":425.2271,"b":1},{"k":"20261210","d":"2026.12.09","p":651.17,"m":1666.9952,"e":1666.7642,"f":164.0673,"x":10.159026,"i":-0.536619,"r":0.100817,"v":128.8272,"q":425.2271,"b":1},{"k":"20261211","d":"2026.12.10","p":649.34,"m":1662.3104,"e":1662.0794,"f":164.0673,"x":10.130472,"i":-0.536215,"r":0.101101,"v":128.8272,"q":425.2271,"b":1},{"k":"20261212","d":"2026.12.11","p":687.34,"m":1759.5904,"e":1759.3594,"f":164.0673,"x":10.7234,"i":-0.544309,"r":0.095511,"v":128.8272,"q":425.2271,"b":1},{"k":"20261215","d":"2026.12.14","p":659.14,"m":1687.3984,"e":1687.1674,"f":164.0673,"x":10.283385,"i":-0.538363,"r":0.099598,"v":128.8272,"q":425.2271,"b":1},{"k":"20261216","d":"2026.12.15","p":657.72,"m":1683.7632,"e":1683.5322,"f":164.0673,"x":10.261228,"i":-0.538054,"r":0.099813,"v":128.8272,"q":425.2271,"b":1},{"k":"20261217","d":"2026.12.16","p":677.91,"m":1735.4496,"e":1735.2186,"f":164.0673,"x":10.57626,"i":-0.542358,"r":0.09684,"v":128.8272,"q":425.2271,"b":1},{"k":"20261218","d":"2026.12.17","p":703.8,"m":1801.728,"e":1801.497,"f":164.0673,"x":10.980231,"i":-0.547628,"r":0.093277,"v":128.8272,"q":425.2271,"b":1},{"k":"20261219","d":"2026.12.18","p":712.46,"m":1823.8976,"e":1823.6666,"f":164.0673,"x":11.115356,"i":-0.549332,"r":0.092143,"v":128.8272,"q":425.2271,"b":1},{"k":"20261222","d":"2026.12.21","p":722.49,"m":1849.5744,"e":1849.3434,"f":164.0673,"x":11.271857,"i":-0.551272,"r":0.090864,"v":128.8272,"q":425.2271,"b":1},{"k":"20261223","d":"2026.12.22","p":732.04,"m":1874.0224,"e":1873.7914,"f":164.0673,"x":11.420869,"i":-0.553084,"r":0.089678,"v":128.8272,"q":425.2271,"b":1},{"k":"20261224","d":"2026.12.23","p":730.22,"m":1869.3632,"e":1869.1322,"f":164.0673,"x":11.392471,"i":-0.552741,"r":0.089902,"v":128.8272,"q":425.2271},{"k":"20261225","d":"2026.12.24","p":736.89,"m":1886.4384,"e":1886.2074,"f":164.0673,"x":11.496546,"i":-0.553993,"r":0.089088,"v":128.8272,"q":425.2271,"t":1},{"k":"20261229","d":"2026.12.28","p":729.11,"m":1866.5216,"e":1866.2906,"f":164.0673,"x":11.375152,"i":-0.552532,"r":0.090038,"v":128.8272,"q":425.2271,"t":1},{"k":"20261230","d":"2026.12.29","p":722.07,"m":1848.4992,"e":1848.2682,"f":164.0673,"x":11.265304,"i":-0.551191,"r":0.090916,"v":128.8272,"q":425.2271,"t":1},{"k":"20261231","d":"2026.12.30","p":705.19,"m":1805.2864,"e":1805.0554,"f":164.0673,"x":11.001919,"i":-0.547904,"r":0.093093,"v":128.8272,"q":425.2271,"t":1},{"k":"20270101","d":"2026.12.31","p":703.13,"m":1800.0128,"e":1799.7818,"f":164.0673,"x":10.969777,"i":-0.547495,"r":0.093366,"v":128.8272,"q":425.2271,"t":1}]-->
+<!--FBNEWS [{"k":"20261023","n":1,"d":"2026-10-21","t":"3\ubd84\uae30 \uc2e4\uc801: \ub9e4\ucd9c 646\uc5b5 \ub2ec\ub7ec(+26%), \ubc95\uc801 \ube44\uc6a9 98.9\uc5b5 \ub2ec\ub7ec. 4\ubd84\uae30 \ub9e4\ucd9c \uc804\ub9dd 730~760\uc5b5 \ub2ec\ub7ec, 2026\ub144 \uc124\ube44\ud22c\uc790 1,300~1,450\uc5b5 \u2192 1,350~1,450\uc5b5 \ub2ec\ub7ec, \ucd1d\ube44\uc6a9 1,750~1,790\uc5b5 \ub2ec\ub7ec\ub85c \uc0c1\ud5a5","u":"https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx","c":"\ud68c\uc0ac \ubc1c\ud45c \u00b7 \ubcc0\ud654 \uc5c6\uc74c \u00b7 \uac1c\uc5f0 \u00b7 \ubbf8\uc0b0\uc815","l":[["\uac00\uc815 \ubcc0\uacbd \uc5c6\uc74c (\uc124\ube44\ud22c\uc790 4\ubd84\uae30 320\uc5b5 \ub2ec\ub7ec\ub294 \uc0b0\uc2dd \uac12\uc774\ub77c \ube7c\ub0bc \uae08\uc561 \uc5c6\uc74c. 4\ubd84\uae30 \ub9e4\ucd9c \uc804\ub9dd\uc740 \ubaa8\ub378\uc5d0 \ub123\uc740 752\uc5b5 \ub2ec\ub7ec\ub97c \ud3ec\ud568)","2026\ub144 4\ubd84\uae30",0.0]],"o":"\uc18c\uae09 \ubc18\uc601 \u00b7 \ud68c\uacc4\uc0ac \ubbf8\uac80\ud1a0","p":-0.069776,"g":0.069776},{"k":"20261204","n":2,"d":"2026-12-03","t":"EU \uc9d1\ud589\uc704, \ud398\uc774\uc2a4\ubd81\u00b7\uc778\uc2a4\ud0c0\uadf8\ub7a8 \uc0ac\uae30 \uad11\uace0 \ub300\uc751\uc774 \ub514\uc9c0\ud138\uc11c\ube44\uc2a4\ubc95(DSA) \uc704\ubc18\uc774\ub77c\ub294 \uc608\ube44 \ud310\ub2e8(\uacfc\uc9d5\uae08 \uc0c1\ud55c: \uc804 \uc138\uacc4 \ub9e4\ucd9c\uc758 6%)","u":"https://www.techi.com/meta-eu-scam-ads-dsa-fine-cap-12-billion/","c":"\uc815\ucc45 \u00b7 \ubcc0\ud654 \uc5c6\uc74c \u00b7 \uac00\ub2a5 \u00b7 \ubbf8\uc0b0\uc815","l":[["\uac00\uc815 \ubcc0\uacbd \uc5c6\uc74c (\uc608\ube44 \ud310\ub2e8\uc774\ub77c \uacfc\uc9d5\uae08\uc774 \uc815\ud574\uc9c0\uc9c0 \uc54a\uc558\uace0 \uc720\ub7fd \uad11\uace0 \ub9e4\ucd9c \uc601\ud5a5\ub3c4 \ubc1c\ud45c\ub418\uc9c0 \uc54a\uc74c)","2027\ub144",0.0]],"o":"\uc18c\uae09 \ubc18\uc601 \u00b7 \ud68c\uacc4\uc0ac \ubbf8\uac80\ud1a0","p":-0.029073,"g":0.029073},{"k":"20261204","n":3,"d":"2026-12-03","t":"\uad6c\uae00 AI \uce69(TPU) \uc57d 375MW\ub97c 5\ub144\uac04 \ube4c\ub9ac\ub294 \uacc4\uc57d \ub9c9\ubc14\uc9c0(\uc0c1\ub300 Crux: \uc54c\ud30c\ubcb3\u00b7\ube14\ub799\uc2a4\ud1a4 \ud569\uc791\uc0ac) \ubcf4\ub3c4","u":"https://www.gurufocus.com/news/9237101/meta-meta-signs-multibilliondollar-google-ai-chip-lease-deal","c":"\ubcf4\ub3c4 \u00b7 \ubcc0\ud654 \uc5c6\uc74c \u00b7 \uac00\ub2a5 \u00b7 \ubbf8\uc0b0\uc815","l":[["\uac00\uc815 \ubcc0\uacbd \uc5c6\uc74c (\uc544\uc9c1 \ud611\uc758 \uc911\uc774\uace0 \uae08\uc561\uc774 '\uc218\ubc31\uc5b5 \ub2ec\ub7ec'\ub85c\ub9cc \uc54c\ub824\uc838 \uace0\uc815\ube44 \uac00\uc815 \uc720\uc9c0)","2027~2030\ub144",0.0]],"o":"\uc18c\uae09 \ubc18\uc601 \u00b7 \ud68c\uacc4\uc0ac \ubbf8\uac80\ud1a0","p":-0.029073,"g":0.029073},{"k":"20261204","n":4,"d":"2026-12-03","t":"\ubbf8\uad6d '\ubbf8\uad6d \uac00\uacc4\ubd80\ub2f4 \uc644\ud654\u00b7\uc77c\uc790\ub9ac\ubc95' \uc11c\uba85: \uc55e\uc73c\ub85c \uc804\ub825\ub9dd\uc5d0 \uc5f0\uacb0\ud558\ub294 \ub370\uc774\ud130\uc13c\ud130\ub294 \uc804\ub825 \uacf5\uae09\uc5d0 \ub4dc\ub294 \ucd94\uac00 \ube44\uc6a9\uc744 \uc804\uc561 \ubd80\ub2f4","u":"https://www.techtarget.com/news/trump-signs-baaja-putting-new-power-costs-on-data-centers/","c":"\uc815\ucc45 \u00b7 \ubcc0\ud654 \uc5c6\uc74c \u00b7 \uac00\ub2a5 \u00b7 \ubbf8\uc0b0\uc815","l":[["\uac00\uc815 \ubcc0\uacbd \uc5c6\uc74c (\ud68c\uc0ac\ubcc4 \ubd80\ub2f4\uc561\uc774 \ub098\uc624\uc9c0 \uc54a\uc544 \uc124\ube44\ud22c\uc790\u00b7\uace0\uc815\ube44 \uac00\uc815 \uc720\uc9c0)","2027~2030\ub144",0.0]],"o":"\uc18c\uae09 \ubc18\uc601 \u00b7 \ud68c\uacc4\uc0ac \ubbf8\uac80\ud1a0","p":-0.029073,"g":0.029073},{"k":"20261216","n":5,"d":"2026-12-15","t":"\ud504\ub791\uc2a4 \uacbd\uc7c1\ub2f9\uad6d, \uad11\uace0 \uac80\uc99d\uc5c5\uccb4 \ucc28\ubcc4\ub85c \uacfc\uc9d5\uae08 2\uc5b5 7,500\ub9cc \uc720\ub85c \ubd80\uacfc. \uac19\uc740 \uc8fc \uc720\ub7fd\uc758\ud68c\ub294 \uc0ac\uae30 \ud53c\ud574 \ud658\uae09 \ucc45\uc784\uc744 \ud50c\ub7ab\ud3fc\uc5d0\ub3c4 \uc9c0\uc6b0\ub294 \uaddc\uce59 \uc2b9\uc778","u":"https://ppc.land/france-fines-meta-eur275m-over-an-ad-checker-as-eu-makes-platforms-repay-scams/","c":"\uc815\ucc45 \u00b7 \ubcc0\ud654 \uc5c6\uc74c \u00b7 \ud0c0\ub2f9 \u00b7 \ubbf8\uc0b0\uc815","l":[["\uac00\uc815 \ubcc0\uacbd \uc5c6\uc74c (\uacfc\uc9d5\uae08\uc740 5\ub144 FCF\uc758 0.2% \uc218\uc900\uc774\uace0, \ud658\uae09 \ucc45\uc784\uc740 \ubd80\ub2f4\uc561\uacfc \uc2dc\ud589\uc77c\uc774 \uc815\ud574\uc9c0\uc9c0 \uc54a\uc74c)","2027~2028\ub144",0.0]],"o":"\uc18c\uae09 \ubc18\uc601 \u00b7 \ud68c\uacc4\uc0ac \ubbf8\uac80\ud1a0","p":-0.002154,"g":0.002154},{"k":"20261225","n":6,"d":"2026-12-24","t":"\ub124\ub35c\ub780\ub4dc \uc554\uc2a4\ud14c\ub974\ub2f4 \ubc95\uc6d0, \uba54\ud0c0 \uc2a4\ub9c8\ud2b8\uc548\uacbd(\ub808\uc774\ubc34\u00b7\uc624\ud074\ub9ac)\uc758 \ub124\ub35c\ub780\ub4dc \ud310\ub9e4 \uc911\ub2e8 \uba85\ub839. 1/18\ubd80\ud130 \uc704\ubc18\ud558\uba74 \ud558\ub8e8 10\ub9cc \uc720\ub85c, \uba54\ud0c0\ub294 \ud56d\uc18c \uc608\uc815","u":"https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098","c":"\uc815\ucc45 \u00b7 \ubcc0\ud654 \uc5c6\uc74c \u00b7 \uac00\ub2a5 \u00b7 \ubbf8\uc0b0\uc815","l":[["\uac00\uc815 \ubcc0\uacbd \uc5c6\uc74c (\ub124\ub35c\ub780\ub4dc \uc2a4\ub9c8\ud2b8\uc548\uacbd \ub9e4\ucd9c\uc774 \uacf5\uc2dc\ub418\uc9c0 \uc54a\uc544 \ubb3c\ub7c9 \uc99d\uac00\uc728 \uc720\uc9c0)","2027\ub144",0.0]],"o":"\uc790\ub3d9 \ubc18\uc601 \u00b7 \ud68c\uacc4\uc0ac \ubbf8\uac80\ud1a0","p":0.0091,"g":-0.0091}]-->
+</body>
+</html>
